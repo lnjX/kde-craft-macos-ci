@@ -29,12 +29,13 @@ fi
 
 run() {
     local name=$1; shift
-    env "$@" "$exe" > "$out/$name.log" 2>&1 &
+    env QT_MESSAGE_PATTERN="[%{time process}] %{if-category}%{category}: %{endif}%{message}" "$@" "$exe" > "$out/$name.log" 2>&1 &
     local pid=$! t=0
     while kill -0 $pid 2>/dev/null && [ $t -lt "$secs" ]; do sleep 1; t=$((t+1)); done
     if kill -0 $pid 2>/dev/null; then
         [ "$name" = cocoa ] && screencapture -x "$out/screenshot.png"
-        kill $pid; sleep 2; kill -9 $pid 2>/dev/null
+        echo "$name: sending SIGTERM after ${secs}s (process time of the log messages)"
+        kill $pid; sleep 5; kill -9 $pid 2>/dev/null
         echo "$name: still running after ${secs}s (ok)"
     else
         wait $pid; local rc=$?
