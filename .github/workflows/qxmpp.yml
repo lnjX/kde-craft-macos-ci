@@ -48,17 +48,20 @@ jobs:
             sudo softwareupdate --install-rosetta --agree-to-license || true
           fi
           uname -a; sw_vers; sysctl -n machdep.cpu.brand_string; python3 --version
+      # Sources and binary packages of dependencies that are not in KDE's binary cache and were built
+      # here (Craft's --create-cache stores them in the download directory). The key contains the
+      # blueprint patch, so that changed blueprints are not restored from an old build.
       - uses: actions/cache@v4
         with:
           path: work/craft-downloads
-          key: craft-downloads-${{ inputs.platform }}-${{ github.run_id }}
-          restore-keys: craft-downloads-${{ inputs.platform }}-
+          key: craft-downloads-qxmpp-${{ inputs.platform }}-${{ inputs.runner }}-${{ hashFiles(format('patches/{0}', inputs.blueprint_patch)) }}-${{ github.run_id }}
+          restore-keys: craft-downloads-qxmpp-${{ inputs.platform }}-${{ inputs.runner }}-${{ hashFiles(format('patches/{0}', inputs.blueprint_patch)) }}-
       - name: Set up Craft
         env:
           BLUEPRINT_PATCH: ${{ inputs.blueprint_patch }}
         run: scripts/craft.sh setup qxmpp https://invent.kde.org/libraries/qxmpp.git "${{ inputs.ref }}" "${{ inputs.platform }}"
       - name: Install dependencies
-        run: scripts/craft.sh --install-deps qxmpp
+        run: scripts/craft.sh --create-cache --install-deps qxmpp
       - name: Build
         run: scripts/craft.sh --no-cache --options "qxmpp.srcDir=$GITHUB_WORKSPACE/work/src/" qxmpp
       - name: SSH before tests
