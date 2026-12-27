@@ -40,6 +40,11 @@ run() {
         wait $pid; local rc=$?
         echo "::error::$name: exited after ${t}s with code $rc"
         status=1
+        if [ $rc -gt 128 ]; then
+            echo "--- $name: backtrace (lldb)"
+            env "$@" lldb -b -o run -k "thread backtrace all -c 40" -k "kill" -- "$exe" > "$out/$name-lldb.log" 2>&1
+            sed -n '/stop reason/,$p' "$out/$name-lldb.log" | grep -E "stop reason|frame #" | head -60
+        fi
     fi
     grep -iE "error|warning|not installed|cannot|failed|library not loaded|qrc:" "$out/$name.log" | head -40
 }
