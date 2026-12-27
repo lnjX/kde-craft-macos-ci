@@ -27,11 +27,18 @@ import re, sys
 s = open("craft-ci/qt6/CraftConfig.ini").read()
 s = re.sub(r"(?m)^CodeSigning/Enabled\s*=.*$", "CodeSigning/Enabled = False", s)
 s = re.sub(r"(?m)^CodeSigning/MacCustomSignCommand\s*=.*$", "", s)
+s = re.sub(r"(?m)^ContinuousIntegration/UpdateRepository\s*=.*$", "ContinuousIntegration/UpdateRepository = False", s)
 s = re.sub(r"(?m)^Paths/DownloadDir\s*=\s*/Users/gitlab/.*$", "Paths/DownloadDir = ${Variables:Root}/../craft-downloads/", s)
 open("CraftConfig.ini", "w").write(s)
 PY
     cm --setup
     cm -c -i --options virtual.ignored=True --update craft
+    # optional local blueprint changes, e.g. to test fixes before upstreaming
+    if [ -n "$BLUEPRINT_PATCH" ] && [ -f "$GITHUB_WORKSPACE/patches/$BLUEPRINT_PATCH" ]; then
+        bp=$(find "$W/$platform/etc/blueprints/locations" -maxdepth 1 -name "craft-blueprints-kde" | head -1)
+        echo "applying patches/$BLUEPRINT_PATCH in $bp"
+        git -C "$bp" apply -v "$GITHUB_WORKSPACE/patches/$BLUEPRINT_PATCH"
+    fi
     exit 0
 fi
 

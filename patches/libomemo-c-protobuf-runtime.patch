@@ -1,0 +1,13 @@
+diff --git a/libs/libomemo-c/libomemo-c.py b/libs/libomemo-c/libomemo-c.py
+index c17f2a8..3d14c3f 100644
+--- a/libs/libomemo-c/libomemo-c.py
++++ b/libs/libomemo-c/libomemo-c.py
+@@ -11,7 +11,7 @@ class subinfo(info.infoclass):
+         self.options.dynamic.setDefault("buildTests", False)
+ 
+     def setDependencies(self):
+-        self.buildDependencies["libs/libprotobuf-c"] = None
++        self.runtimeDependencies["libs/libprotobuf-c"] = None
+ 
+     def setTargets(self):
+         self.svnTargets["master"] = "https://github.com/dino/libomemo-c.git"

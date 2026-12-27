@@ -19,8 +19,11 @@ on:
       repeat:
         description: ctest --repeat until-fail count
         default: "20"
+      blueprint_patch:
+        description: patch file in patches/ to apply to craft-blueprints-kde (optional)
+        default: ""
       ssh:
-        description: tmate SSH session
+        description: SSH session (upterm)
         type: choice
         options: [never, on-failure, before-tests, always]
         default: on-failure
@@ -51,6 +54,8 @@ jobs:
           key: craft-downloads-${{ inputs.platform }}-${{ github.run_id }}
           restore-keys: craft-downloads-${{ inputs.platform }}-
       - name: Set up Craft
+        env:
+          BLUEPRINT_PATCH: ${{ inputs.blueprint_patch }}
         run: scripts/craft.sh setup qxmpp https://invent.kde.org/libraries/qxmpp.git "${{ inputs.ref }}" "${{ inputs.platform }}"
       - name: Install dependencies
         run: scripts/craft.sh --install-deps qxmpp

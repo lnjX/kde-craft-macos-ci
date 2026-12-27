@@ -12,9 +12,14 @@ status=0
     echo "--- non-system, non-bundle library references"
     find "$app" -type f \( -perm -111 -o -name "*.dylib" -o -name "*.so" \) | while read -r f; do
         file "$f" | grep -q Mach-O || continue
-        otool -L "$f" | tail -n +2 | awk '{print $1}' \
+        id=$(otool -D "$f" | tail -n +2)
+        otool -L "$f" | tail -n +2 | awk '{print $1}' | grep -vxF "${id:-//none//}" \
             | grep -vE "^(/usr/lib/|/System/|@rpath|@executable_path|@loader_path)" \
             | sed "s|^|$f: |"
+        # bundle-relative references must exist in the bundle
+        otool -L "$f" | tail -n +2 | awk '{print $1}' | grep "^@executable_path/" | while read -r ref; do
+            [ -e "$(dirname "$exe")/${ref#@executable_path/}" ] || echo "$f: MISSING $ref"
+        done
     done
 } > "$out/library-refs.txt" 2>&1
 if [ -s "$out/library-refs.txt" ] && grep -q ": " "$out/library-refs.txt"; then

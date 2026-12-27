@@ -16,8 +16,11 @@ on:
         type: choice
         options: [macos-15, macos-15-intel, macos-26]
         default: macos-15
+      blueprint_patch:
+        description: patch file in patches/ to apply to craft-blueprints-kde (optional)
+        default: ""
       ssh:
-        description: tmate SSH session
+        description: SSH session (upterm)
         type: choice
         options: [never, on-failure, always]
         default: on-failure
@@ -48,6 +51,8 @@ jobs:
           key: craft-downloads-kaidan-${{ inputs.platform }}-${{ github.run_id }}
           restore-keys: craft-downloads-kaidan-${{ inputs.platform }}-
       - name: Set up Craft
+        env:
+          BLUEPRINT_PATCH: ${{ inputs.blueprint_patch }}
         run: scripts/craft.sh setup kaidan https://invent.kde.org/network/kaidan.git "${{ inputs.ref }}" "${{ inputs.platform }}"
       - name: Install dependencies
         run: scripts/craft.sh --install-deps kaidan
@@ -80,7 +85,9 @@ jobs:
         if: always()
         run: |
           mkdir -p out
-          cp -R work/$(cat work/platform 2>/dev/null)/logs out/craft-logs 2>/dev/null || true
+          p=$(cat work/platform)
+          [ -d "work/$p" ] || p=craft-root-hidden
+          cp -R "work/$p/logs" out/craft-logs || true
           cp ~/Library/Logs/DiagnosticReports/*kaidan* out/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4
         if: always()
