@@ -1,0 +1,110 @@
+name: Kaidan Windows (Craft)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Kaidan git ref
+        default: master
+      platform:
+        description: Craft platform
+        default: windows-msvc2026_64-cl
+      blueprint_patch:
+        description: patch file in patches/ to apply to craft-blueprints-kde (optional)
+        default: ""
+      ssh:
+        description: SSH session (upterm)
+        type: choice
+        options: [never, on-failure, always]
+        default: on-failure
+      ssh_minutes:
+        description: Maximum SSH session length in minutes
+        default: "60"
+      gui:
+        description: Set up the GUI test environment (Prosody in WSL, bot, ui.py) before the SSH session
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+defaults:
+  run:
+    shell: pwsh
+
+jobs:
+  build:
+    runs-on: windows-2025-vs2026
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUTF8: 1
+    steps:
+      - run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: C:\craft-downloads
+          key: craft-downloads-kaidan-${{ inputs.platform }}-${{ github.run_id }}
+          restore-keys: craft-downloads-kaidan-${{ inputs.platform }}-
+      - name: Set up Craft
+        run: windows/craft.ps1 setup kaidan https://invent.kde.org/network/kaidan.git "${{ inputs.ref }}" "${{ inputs.platform }}" "${{ inputs.blueprint_patch }}"
+      - name: Install dependencies
+        run: windows/craft.ps1 --install-deps kaidan
+      - name: Build
+        run: windows/craft.ps1 --no-cache --options "kaidan.srcDir=C:/Craft/src/" kaidan
+      - name: Package
+        run: |
+          windows/craft.ps1 -i --update nsis
+          windows/craft.ps1 --package --options "kaidan.srcDir=C:/Craft/src/" kaidan
+          $dir = windows/craft.ps1 -q --get "packageDestinationDir()" virtual/base | Select-Object -Last 1
+          New-Item -ItemType Directory -Force out | Out-Null
+          Get-ChildItem $dir -Recurse -Include *.exe, *.7z | Copy-Item -Destination out -Verbose
+      - name: Install and start app
+        id: run
+        continue-on-error: true
+        run: |
+          $setup = Get-ChildItem out\*.exe | Where-Object Name -notmatch 'dbg' | Select-Object -First 1
+          Start-Process $setup.FullName -ArgumentList '/S' -Wait
+          $exe = Get-ChildItem 'C:\Program Files', "$env:LOCALAPPDATA" -Recurse -Filter kaidan.exe -ErrorAction SilentlyContinue | Select-Object -First 1
+          Write-Host "installed: $($exe.FullName)"
+          Set-Content C:\kaidan-path.txt $exe.FullName
+          # hide the Craft root so references to it fail like on a user system
+          Rename-Item "C:\Craft\${{ inputs.platform }}" craft-root-hidden
+          windows/run-app.ps1 $exe.FullName out\run 30
+          $rc = $LASTEXITCODE
+          Rename-Item C:\Craft\craft-root-hidden "${{ inputs.platform }}"
+          exit $rc
+      - name: WSL
+        if: inputs.gui && !cancelled()
+        continue-on-error: true
+        uses: Vampire/setup-wsl@v7
+        with:
+          distribution: Ubuntu-24.04
+          wsl-version: 1
+          additional-packages: prosody openssl python3-slixmpp python3-aiohttp
+      - name: GUI test setup
+        if: inputs.gui && !cancelled()
+        continue-on-error: true
+        run: windows/gui-setup.ps1
+      - name: SSH
+        if: inputs.ssh == 'always' || (inputs.ssh == 'on-failure' && (failure() || steps.run.outcome == 'failure'))
+        run: windows/ssh.ps1 1 ${{ inputs.ssh_minutes }}
+      - name: Collect logs
+        if: always()
+        run: |
+          New-Item -ItemType Directory -Force out | Out-Null
+          Copy-Item -Recurse "C:\Craft\${{ inputs.platform }}\logs" out\craft-logs -ErrorAction SilentlyContinue
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kaidan-${{ inputs.platform }}
+          path: out
+      - name: Result
+        if: always()
+        run: if ('${{ steps.run.outcome }}' -ne 'success') { exit 1 }

@@ -7,6 +7,8 @@ signing, to debug QXmpp test failures and check Kaidan's macOS bundles.
   watchdog that samples hanging tests.
 - `kaidan.yml`: build and package Kaidan, start the app from the DMG offscreen and with the
   Cocoa platform plugin (screenshot), with the Craft root moved away.
+- `kaidan-windows.yml`: build and package Kaidan on Windows (MSVC), install it silently and start
+  it. Optionally sets up Prosody in WSL and `windows/ui.py` for GUI tests over SSH.
 
-Both workflows can open a tmate SSH session restricted to the actor's GitHub keys; the
+All workflows can open a tmate SSH session restricted to the actor's GitHub keys; the
 connection string is posted on issue #1.
