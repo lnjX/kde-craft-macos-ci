@@ -3,6 +3,7 @@
 #include <QXmppMessage.h>
 #include <QXmppXmlElement.h>
 #include <QXmppXmlExtensions.h>
+#include <QXmppXmlRegistry.h>
 
 #include <QDomDocument>
 
@@ -23,8 +24,40 @@ static void dump(const char *label, const std::type_info &ti)
                 (unsigned long long)rawName(ti), ti.name());
 }
 
+struct FooExtension {
+    static constexpr std::tuple XmlTag = { u"foo", u"urn:test:foo" };
+    QString value;
+    static std::optional<FooExtension> fromDom(const QDomElement &el)
+    {
+        return FooExtension { el.attribute(QStringLiteral("value")) };
+    }
+    void toXml(QXmlStreamWriter *) const { }
+};
+
+static void parseAndDump(const char *label)
+{
+    QDomDocument doc;
+    doc.setContent(QByteArray("<message xmlns='jabber:client'><foo xmlns='urn:test:foo' value='x'/></message>"),
+                   QDomDocument::ParseOption::UseNamespaceProcessing);
+    QXmppMessage msg;
+    msg.parse(doc.documentElement());
+    std::printf("== %s: %d items, contains<Foo> %d, contains<Element> %d\n", label, msg.extensions().size(),
+                msg.extensions().contains<FooExtension>(), msg.extensions().contains<QXmpp::Xml::Element>());
+    for (const auto &item : msg.extensions()) {
+        dump("item", item.type());
+    }
+}
+
 int main()
 {
+    using namespace QXmpp::Xml;
+    dump("foo", typeid(FooExtension));
+    parseAndDump("initial");
+    Registry::registerElement<FooExtension>(Scope::Message);
+    parseAndDump("registered");
+    Registry::unregisterElement<FooExtension>();
+    parseAndDump("unregistered");
+
     QDomDocument doc;
     doc.setContent(QByteArray("<message xmlns='jabber:client'><foo xmlns='urn:test:foo' value='x'/></message>"),
                    QDomDocument::ParseOption::UseNamespaceProcessing);
