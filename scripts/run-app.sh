@@ -49,6 +49,18 @@ run() {
     grep -iE "error|warning|not installed|cannot|failed|library not loaded|qrc:" "$out/$name.log" | head -40
 }
 
+# GStreamer: bundled plugins and why plugins fail to load
+{
+    echo "--- Contents/PlugIns"; ls "$app/Contents/PlugIns"
+    echo "--- Contents/PlugIns/gstreamer"; ls -la "$app/Contents/PlugIns/gstreamer" 2>&1
+    for f in "$app"/Contents/PlugIns/gstreamer/*qml6* "$app"/Contents/PlugIns/gstreamer/*opengl*; do
+        [ -e "$f" ] && { echo "--- otool -L $f"; otool -L "$f"; }
+    done
+} > "$out/gstreamer-plugins.txt" 2>&1
+env QT_QPA_PLATFORM=offscreen GST_DEBUG=GST_PLUGIN_LOADING:5,GST_REGISTRY:4 "$exe" > "$out/gstreamer-debug.log" 2>&1 &
+gpid=$!; sleep 15; kill $gpid 2>/dev/null; wait $gpid 2>/dev/null
+grep -iE "qml6|opengl|failed|error" "$out/gstreamer-debug.log" | head -40
+
 run offscreen QT_QPA_PLATFORM=offscreen QT_LOGGING_RULES="qt.qpa.*=false"
 run cocoa
 exit $status
