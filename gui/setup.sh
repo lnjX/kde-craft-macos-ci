@@ -13,7 +13,7 @@ python3 -m venv $G/venv && $G/venv/bin/pip install -q slixmpp aiohttp
 
 # test CA + server certificate
 openssl req -x509 -newkey rsa:2048 -nodes -days 30 -subj "/CN=Kaidan GUI Test CA" \
-    -addext "basicConstraints=critical,CA:TRUE" -addext "keyUsage=critical,keyCertSign,cRLSign" \
+    -addext "keyUsage=critical,keyCertSign,cRLSign" \
     -keyout ca/ca.key -out ca/ca.crt
 openssl req -newkey rsa:2048 -nodes -subj "/CN=xmpp.test" -keyout ca/xmpp.test.key -out ca/xmpp.test.csr
 printf "subjectAltName=DNS:xmpp.test,DNS:*.xmpp.test\nextendedKeyUsage=serverAuth,clientAuth\nbasicConstraints=CA:FALSE\n" > ca/ext.cnf
