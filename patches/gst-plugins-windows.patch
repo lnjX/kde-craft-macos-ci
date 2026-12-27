@@ -1,0 +1,306 @@
+diff --git a/kde/unreleased/kaidan/kaidan.py b/kde/unreleased/kaidan/kaidan.py
+index 7bbf5652d..6500fc120 100644
+--- a/kde/unreleased/kaidan/kaidan.py
++++ b/kde/unreleased/kaidan/kaidan.py
+@@ -20,6 +20,10 @@ class subinfo(info.infoclass):
+         self.runtimeDependencies["kde/libs/kquickimageeditor"] = None
+         self.runtimeDependencies["kde/unreleased/kirigami-addons"] = None
+         self.runtimeDependencies["libs/gstreamer"] = None
++        # GStreamer plugins used for calls
++        self.runtimeDependencies["libs/gst-plugins-bad"] = None
++        self.runtimeDependencies["libs/gst-plugins-base"] = None
++        self.runtimeDependencies["libs/gst-plugins-good"] = None
+         self.runtimeDependencies["libs/icu"] = None
+         self.runtimeDependencies["libs/qt/qtbase"] = None
+         self.runtimeDependencies["libs/qt/qtdeclarative"] = None
+diff --git a/libs/gst-plugins-bad/gst-plugins-bad.py b/libs/gst-plugins-bad/gst-plugins-bad.py
+new file mode 100644
+index 000000000..7fc425a5a
+--- /dev/null
++++ b/libs/gst-plugins-bad/gst-plugins-bad.py
+@@ -0,0 +1,62 @@
++# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
++#
++# SPDX-License-Identifier: CC0-1.0
++
++import info
++import utils
++from CraftCore import CraftCore
++from Package.MesonPackageBase import MesonPackageBase
++from Utils import CraftHash
++
++
++class subinfo(info.infoclass):
++    def setTargets(self):
++        self.description = "GStreamer bad plugins"
++        self.webpage = "https://gstreamer.freedesktop.org/"
++        for ver in ["1.28.9"]:
++            self.targets[ver] = f"https://gstreamer.freedesktop.org/src/gst-plugins-bad/gst-plugins-bad-{ver}.tar.xz"
++            self.targetInstSrc[ver] = f"gst-plugins-bad-{ver}"
++        self.targetDigests["1.28.9"] = (["4a4e0b7bf84f868378c48f143a7ac3a98923b488a5b74f1a35ba46bc3c43f6b1"], CraftHash.HashAlgorithm.SHA256)
++        self.defaultTarget = "1.28.9"
++
++    def setDependencies(self):
++        self.buildDependencies["virtual/base"] = None
++        self.runtimeDependencies["libs/gstreamer"] = None
++        self.runtimeDependencies["libs/gst-plugins-base"] = None
++        self.runtimeDependencies["libs/libsrtp"] = None
++        self.runtimeDependencies["libs/openssl"] = None
++
++
++class Package(MesonPackageBase):
++    def __init__(self, **kwargs):
++        super().__init__(**kwargs)
++        # Only build what is needed, so that no undeclared dependencies are picked up.
++        self.subinfo.options.configure.args += [
++            "-Dauto_features=disabled",
++            "-Dexamples=disabled",
++            "-Dtests=disabled",
++            "-Ddtls=enabled",
++            "-Dgl=enabled",
++            "-Dsrtp=enabled",
++        ]
++        if CraftCore.compiler.platform.isMacOS:
++            self.subinfo.options.configure.args += ["-Dapplemedia=enabled"]
++        elif CraftCore.compiler.platform.isWindows:
++            self.subinfo.options.configure.args += ["-Dmediafoundation=enabled", "-Dwasapi2=enabled"]
++        self.subinfo.options.configure.ldflags += " -lintl"
++
++    def postInstall(self):
++        if not super().postInstall():
++            return False
++        if CraftCore.compiler.platform.isMacOS:
++            # Move the plugins to plugins/gstreamer like libs/gstreamer does, so codesign accepts them in the app bundle.
++            # Only move the plugins, lib/gstreamer-1.0/include contains headers of the GStreamer libraries.
++            plugins = self.imageDir() / "lib/gstreamer-1.0"
++            if plugins.is_dir():
++                if not utils.createDir(self.imageDir() / "plugins/gstreamer"):
++                    return False
++                for plugin in plugins.glob("*.dylib"):
++                    if not utils.moveFile(plugin, self.imageDir() / "plugins/gstreamer" / plugin.name):
++                        return False
++        return True
++
+diff --git a/libs/gst-plugins-base/gst-plugins-base.py b/libs/gst-plugins-base/gst-plugins-base.py
+new file mode 100644
+index 000000000..d45abdab3
+--- /dev/null
++++ b/libs/gst-plugins-base/gst-plugins-base.py
+@@ -0,0 +1,66 @@
++# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
++#
++# SPDX-License-Identifier: CC0-1.0
++
++import info
++import utils
++from CraftCore import CraftCore
++from Package.MesonPackageBase import MesonPackageBase
++from Utils import CraftHash
++
++
++class subinfo(info.infoclass):
++    def setTargets(self):
++        self.description = "GStreamer base plugins"
++        self.webpage = "https://gstreamer.freedesktop.org/"
++        for ver in ["1.28.9"]:
++            self.targets[ver] = f"https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-{ver}.tar.xz"
++            self.targetInstSrc[ver] = f"gst-plugins-base-{ver}"
++        self.targetDigests["1.28.9"] = (["c1fda668b520e6aef763c0eb962c032c9fe52bce322e8b00c69b4e9e847bddc1"], CraftHash.HashAlgorithm.SHA256)
++        self.defaultTarget = "1.28.9"
++
++    def setDependencies(self):
++        self.buildDependencies["virtual/base"] = None
++        self.runtimeDependencies["libs/gstreamer"] = None
++        self.runtimeDependencies["libs/glib"] = None
++        self.runtimeDependencies["libs/libopus"] = None
++
++
++class Package(MesonPackageBase):
++    def __init__(self, **kwargs):
++        super().__init__(**kwargs)
++        # Only build what is needed, so that no undeclared dependencies are picked up.
++        self.subinfo.options.configure.args += [
++            "-Dauto_features=disabled",
++            "-Dexamples=disabled",
++            "-Dtests=disabled",
++            "-Dtools=disabled",
++            "-Dapp=enabled",
++            "-Daudioconvert=enabled",
++            "-Daudioresample=enabled",
++            "-Daudiotestsrc=enabled",
++            "-Dgl=enabled",
++            "-Dopus=enabled",
++            "-Dplayback=enabled",
++            "-Dtypefind=enabled",
++            "-Dvideoconvertscale=enabled",
++            "-Dvideotestsrc=enabled",
++            "-Dvolume=enabled",
++        ]
++        self.subinfo.options.configure.ldflags += " -lintl"
++
++    def postInstall(self):
++        if not super().postInstall():
++            return False
++        if CraftCore.compiler.platform.isMacOS:
++            # Move the plugins to plugins/gstreamer like libs/gstreamer does, so codesign accepts them in the app bundle.
++            # Only move the plugins, lib/gstreamer-1.0/include contains headers of the GStreamer libraries.
++            plugins = self.imageDir() / "lib/gstreamer-1.0"
++            if plugins.is_dir():
++                if not utils.createDir(self.imageDir() / "plugins/gstreamer"):
++                    return False
++                for plugin in plugins.glob("*.dylib"):
++                    if not utils.moveFile(plugin, self.imageDir() / "plugins/gstreamer" / plugin.name):
++                        return False
++        return True
++
+diff --git a/libs/gst-plugins-good/gst-plugins-good.py b/libs/gst-plugins-good/gst-plugins-good.py
+new file mode 100644
+index 000000000..9f22275c5
+--- /dev/null
++++ b/libs/gst-plugins-good/gst-plugins-good.py
+@@ -0,0 +1,69 @@
++# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
++#
++# SPDX-License-Identifier: CC0-1.0
++
++import info
++import utils
++from CraftCore import CraftCore
++from Package.MesonPackageBase import MesonPackageBase
++from Utils import CraftHash
++
++
++class subinfo(info.infoclass):
++    def setTargets(self):
++        self.description = "GStreamer good plugins"
++        self.webpage = "https://gstreamer.freedesktop.org/"
++        for ver in ["1.28.9"]:
++            self.targets[ver] = f"https://gstreamer.freedesktop.org/src/gst-plugins-good/gst-plugins-good-{ver}.tar.xz"
++            self.targetInstSrc[ver] = f"gst-plugins-good-{ver}"
++        self.targetDigests["1.28.9"] = (["e518cd97483706a252e95e60312a22d23dec6f5e7673af6f5bde719c3a9ca7f4"], CraftHash.HashAlgorithm.SHA256)
++        self.defaultTarget = "1.28.9"
++
++    def setDependencies(self):
++        self.buildDependencies["virtual/base"] = None
++        self.buildDependencies["libs/qt6/qtshadertools"] = None
++        self.runtimeDependencies["libs/gstreamer"] = None
++        self.runtimeDependencies["libs/gst-plugins-base"] = None
++        self.runtimeDependencies["libs/libvpx"] = None
++        self.runtimeDependencies["libs/qt/qtbase"] = None
++        self.runtimeDependencies["libs/qt/qtdeclarative"] = None
++
++
++class Package(MesonPackageBase):
++    def __init__(self, **kwargs):
++        super().__init__(**kwargs)
++        # Only build what is needed, so that no undeclared dependencies are picked up.
++        self.subinfo.options.configure.args += [
++            "-Dauto_features=disabled",
++            "-Dexamples=disabled",
++            "-Dtests=disabled",
++            "-Dautodetect=enabled",
++            "-Dlaw=enabled",
++            "-Dqt6=enabled",
++            "-Dqt-method=qmake",
++            "-Drtp=enabled",
++            "-Drtpmanager=enabled",
++            "-Dudp=enabled",
++            "-Dvpx=enabled",
++        ]
++        if CraftCore.compiler.platform.isMacOS:
++            self.subinfo.options.configure.args += ["-Dosxaudio=enabled"]
++        elif CraftCore.compiler.platform.isWindows:
++            self.subinfo.options.configure.args += ["-Ddirectsound=enabled"]
++        self.subinfo.options.configure.ldflags += " -lintl"
++
++    def postInstall(self):
++        if not super().postInstall():
++            return False
++        if CraftCore.compiler.platform.isMacOS:
++            # Move the plugins to plugins/gstreamer like libs/gstreamer does, so codesign accepts them in the app bundle.
++            # Only move the plugins, lib/gstreamer-1.0/include contains headers of the GStreamer libraries.
++            plugins = self.imageDir() / "lib/gstreamer-1.0"
++            if plugins.is_dir():
++                if not utils.createDir(self.imageDir() / "plugins/gstreamer"):
++                    return False
++                for plugin in plugins.glob("*.dylib"):
++                    if not utils.moveFile(plugin, self.imageDir() / "plugins/gstreamer" / plugin.name):
++                        return False
++        return True
++
+diff --git a/libs/libsrtp/libsrtp.py b/libs/libsrtp/libsrtp.py
+new file mode 100644
+index 000000000..37efd32db
+--- /dev/null
++++ b/libs/libsrtp/libsrtp.py
+@@ -0,0 +1,33 @@
++# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
++#
++# SPDX-License-Identifier: CC0-1.0
++
++import info
++from Package.MesonPackageBase import MesonPackageBase
++from Utils import CraftHash
++
++
++class subinfo(info.infoclass):
++    def setTargets(self):
++        self.description = "Secure Real-time Transport Protocol (SRTP) library"
++        self.webpage = "https://github.com/cisco/libsrtp"
++        for ver in ["2.7.0"]:
++            self.targets[ver] = f"https://github.com/cisco/libsrtp/archive/v{ver}.tar.gz"
++            self.archiveNames[ver] = f"libsrtp-{ver}.tar.gz"
++            self.targetInstSrc[ver] = f"libsrtp-{ver}"
++        self.targetDigests["2.7.0"] = (["54facb1727a557c2a76b91194dcb2d0a453aaf8e2d0cbbf1e3c2848c323e28ad"], CraftHash.HashAlgorithm.SHA256)
++        self.defaultTarget = "2.7.0"
++
++    def setDependencies(self):
++        self.buildDependencies["virtual/base"] = None
++        self.runtimeDependencies["libs/openssl"] = None
++
++
++class Package(MesonPackageBase):
++    def __init__(self, **kwargs):
++        super().__init__(**kwargs)
++        self.subinfo.options.configure.args += [
++            "-Dcrypto-library=openssl",
++            "-Dtests=disabled",
++            "-Ddoc=disabled",
++        ]
+diff --git a/libs/libvpx/libvpx.py b/libs/libvpx/libvpx.py
+index b14999b40..239d324ed 100644
+--- a/libs/libvpx/libvpx.py
++++ b/libs/libvpx/libvpx.py
+@@ -28,7 +28,7 @@ class subinfo(info.infoclass):
+         self.targetDigests["1.16.0"] = (["7a479a3c66b9f5d5542a4c6a1b7d3768a983b1e5c14c60a9396edc9b649e015c"], CraftHash.HashAlgorithm.SHA256)
+         self.targetDigests["1.17.0"] = (["1020f184046187baa2985dbde38e0691f49c44088bca7a1842b0236c6081dc0a"], CraftHash.HashAlgorithm.SHA256)
+         self.patchLevel["1.16.0"] = 1
+-        self.patchLevel["1.17.0"] = 1
++        self.patchLevel["1.17.0"] = 2
+ 
+         self.defaultTarget = "1.17.0"
+ 
+@@ -61,3 +61,23 @@ class Package(AutoToolsPackageBase):
+             "--disable-docs",
+             "--disable-tools",
+         ]
++
++    def postInstall(self):
++        if CraftCore.compiler.compiler.isMSVC:
++            # libvpx only installs its pkg-config file when not building with Visual Studio projects.
++            pkgConfigDir = self.imageDir() / "lib/pkgconfig"
++            pkgConfigDir.mkdir(parents=True, exist_ok=True)
++            (pkgConfigDir / "vpx.pc").write_text(
++                f"""prefix={CraftCore.standardDirs.craftRoot().as_posix()}
++exec_prefix=${{prefix}}
++libdir=${{prefix}}/lib
++includedir=${{prefix}}/include
++
++Name: vpx
++Description: WebM Project VPx codec implementation
++Version: {self.buildTarget}
++Libs: -L${{libdir}} -lvpx
++Cflags: -I${{includedir}}
++"""
++            )
++        return super().postInstall()

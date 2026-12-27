@@ -1,0 +1,54 @@
+name: Kaidan Windows GUI test
+
+# Installs the package of an earlier "Kaidan Windows (Craft)" run and opens an SSH session with the
+# GUI test environment.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Run providing the package (empty for no package)
+        default: ""
+      ssh_minutes:
+        description: Maximum SSH session length in minutes
+        default: "240"
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+
+defaults:
+  run:
+    shell: pwsh
+
+jobs:
+  gui:
+    runs-on: windows-2025-vs2026
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUTF8: 1
+    steps:
+      - run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install package
+        if: inputs.run_id != ''
+        run: |
+          gh run download ${{ inputs.run_id }} -D C:\package
+          $setup = Get-ChildItem C:\package -Recurse -Filter *.exe | Where-Object Name -notmatch 'dbg' | Select-Object -First 1
+          Write-Host "installing $($setup.FullName)"
+          Start-Process $setup.FullName -ArgumentList '/S' -Wait
+      - name: WSL
+        uses: Vampire/setup-wsl@v7
+        with:
+          distribution: Ubuntu-24.04
+          wsl-version: 1
+          additional-packages: prosody openssl python3-slixmpp python3-aiohttp
+      - name: GUI test setup
+        run: windows/gui-setup.ps1
+      - name: SSH
+        if: "!cancelled()"
+        run: windows/ssh.ps1 1 ${{ inputs.ssh_minutes }}
