@@ -29,7 +29,9 @@ fi
 
 run() {
     local name=$1; shift
-    env QT_MESSAGE_PATTERN="[%{time process}] %{if-category}%{category}: %{endif}%{message}" "$@" "$exe" > "$out/$name.log" 2>&1 &
+    env QT_MESSAGE_PATTERN="[%{time process}] %{if-category}%{category}: %{endif}%{message}%{if-warning}
+    %{backtrace depth=40 separator=\"
+    \"}%{endif}" "$@" "$exe" > "$out/$name.log" 2>&1 &
     local pid=$! t=0
     while kill -0 $pid 2>/dev/null && [ $t -lt "$secs" ]; do sleep 1; t=$((t+1)); done
     if kill -0 $pid 2>/dev/null; then
