@@ -1,0 +1,92 @@
+name: Kaidan macOS (Craft)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Kaidan git ref
+        default: master
+      platform:
+        description: Craft platform
+        type: choice
+        options: [macos-arm-clang, macos-64-clang]
+        default: macos-arm-clang
+      runner:
+        description: GitHub runner
+        type: choice
+        options: [macos-15, macos-15-intel, macos-26]
+        default: macos-15
+      ssh:
+        description: tmate SSH session
+        type: choice
+        options: [never, on-failure, always]
+        default: on-failure
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  build:
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 300
+    env:
+      LANG: en_US.UTF-8
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare runner
+        run: |
+          sudo DevToolsSecurity -enable || true
+          if [ "$(uname -m)" = arm64 ] && [ "${{ inputs.platform }}" = macos-64-clang ]; then
+            sudo softwareupdate --install-rosetta --agree-to-license || true
+          fi
+          uname -a; sw_vers
+      - uses: actions/cache@v4
+        with:
+          path: work/craft-downloads
+          key: craft-downloads-kaidan-${{ inputs.platform }}-${{ github.run_id }}
+          restore-keys: craft-downloads-kaidan-${{ inputs.platform }}-
+      - name: Set up Craft
+        run: scripts/craft.sh setup kaidan https://invent.kde.org/network/kaidan.git "${{ inputs.ref }}" "${{ inputs.platform }}"
+      - name: Install dependencies
+        run: scripts/craft.sh --install-deps kaidan
+      - name: Build
+        run: scripts/craft.sh --no-cache --options "kaidan.srcDir=$GITHUB_WORKSPACE/work/src/" kaidan
+      - name: Package
+        run: |
+          scripts/craft.sh --package --options "kaidan.srcDir=$GITHUB_WORKSPACE/work/src/" kaidan
+          pkgdir=$(scripts/craft.sh get "packageDestinationDir()" virtual/base | tail -1)
+          mkdir -p out && cp -v "$pkgdir"/*.dmg out/
+      - name: Start app from DMG
+        id: run
+        continue-on-error: true
+        run: |
+          dmg=$(ls out/*.dmg | head -1)
+          hdiutil attach "$dmg" -nobrowse -mountpoint /Volumes/app
+          app=$(ls -d /Volumes/app/*.app | head -1)
+          cp -R "$app" /tmp/
+          hdiutil detach /Volumes/app
+          # hide the Craft root so references to it fail like on a user system
+          mv "work/$(cat work/platform)" work/craft-root-hidden
+          scripts/run-app.sh "/tmp/$(basename "$app")" out/run 30
+          rc=$?
+          mv work/craft-root-hidden "work/$(cat work/platform)"
+          exit $rc
+      - name: SSH
+        if: inputs.ssh == 'always' || (inputs.ssh == 'on-failure' && (failure() || steps.run.outcome == 'failure'))
+        run: scripts/ssh.sh 1 60
+      - name: Collect logs
+        if: always()
+        run: |
+          mkdir -p out
+          cp -R work/$(cat work/platform 2>/dev/null)/logs out/craft-logs 2>/dev/null || true
+          cp ~/Library/Logs/DiagnosticReports/*kaidan* out/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kaidan-${{ inputs.platform }}-${{ inputs.runner }}
+          path: out
+      - name: Result
+        if: always()
+        run: '[ "${{ steps.run.outcome }}" = success ]'

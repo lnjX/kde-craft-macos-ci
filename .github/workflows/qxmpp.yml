@@ -1,0 +1,101 @@
+name: QXmpp macOS (Craft)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: QXmpp git ref
+        default: work/lnj/macos-tests
+      platform:
+        description: Craft platform
+        type: choice
+        options: [macos-64-clang, macos-arm-clang]
+        default: macos-64-clang
+      runner:
+        description: GitHub runner (macos-15 is arm64, x86_64 builds then run under Rosetta like on KDE CI)
+        type: choice
+        options: [macos-15, macos-15-intel, macos-26]
+        default: macos-15
+      repeat:
+        description: ctest --repeat until-fail count
+        default: "20"
+      ssh:
+        description: tmate SSH session
+        type: choice
+        options: [never, on-failure, before-tests, always]
+        default: on-failure
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  build:
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 300
+    env:
+      LANG: en_US.UTF-8
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Allow debugging
+        run: |
+          sudo DevToolsSecurity -enable || true
+          if [ "$(uname -m)" = arm64 ] && [ "${{ inputs.platform }}" = macos-64-clang ]; then
+            sudo softwareupdate --install-rosetta --agree-to-license || true
+          fi
+          uname -a; sw_vers; sysctl -n machdep.cpu.brand_string; python3 --version
+      - uses: actions/cache@v4
+        with:
+          path: work/craft-downloads
+          key: craft-downloads-${{ inputs.platform }}-${{ github.run_id }}
+          restore-keys: craft-downloads-${{ inputs.platform }}-
+      - name: Set up Craft
+        run: scripts/craft.sh setup qxmpp https://invent.kde.org/libraries/qxmpp.git "${{ inputs.ref }}" "${{ inputs.platform }}"
+      - name: Install dependencies
+        run: scripts/craft.sh --install-deps qxmpp
+      - name: Build
+        run: scripts/craft.sh --no-cache --options "qxmpp.srcDir=$GITHUB_WORKSPACE/work/src/" qxmpp
+      - name: SSH before tests
+        if: inputs.ssh == 'before-tests'
+        run: scripts/ssh.sh 1 60
+      - name: Craft test (like KDE CI)
+        id: crafttest
+        continue-on-error: true
+        timeout-minutes: 30
+        run: scripts/craft.sh --test --options "qxmpp.srcDir=$GITHUB_WORKSPACE/work/src/" qxmpp
+      - name: Repeated tests with watchdog
+        id: repeat
+        continue-on-error: true
+        timeout-minutes: 90
+        run: |
+          bdir=$(scripts/craft.sh get "buildDir()" qxmpp | tail -1)
+          echo "build dir: $bdir"
+          scripts/watchdog.sh 120 "$GITHUB_WORKSPACE/debug" &
+          source work/$(cat work/platform)/craft/craftenv.sh > /dev/null || true
+          ctest --test-dir "$bdir" --output-on-failure -j8 --timeout 600 --repeat until-fail:${{ inputs.repeat }} 2>&1 | tee "$GITHUB_WORKSPACE/debug-ctest.log"
+          exit ${PIPESTATUS[0]}
+      - name: SSH
+        if: inputs.ssh == 'always' || (inputs.ssh == 'on-failure' && (failure() || steps.crafttest.outcome == 'failure' || steps.repeat.outcome == 'failure'))
+        run: scripts/ssh.sh 1 60
+      - name: Collect logs
+        if: always()
+        run: |
+          mkdir -p out/debug out/crash-reports
+          cp -R work/$(cat work/platform)/logs out/craft-logs 2>/dev/null || true
+          cp -R debug/. out/debug/ 2>/dev/null || true
+          cp debug-ctest.log out/ 2>/dev/null || true
+          cp ~/Library/Logs/DiagnosticReports/*tst_* ~/Library/Logs/DiagnosticReports/*gst* out/crash-reports/ 2>/dev/null || true
+          sudo cp /Library/Logs/DiagnosticReports/*tst_* out/crash-reports/ 2>/dev/null || true
+          sudo chown -R "$(whoami)" out
+          ls -R out | head -50
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qxmpp-${{ inputs.platform }}-${{ inputs.runner }}
+          path: out
+      - name: Result
+        if: always()
+        run: |
+          echo "craft test: ${{ steps.crafttest.outcome }}, repeated tests: ${{ steps.repeat.outcome }}"
+          [ "${{ steps.crafttest.outcome }}" = success ] && [ "${{ steps.repeat.outcome }}" = success ]
