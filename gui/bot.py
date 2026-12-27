@@ -4,13 +4,14 @@
 # Bot for bob@xmpp.test: accepts subscriptions, answers messages, logs everything.
 # Commands: "file" sends a file via HTTP File Upload, "img" an image, "echo <text>".
 # Received file URLs are downloaded and their size is logged.
-import asyncio, glob, logging, os, ssl
+import os
+os.environ["SSL_CERT_FILE"] = os.path.expanduser("~/gui/ca/ca.crt")
+import asyncio, glob, logging, ssl
 import aiohttp
 from slixmpp import ClientXMPP
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
 CA = os.path.expanduser("~/gui/ca/ca.crt")
-os.environ["SSL_CERT_FILE"] = CA
 
 
 class Bot(ClientXMPP):
