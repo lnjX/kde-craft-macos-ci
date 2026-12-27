@@ -8,7 +8,7 @@
 set -ex
 G=$HOME/gui; mkdir -p $G/data $G/log $G/ca
 cd $G
-brew install -q prosody cliclick > /dev/null
+brew install -q ejabberd cliclick > /dev/null
 python3 -m venv $G/venv && $G/venv/bin/pip install -q slixmpp aiohttp
 
 # test CA + server certificate
@@ -22,44 +22,99 @@ cat ca/xmpp.test.crt ca/ca.crt > ca/xmpp.test.chain.crt
 sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain ca/ca.crt
 echo "127.0.0.1 xmpp.test conference.xmpp.test upload.xmpp.test" | sudo tee -a /etc/hosts
 
-cat > prosody.cfg.lua <<CFG
-local base = "$G"
-data_path = base .. "/data"
-pidfile = base .. "/prosody.pid"
-log = { info = base .. "/log/prosody.log"; debug = base .. "/log/debug.log" }
-interfaces = { "127.0.0.1" }
-c2s_ports = { 5222 }
-s2s_ports = {}
-modules_disabled = { "s2s" }
-modules_enabled = {
-  "roster"; "saslauth"; "tls"; "disco"; "carbons"; "pep"; "private"; "blocklist"; "vcard4";
-  "vcard_legacy"; "version"; "uptime"; "time"; "ping"; "mam"; "csi_simple"; "smacks";
-  "bookmarks"; "lastactivity"; "offline"; "register";
-}
-authentication = "internal_hashed"
-c2s_require_encryption = true
-allow_registration = true
-min_seconds_between_registrations = 0
-archive_expires_after = "never"
-default_archive_policy = true
-ssl = { certificate = base .. "/ca/xmpp.test.chain.crt"; key = base .. "/ca/xmpp.test.key" }
-http_interfaces = { "127.0.0.1" }
-https_interfaces = { "127.0.0.1" }
-http_ports = {}
-https_ports = { 5281 }
-https_ssl = { certificate = base .. "/ca/xmpp.test.chain.crt"; key = base .. "/ca/xmpp.test.key" }
-http_external_url = "https://xmpp.test:5281/"
-VirtualHost "xmpp.test"
-Component "conference.xmpp.test" "muc"
-  modules_enabled = { "muc_mam" }
-Component "upload.xmpp.test" "http_file_share"
-  http_file_share_size_limit = 50 * 1024 * 1024
-  http_host = "xmpp.test"
-  http_external_url = "https://xmpp.test:5281/"
+cat ca/xmpp.test.crt ca/xmpp.test.key ca/ca.crt > ca/server.pem
+E=$(brew --prefix)/etc/ejabberd
+cat > $E/ejabberd.yml <<CFG
+hosts:
+  - xmpp.test
+loglevel: info
+certfiles:
+  - $G/ca/server.pem
+listen:
+  - port: 5222
+    ip: "127.0.0.1"
+    module: ejabberd_c2s
+    max_stanza_size: 262144
+    starttls_required: true
+  - port: 5281
+    ip: "127.0.0.1"
+    module: ejabberd_http
+    tls: true
+    request_handlers:
+      /upload: mod_http_upload
+s2s_access: none
+acl:
+  local:
+    user_regexp: ""
+access_rules:
+  local:
+    allow: local
+  c2s:
+    allow: all
+  muc_create:
+    allow: local
+  register:
+    allow: all
+modules:
+  mod_adhoc: {}
+  mod_avatar: {}
+  mod_blocking: {}
+  mod_bosh: {}
+  mod_caps: {}
+  mod_carboncopy: {}
+  mod_client_state: {}
+  mod_disco: {}
+  mod_http_upload:
+    host: upload.xmpp.test
+    put_url: "https://xmpp.test:5281/upload"
+    docroot: $G/upload
+    max_size: 52428800
+    custom_headers:
+      "Access-Control-Allow-Origin": "*"
+  mod_last: {}
+  mod_mam:
+    db_type: mnesia
+    assume_mam_usage: true
+    default: always
+  mod_muc:
+    host: conference.xmpp.test
+    access:
+      - allow
+    access_admin:
+      - allow: local
+    access_create: muc_create
+    access_persistent: muc_create
+    access_mam:
+      - allow
+    default_room_options:
+      mam: true
+  mod_offline:
+    access_max_user_messages: max_user_offline_messages
+  mod_ping: {}
+  mod_privacy: {}
+  mod_private: {}
+  mod_pubsub:
+    access_createnode: local
+    plugins:
+      - flat
+      - pep
+    force_node_config:
+      storage:bookmarks:
+        access_model: whitelist
+  mod_push: {}
+  mod_roster:
+    versioning: true
+  mod_sic: {}
+  mod_stream_mgmt:
+    resend_on_timeout: if_offline
+  mod_vcard: {}
+  mod_vcard_xupdate: {}
+  mod_version: {}
 CFG
-prosody --config $G/prosody.cfg.lua -D
-sleep 3
-for u in alice bob; do prosodyctl --config $G/prosody.cfg.lua register $u xmpp.test test1234; done
+mkdir -p $G/upload
+ejabberdctl start
+ejabberdctl started
+for u in alice bob; do ejabberdctl register $u xmpp.test test1234; done
 
 # test files
 mkdir -p ~/Documents/test-files
@@ -70,7 +125,7 @@ mkfile 3m ~/Documents/test-files/big.bin
 ls -la ~/Documents/test-files
 
 # bot for bob
-nohup $G/venv/bin/python3 $GITHUB_WORKSPACE/gui/bot.py > $G/log/bot.log 2>&1 &
+sleep 1; nohup $G/venv/bin/python3 $GITHUB_WORKSPACE/gui/bot.py > $G/log/bot.log 2>&1 &
 sleep 5; cat $G/log/bot.log
 
 # screenshot branch
