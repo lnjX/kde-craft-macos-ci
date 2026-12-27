@@ -15,10 +15,10 @@ index 7bbf5652d..6500fc120 100644
          self.runtimeDependencies["libs/qt/qtdeclarative"] = None
 diff --git a/libs/gst-plugins-bad/gst-plugins-bad.py b/libs/gst-plugins-bad/gst-plugins-bad.py
 new file mode 100644
-index 000000000..64ecc7c00
+index 000000000..a835d0475
 --- /dev/null
 +++ b/libs/gst-plugins-bad/gst-plugins-bad.py
-@@ -0,0 +1,59 @@
+@@ -0,0 +1,60 @@
 +# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
 +#
 +# SPDX-License-Identifier: CC0-1.0
@@ -57,6 +57,7 @@ index 000000000..64ecc7c00
 +            "-Dexamples=disabled",
 +            "-Dtests=disabled",
 +            "-Ddtls=enabled",
++            "-Dgl=enabled",
 +            "-Dsrtp=enabled",
 +        ]
 +        if CraftCore.compiler.platform.isMacOS:
