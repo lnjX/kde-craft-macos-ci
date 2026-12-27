@@ -35,7 +35,7 @@ PY
     cm -c -i --options virtual.ignored=True --update craft
     # optional local blueprint changes, e.g. to test fixes before upstreaming
     if [ -n "$BLUEPRINT_PATCH" ] && [ -f "$GITHUB_WORKSPACE/patches/$BLUEPRINT_PATCH" ]; then
-        bp=$(find "$W/$platform/etc/blueprints/locations" -maxdepth 1 -name "craft-blueprints-kde" | head -1)
+        bp=$(find "$W/blueprints" "$W/$platform/etc/blueprints" -maxdepth 2 -type d -name "craft-blueprints-kde" 2>/dev/null | head -1)
         echo "applying patches/$BLUEPRINT_PATCH in $bp"
         git -C "$bp" apply -v "$GITHUB_WORKSPACE/patches/$BLUEPRINT_PATCH"
     fi
