@@ -24,9 +24,16 @@ on:
         type: choice
         options: [never, on-failure, always]
         default: on-failure
+      ssh_minutes:
+        description: Maximum SSH session length in minutes
+        default: "60"
+      gui:
+        description: Set up the GUI test environment (Prosody, bot, cliclick) before the SSH session
+        type: boolean
+        default: false
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 jobs:
@@ -78,9 +85,13 @@ jobs:
           rc=$?
           mv work/craft-root-hidden "work/$(cat work/platform)"
           exit $rc
+      - name: GUI test setup
+        if: inputs.gui
+        continue-on-error: true
+        run: gui/setup.sh
       - name: SSH
         if: inputs.ssh == 'always' || (inputs.ssh == 'on-failure' && (failure() || steps.run.outcome == 'failure'))
-        run: scripts/ssh.sh 1 60
+        run: scripts/ssh.sh 1 ${{ inputs.ssh_minutes }}
       - name: Collect logs
         if: always()
         run: |
