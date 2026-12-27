@@ -1,0 +1,25 @@
+name: Diagnostics
+
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: script to run, relative to the repository
+        default: diag/resolv/run.sh
+      runner:
+        type: choice
+        options: [macos-15, macos-15-intel, macos-26]
+        default: macos-15
+
+jobs:
+  run:
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare
+        run: |
+          if [ "$(uname -m)" = arm64 ]; then sudo softwareupdate --install-rosetta --agree-to-license || true; fi
+          sw_vers; uname -m
+      - name: Run
+        run: bash "${{ inputs.script }}"
