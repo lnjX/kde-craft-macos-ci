@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(typeinfo-diag CXX)
+set(CMAKE_CXX_STANDARD 20)
+find_package(QXmppQt6 REQUIRED)
+add_executable(typeinfo-diag main.cpp)
+target_link_libraries(typeinfo-diag QXmpp::QXmpp)
