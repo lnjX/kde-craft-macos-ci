@@ -15,10 +15,10 @@ index 7bbf5652d..6500fc120 100644
          self.runtimeDependencies["libs/qt/qtdeclarative"] = None
 diff --git a/libs/gst-plugins-bad/gst-plugins-bad.py b/libs/gst-plugins-bad/gst-plugins-bad.py
 new file mode 100644
-index 000000000..8fb8e3b33
+index 000000000..64ecc7c00
 --- /dev/null
 +++ b/libs/gst-plugins-bad/gst-plugins-bad.py
-@@ -0,0 +1,55 @@
+@@ -0,0 +1,59 @@
 +# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
 +#
 +# SPDX-License-Identifier: CC0-1.0
@@ -68,18 +68,22 @@ index 000000000..8fb8e3b33
 +            return False
 +        if CraftCore.compiler.platform.isMacOS:
 +            # Move the plugins to plugins/gstreamer like libs/gstreamer does, so codesign accepts them in the app bundle.
++            # Only move the plugins, lib/gstreamer-1.0/include contains headers of the GStreamer libraries.
 +            plugins = self.imageDir() / "lib/gstreamer-1.0"
 +            if plugins.is_dir():
-+                if not utils.mergeTree(plugins, self.imageDir() / "plugins/gstreamer"):
++                if not utils.createDir(self.imageDir() / "plugins/gstreamer"):
 +                    return False
++                for plugin in plugins.glob("*.dylib"):
++                    if not utils.moveFile(plugin, self.imageDir() / "plugins/gstreamer" / plugin.name):
++                        return False
 +        return True
 +
 diff --git a/libs/gst-plugins-base/gst-plugins-base.py b/libs/gst-plugins-base/gst-plugins-base.py
 new file mode 100644
-index 000000000..045c8c901
+index 000000000..d45abdab3
 --- /dev/null
 +++ b/libs/gst-plugins-base/gst-plugins-base.py
-@@ -0,0 +1,62 @@
+@@ -0,0 +1,66 @@
 +# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
 +#
 +# SPDX-License-Identifier: CC0-1.0
@@ -136,18 +140,22 @@ index 000000000..045c8c901
 +            return False
 +        if CraftCore.compiler.platform.isMacOS:
 +            # Move the plugins to plugins/gstreamer like libs/gstreamer does, so codesign accepts them in the app bundle.
++            # Only move the plugins, lib/gstreamer-1.0/include contains headers of the GStreamer libraries.
 +            plugins = self.imageDir() / "lib/gstreamer-1.0"
 +            if plugins.is_dir():
-+                if not utils.mergeTree(plugins, self.imageDir() / "plugins/gstreamer"):
++                if not utils.createDir(self.imageDir() / "plugins/gstreamer"):
 +                    return False
++                for plugin in plugins.glob("*.dylib"):
++                    if not utils.moveFile(plugin, self.imageDir() / "plugins/gstreamer" / plugin.name):
++                        return False
 +        return True
 +
 diff --git a/libs/gst-plugins-good/gst-plugins-good.py b/libs/gst-plugins-good/gst-plugins-good.py
 new file mode 100644
-index 000000000..4770da7f5
+index 000000000..3a7a7be72
 --- /dev/null
 +++ b/libs/gst-plugins-good/gst-plugins-good.py
-@@ -0,0 +1,63 @@
+@@ -0,0 +1,67 @@
 +# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
 +#
 +# SPDX-License-Identifier: CC0-1.0
@@ -205,10 +213,14 @@ index 000000000..4770da7f5
 +            return False
 +        if CraftCore.compiler.platform.isMacOS:
 +            # Move the plugins to plugins/gstreamer like libs/gstreamer does, so codesign accepts them in the app bundle.
++            # Only move the plugins, lib/gstreamer-1.0/include contains headers of the GStreamer libraries.
 +            plugins = self.imageDir() / "lib/gstreamer-1.0"
 +            if plugins.is_dir():
-+                if not utils.mergeTree(plugins, self.imageDir() / "plugins/gstreamer"):
++                if not utils.createDir(self.imageDir() / "plugins/gstreamer"):
 +                    return False
++                for plugin in plugins.glob("*.dylib"):
++                    if not utils.moveFile(plugin, self.imageDir() / "plugins/gstreamer" / plugin.name):
++                        return False
 +        return True
 +
 diff --git a/libs/libsrtp/libsrtp.py b/libs/libsrtp/libsrtp.py
