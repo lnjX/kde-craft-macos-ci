@@ -40,6 +40,8 @@ if ($args[0] -eq 'setup') {
     $config = $config -replace '(?m)^CodeSigning/WindowsCustomSignCommand\s*=.*$', ''
     $config = $config -replace '(?m)^ContinuousIntegration/UpdateRepository\s*=.*$', 'ContinuousIntegration/UpdateRepository = False'
     $config = $config -replace '(?m)^Paths/DownloadDir\s*=\s*Z:.*$', 'Paths/DownloadDir = C:/craft-downloads/'
+    # packages built here are kept between runs, see cache.py
+    $config = $config -replace '(?m)^Packager/CacheDir\s*=.*$', "Packager/CacheDir = C:/craft-binary`nPackager/PackageSrc = False"
     Set-Content CraftConfig.ini $config
 
     Invoke-CraftMaster --setup

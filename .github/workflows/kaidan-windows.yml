@@ -43,18 +43,48 @@ jobs:
     steps:
       - run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
+      # hashFiles() is only available in steps
+      - shell: bash
+        run: echo "BINARY_KEY=craft-binary-${{ inputs.platform }}-${{ inputs.blueprint_patch != '' && hashFiles(format('patches/{0}', inputs.blueprint_patch)) || 'none' }}" >> $GITHUB_ENV
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - uses: actions/cache@v4
+      # packages downloaded from KDE's binary cache; renewed weekly
+      - id: week
+        run: '"week=$(Get-Date -UFormat %G-%V)" >> $env:GITHUB_OUTPUT'
+      - id: downloads
+        uses: actions/cache/restore@v4
         with:
           path: C:\craft-downloads
-          key: craft-downloads-kaidan-${{ inputs.platform }}-${{ github.run_id }}
-          restore-keys: craft-downloads-kaidan-${{ inputs.platform }}-
+          key: craft-downloads-${{ inputs.platform }}-${{ steps.week.outputs.week }}
+      # packages built here because KDE's binary cache does not provide them
+      - id: binary
+        uses: actions/cache/restore@v4
+        with:
+          path: C:\craft-binary
+          key: ${{ env.BINARY_KEY }}-${{ github.run_id }}
+          restore-keys: ${{ env.BINARY_KEY }}-
+      - name: Prune binary cache
+        run: python windows/cache.py C:\craft-binary prune
       - name: Set up Craft
         run: windows/craft.ps1 setup kaidan https://invent.kde.org/network/kaidan.git "${{ inputs.ref }}" "${{ inputs.platform }}" "${{ inputs.blueprint_patch }}"
       - name: Install dependencies
-        run: windows/craft.ps1 --install-deps kaidan
+        run: windows/craft.ps1 --create-cache --install-deps kaidan
+      # Save right away, also if a later package or step fails.
+      - name: Check binary cache
+        id: check
+        if: always()
+        run: python windows/cache.py C:\craft-binary check
+      - uses: actions/cache/save@v4
+        if: always() && steps.check.outputs.changed == 'true'
+        with:
+          path: C:\craft-binary
+          key: ${{ env.BINARY_KEY }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/cache/save@v4
+        if: success() && steps.downloads.outputs.cache-hit != 'true'
+        with:
+          path: C:\craft-downloads
+          key: craft-downloads-${{ inputs.platform }}-${{ steps.week.outputs.week }}
       - name: Build
         run: windows/craft.ps1 --no-cache --options "kaidan.srcDir=C:/Craft/src/" kaidan
       - name: Package
