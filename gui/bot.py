@@ -15,7 +15,7 @@ CA = os.path.expanduser("~/gui/ca/ca.crt")
 class Bot(ClientXMPP):
     def __init__(self):
         super().__init__("bob@xmpp.test/bot", "test1234")
-        self.ssl_context.load_verify_locations(CA)
+        self.ca_certs = CA
         for p in ["xep_0030", "xep_0066", "xep_0084", "xep_0153", "xep_0199", "xep_0280", "xep_0363", "xep_0045", "xep_0447"]:
             try:
                 self.register_plugin(p)
