@@ -10,6 +10,7 @@ from slixmpp import ClientXMPP
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
 CA = os.path.expanduser("~/gui/ca/ca.crt")
+os.environ["SSL_CERT_FILE"] = CA
 
 
 class Bot(ClientXMPP):
@@ -32,7 +33,7 @@ class Bot(ClientXMPP):
         logging.info("bot online")
 
     async def upload(self, path):
-        url = await self["xep_0363"].upload_file(path, domain="upload.xmpp.test", ssl=ssl.create_default_context(cafile=CA))
+        url = await self["xep_0363"].upload_file(path, domain="upload.xmpp.test")
         return url
 
     async def message(self, msg):
