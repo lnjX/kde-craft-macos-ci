@@ -16,7 +16,7 @@ openssl req -x509 -newkey rsa:2048 -nodes -days 30 -subj "/CN=Kaidan GUI Test CA
     -addext "keyUsage=critical,keyCertSign,cRLSign" \
     -keyout ca/ca.key -out ca/ca.crt
 openssl req -newkey rsa:2048 -nodes -subj "/CN=xmpp.test" -keyout ca/xmpp.test.key -out ca/xmpp.test.csr
-printf "subjectAltName=DNS:xmpp.test,DNS:*.xmpp.test\nextendedKeyUsage=serverAuth,clientAuth\nbasicConstraints=CA:FALSE\n" > ca/ext.cnf
+printf "subjectAltName=DNS:xmpp.test,DNS:*.xmpp.test\nextendedKeyUsage=serverAuth,clientAuth\nbasicConstraints=CA:FALSE\nauthorityKeyIdentifier=keyid\nsubjectKeyIdentifier=hash\n" > ca/ext.cnf
 openssl x509 -req -in ca/xmpp.test.csr -CA ca/ca.crt -CAkey ca/ca.key -CAcreateserial -days 30 -extfile ca/ext.cnf -out ca/xmpp.test.crt
 cat ca/xmpp.test.crt ca/ca.crt > ca/xmpp.test.chain.crt
 sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain ca/ca.crt
