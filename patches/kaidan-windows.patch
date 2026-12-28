@@ -32,10 +32,10 @@ index 7f4124ffcdca3854329d70c48cf2213f2243c52c..4b534481350ea8ae8a4bb06175158a71
          self.buildDependencies["virtual/base"] = None
          self.buildDependencies["kde/frameworks/extra-cmake-modules"] = None
 diff --git a/kde/unreleased/kaidan/kaidan.py b/kde/unreleased/kaidan/kaidan.py
-index 6500fc120d7af12e8833c88efa2ba9a9e29dd8f5..0821cd5cac4bc41e77acffe1cb3e99514c83f6a0 100644
+index 6500fc120d7af12e8833c88efa2ba9a9e29dd8f5..b014c5867a592f73195baa8b4e49b3384be34f86 100644
 --- a/kde/unreleased/kaidan/kaidan.py
 +++ b/kde/unreleased/kaidan/kaidan.py
-@@ -58,6 +58,12 @@ class Package(CMakePackageBase):
+@@ -58,6 +58,19 @@ class Package(CMakePackageBase):
              self.blacklist_file.append(self.blueprintDir() / "excludelist_mac.txt")
              self.addExecutableFilter(r"(bin|libexec)/(?!(kaidan|update-mime-database|kioworker)).*")
  
@@ -47,5 +47,12 @@ index 6500fc120d7af12e8833c88efa2ba9a9e29dd8f5..0821cd5cac4bc41e77acffe1cb3e9951
 +            # Windows takes the name and icon shown in notifications from the start menu entry with their app ID.
 +            # KNotifications uses the application name as the app ID.
 +            self.defines["shortcuts"] = [{"name": "Kaidan", "target": "bin/kaidan.exe", "appId": "kaidan"}]
++            # open XMPP URIs with Kaidan
++            self.defines["registry_hook"] = (
++                """WriteRegStr SHCTX "Software\\Classes\\xmpp" "" "URL:XMPP"\n"""
++                """WriteRegStr SHCTX "Software\\Classes\\xmpp" "URL Protocol" ""\n"""
++                """WriteRegStr SHCTX "Software\\Classes\\xmpp\\DefaultIcon" "" "$INSTDIR\\bin\\kaidan.exe,0"\n"""
++                """WriteRegStr SHCTX "Software\\Classes\\xmpp\\shell\\open\\command" "" '"$INSTDIR\\bin\\kaidan.exe" "%1"'\n"""
++            )
  
          return super().createPackage()
