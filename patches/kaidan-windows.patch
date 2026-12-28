@@ -1,0 +1,18 @@
+diff --git a/kde/unreleased/kaidan/kaidan.py b/kde/unreleased/kaidan/kaidan.py
+index 6500fc120..48a7672f3 100644
+--- a/kde/unreleased/kaidan/kaidan.py
++++ b/kde/unreleased/kaidan/kaidan.py
+@@ -58,6 +58,12 @@ class Package(CMakePackageBase):
+             self.blacklist_file.append(self.blueprintDir() / "excludelist_mac.txt")
+             self.addExecutableFilter(r"(bin|libexec)/(?!(kaidan|update-mime-database|kioworker)).*")
+ 
+-        self.defines["executable"] = r"bin\kaidan.exe"
++        if CraftCore.compiler.platform.isWindows:
++            icon = self.buildDir() / "src/app/kaidan.ico"
++            if icon.exists():
++                self.defines["icon"] = icon
++            # Windows only shows notifications of apps having a start menu entry with an app ID.
++            # KNotifications uses the application name as the app ID.
++            self.defines["shortcuts"] = [{"name": "Kaidan", "target": "bin/kaidan.exe", "appId": "kaidan"}]
+ 
+         return super().createPackage()

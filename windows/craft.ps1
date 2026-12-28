@@ -47,11 +47,12 @@ if ($args[0] -eq 'setup') {
 
     Invoke-CraftMaster --setup
     Invoke-CraftMaster -c -i --options virtual.ignored=True --update craft
-    if ($patch) {
-        $bp = Get-ChildItem "$W\blueprints", "$W\$platform\etc\blueprints" -Directory -Recurse -Depth 2 -Filter craft-blueprints-kde -ErrorAction SilentlyContinue |
-            Select-Object -First 1
-        Write-Host "applying patches/$patch in $($bp.FullName)"
-        git -C $bp.FullName apply -v "$env:GITHUB_WORKSPACE\patches\$patch"
+    $bp = Get-ChildItem "$W\blueprints", "$W\$platform\etc\blueprints" -Directory -Recurse -Depth 2 -Filter craft-blueprints-kde -ErrorAction SilentlyContinue |
+        Select-Object -First 1
+    # kaidan-windows.patch only changes Kaidan's packaging, so it is not part of the cache key
+    foreach ($name in @($patch, 'kaidan-windows.patch') | Where-Object { $_ }) {
+        Write-Host "applying patches/$name in $($bp.FullName)"
+        git -C $bp.FullName apply -v "$env:GITHUB_WORKSPACE\patches\$name"
         if ($LASTEXITCODE -ne 0) { exit 1 }
     }
     exit 0
