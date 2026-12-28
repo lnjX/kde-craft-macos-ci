@@ -775,3 +775,943 @@ im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
     [90m<[0m[34mpayload[0m[90m>[0mbN0biuhS788UkczS/SvQWa8QpWOkbpWyF0e/FwH1V7xd+Cp+opXf1pTadS0ElK3mUOUkMtuEwxbdkOCSyZNdQx27amDHbSSYRatC7NxzBRJM9buCp6QnVw9a76KuyU5DVOJ49Gm3WdnRzwIuvcN4dU54xueB0GOK4737z5gZQ3Nby4vC/HPvWq8OKzAw+IUGsrmdN44DQgeKkhRDy2bEreKJjd7d3bY+TJVU0KoeuJ5PzTlabAc6Spxn5+98YYFAMk1ta7frRo7r0n0KZaHcTIHS50dCfoEwJ96PlTMdNG2FSI7Xnsk3GNFxUeAvZgphuobpqnkKXYF+rLqwY55Uo6Fg9inpFu6w7n869lnoTZ00/C0Sq4BOS4kMdmpj++bDBOEaKZdUYkYNi8zFbD+w08bT8OAoNSexe1YhUVD8GmjtXTjjbXtPxGF4dbZ/58xK75v9K2+G0Hqng2EuWEo6idO3tmqg/nT/tPfDFdgYE3c8osgG0C/AhZhKFn85ihu/BGMGPklpKC+0csQOMCS7dQ==[90m</[0m[34mpayload[0m[90m>[0m
   [90m</[0m[34mencrypted[0m[90m>[0m
 [90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+  [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469828803972"[0m[90m/>[0m
+  [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469828803972"[0m[90m/>[0m
+  [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEB3mi3K+g0Ycb22ZrsedxY8SaAgHEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkC2/bAtGPHXq+A772xEE+usJ600hfoBNY39xgwDSlAOtsvE3ZAXvKlqUGQ542xcjx/6ScRtuvoahMVxG7lUV8L2[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEFXLpa9mVjlVbfSi4qPGpLYSaAgHEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkCddc6gw5LAmfrVmZSR9EpKLiGrCdYJrJmS2V7FugA47HaqYJ1Rqyp1XjCTAS+BUkqj55LWjX51jE0f6uX+pGSN[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+    [90m<[0m[34mpayload[0m[90m>[0mUnynzwExOu5+IebYLrcwdtJpsia8x77V66/uk6mO7dk7or4mvg9D4U0h6pwZX+DrtSJ4f/E4kgnwgnKIGiZqEPZt5YONKX3rj65bj5BlJ1N/yfayYdNjpu5ZMzoCb/yTueuBspDt3Iw/LD/vAy2O4waRlzqDvbkdr7pGsOhaQnrYHhW0Rl9TwLsbEztaOx6dTKbMTGXsPqSF0xD8qLE2vTDQs33fQ+WqHLmq+0euBa+9+r4vWCtkwuqP5ryS7f6F[0m[90m…[88 characters elided]…[0m34mOliQ0mAXw4dDRF/RLKyCNWCPm7ZbjVRy9IjR/TYFMur4HPyM9vyQA8y7AmR7ZCx23rPQU3cTLqMCzlaMz/bf/mk2e7Of/FWzLgcVvzj4y7cRgoTreNoes+2IeSbzDUPKva1QgjPbUGqyrsXn4GssO/Z963BHz8nInNk77EBbI+jW3h8Ef9rSXvMT5YLdvPHnxCCa7F+baZVsxB1sMxjy7pWE/qgKyd+qbOOs27fLR7dAgbmaIPdrEkfpmjg==[90m</[0m[34mpayload[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34mactive[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:csi:0"[0m[90m/>[0m
+qrc:/qt/qml/im/kaidan/kaidan/RosterPage.qml:258:3: QML ChatPage: Created graphical object was not placed in the graphics scene.
+qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.1 nonfree and unredistributable
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx26"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.devicelist"[0m[90m/>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx27"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:devices"[0m[90m/>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx28"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.devicelist"[0m[90m/>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx29"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:devices"[0m[90m/>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/runner/gui/home-a/Music/Kaidan/20261228_144641.m4a':
+  Metadata:
+    major_brand     : iso4
+    minor_version   : 512
+    compatible_brands: iso4isomiso2mp41
+    encoder         : Lavf63.16.100
+  Duration: 00:00:32.73, start: 0.000000, bitrate: 55 kb/s
+  Stream #0:0[0x1](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 53 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx30"[0m [36mtype[0m[90m=[0m[32m"set"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"submit"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mtype[0m[90m=[0m[32m"hidden"[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0murn:xmpp:mam:2[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mtype[0m[90m=[0m[32m"jid-single"[0m [36mvar[0m[90m=[0m[32m"with"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0mdavedave@xmpp.test[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+    [90m<[0m[34mset[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/rsm"[0m[90m>[0m
+      [90m<[0m[34mmax[0m[90m>[0m40[90m</[0m[34mmax[0m[90m>[0m
+    [90m</[0m[34mset[0m[90m>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx26"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.devicelist"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mlist[0m [36mxmlns[0m[90m=[0m[32m"eu.siacs.conversations.axolotl"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1577899967"[0m[90m/>[0m
+        [90m</[0m[34mlist[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx27"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:devices"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mdevices[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1577899967"[0m [36mlabel[0m[90m=[0m[32m"Kaidan (macOS Sequoia)"[0m [36mlabelsig[0m[90m=[0m[32m"lQjFkHwF6GWkGLJrcVkBrmi3L7p2PDsid7mAeeNzvEF0ociLJQS0QzbFjDOdRkgS6tQRJcof/xfCfVBSmAxaAw=="[0m[90m/>[0m
+        [90m</[0m[34mdevices[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx28"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.devicelist"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mlist[0m [36mxmlns[0m[90m=[0m[32m"eu.siacs.conversations.axolotl"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1926011133"[0m[90m/>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1694898639"[0m[90m/>[0m
+        [90m</[0m[34mlist[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx29"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:devices"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mdevices[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1926011133"[0m [36mlabel[0m[90m=[0m[32m"Kaidan (macOS Sequoia)"[0m [36mlabelsig[0m[90m=[0m[32m"rIj4hnDyezclwQrdLcTlbRPzxQexG745pmYbkV+u1uq1HMARIHNTVmea96un/6yVKVPdx1Q8DHLe3fFXIWRHDQ=="[0m[90m/>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1694898639"[0m [36mlabel[0m[90m=[0m[32m"Kaidan (macOS Sequoia)"[0m [36mlabelsig[0m[90m=[0m[32m"rks6Nf3L7DehovaPs9kD4SQ7naMj8p2+4IT0aa68zmfk9NdbkQiWWP/dIhkwfkxr9F4p2/y7J2NE7Do6lrtzCg=="[0m[90m/>[0m
+        [90m</[0m[34mdevices[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx35"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:bundles"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"1926011133"[0m[90m/>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468357189474"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mtype[0m[90m=[0m[32m"chat"[0m [36mid[0m[90m=[0m[32m"282a1c93-17de-4412-8b93-543889af5149"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468357189474"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468357189474"[0m[90m/>[0m
+        [90m<[0m[34morigin-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mid[0m[90m=[0m[32m"282a1c93-17de-4412-8b93-543889af5149"[0m[90m/>[0m
+        [90m<[0m[34mencryption[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:eme:0"[0m [36mnamespace[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m/>[0m
+        [90m<[0m[34mfallback[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:fallback:0"[0m [36mfor[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mbody[0m[90m/>[0m
+        [90m</[0m[34mfallback[0m[90m>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1577899967"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCCEQARogZJ8A9y/gYhGdZEopR3DUdm9VhDwYlF5CB0LDFhPGUxkiILd5kZzBRRSGvA7WHJDdZ/v8lY/WRkKx6LSQgqiNxUwcKnwKEKRw5snJElq+bJSF/m/JOYUSaAgAEAAaIINQiwomnpS3U/K/pwDSViscPRX8Wf0x4g44fj+sTv9FIkB15PwJXepr/U7Jrx0YNcuG2D+yqx6IAwV+3ZfjYERWd1vjEXlQ+zbL/ZTXznmpg0+8TF1gbceaXm2mkyv+AHrB[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mfAZxA0ibllPQld2/76eosNvX3mFsKFVjcwZVtALS2aYhUloiZS3ib/oyXF85Fy8XmwdtAWbSCmEeSz6+T9R5WtNyPiG4Scj/ENZmB5GMSttb5/LrtmBLEA2qXItMSGC25l0eG4Ide4Yg4Jj8Y6isfaoLNHqvk3qzI/4KSZDLhbNO27ERYRDCiv6uTbRbCHNQrcMQ9hsEf7S8vV2dvDiI0ZkSdFDQ+PWQnFwVnM0Z5Wizz3o9R2J1mPjj6D/qXaN8[0m[90m…[344 characters elided]…[0mMFlkg/syQUSyRbQmQramESUmDs7QWKJZL5IQI17pYOi+STrmx8RYsqJTQ5lrqGasp0n9pyEYvFsLqjJ7jgrecVx6NFIVcxUQJFkDRcjtm8NFS0W60TNK8xvIJIbxatMLZb/1qzuyxhHAtSyVVXnDMqqTA43NjUbAFZBeLxFzWiblFxo4QZeyWFJ0nleDOYmr7Qmj1+x5Hv+RVRNM2+aJf0caETJWlYcKduSRG195/9Fksw/NkE+2KJupbACo8Q==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+        [90m<[0m[34mbody[0m[90m>[0mThis message is encrypted with OMEMO 2 but could not be decrypted[90m</[0m[34mbody[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:32:37.189474Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468357209245"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468357209245"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468357209245"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChBY6ZKrd+e57U2wzgRAsk3fElgIABAAGiD3p0Rxqznd+oA7igdvZ5aU1Yn94e1dPPe9N9ORIBbjEiIwZRDJc4ZVfsOiWTaYJpSmX8NUC3VT3G8+iIcocm/L1tReVN6j+eppM/Fu1JJXSsmk[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:32:37.209245Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468357221987"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468357221987"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468357221987"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChCfVZRFTBLyI7yNTGGsXhgDEmgIARAAGiD3p0Rxqznd+oA7igdvZ5aU1Yn94e1dPPe9N9ORIBbjEiJAn98+dUBdLiLa27USlOphVdSNsWRojuNR5XQrvq/ygafrgrU1xZbQX0BYdabMfWLNRYhJ9mHcb+9+6Zw5U2k2jA==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mt4EpYyFODOIZN/XzOkP3/jC/zgljAqdXPrkQOgcp1aGJrBQN+Mr+cTTpM2ccdvzEGMAOy4SfJLP2ULNpdK7HHF2/j0u60XgsahxxWH3lwBM4UMDyIA4Wt4Qpxg/ukoQLi+ZzVV2cpPOtqkqGn6VNNI33oK1pPgrT8vDIISOW43M9T43tCMR+i4CkwwRLbpzKIIOWcfHctUSBG0EAggZhKGGcL2o+coukaCx5jRLDObrv3ntSlStIe9NAkOECEhEeVyuw15EeiXDZjQmvY2RSDlc/S5AqgU7yYPKIa2qGb0Zp7euoANtXnT5OeOhw/BLmHf2lKQHMglSZOuU7BgNUTW0u73W+RfHVG3xoyALElJs=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:32:37.221987Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468373750543"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468373750543"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468373750543"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChCDHyGU9bduoo1pRETkcRy4EmgIAhAAGiD3p0Rxqznd+oA7igdvZ5aU1Yn94e1dPPe9N9ORIBbjEiJA9owyZdzLhOIk5INeVJCM+eA0YNlVAznjQvK3Kj8N4IhjQm8veZt/lF3jGgIZx6j8UAUa2KG8FjSsWkFhdpXD9Q==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mVJJpREAbnqcCbiDjuMyv+TIBzBccmIBhfEo40VKxXxQ3ZEdKA3NZz9UEzndFq2SQM7fbKld2wh1SaAsbBIqWUKlQ4fIZ/4Wg4wnWc5I2f/v6WuA4zeYPBlP+MKhasbkWEYMDy4J08Y+1BWiLrxaqYR3KCnjde3AwcM1FMWZdZDGBuO4zIr3/CmpDyETrR5I0KHD1r/955Lq6bPpC3oj5VO6mJ9U6HaFujD8T+62rboTF94bnV28j60vPEwxW1tnc6nzv5WzTRyPyPyo39k2LsdJobVPcFeTydd2q7ynGXveNCZB+kpCYFJxFchOLeCinHd2wa+W+4Uiw6zF35IZRRU4Awe50Ycruxc8q7p09WSMuJFhNGEIOwT/tR+SKNMgsCfH1G6pqhQvALmg5F/dRgkmcJCoBRC0GMYTDbPUQZQRXR6h4AKl0ZkNjdJMCSHLHN4YylcAAUxVkbUUC4zYa4Q==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:32:53.750543Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468394647461"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m [36mid[0m[90m=[0m[32m"9fe5d2e6-d4d2-4e95-a258-1c8f5550756b"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468394647461"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468394647461"[0m[90m/>[0m
+        [90m<[0m[34morigin-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mid[0m[90m=[0m[32m"9fe5d2e6-d4d2-4e95-a258-1c8f5550756b"[0m[90m/>[0m
+        [90m<[0m[34mencryption[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:eme:0"[0m [36mnamespace[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m/>[0m
+        [90m<[0m[34mfallback[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:fallback:0"[0m [36mfor[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mbody[0m[90m/>[0m
+        [90m</[0m[34mfallback[0m[90m>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChCvrkQsGd1my2wMKIphzxDLEmgIBhAAGiD3p0Rxqznd+oA7igdvZ5aU1Yn94e1dPPe9N9ORIBbjEiJA3dzIAYwVp0XjvncVFXfzzuX3u3FqaVDAivXfc5HX5mNsX03/X5W3ugAW/0loomlz5d5l4aq1hMCDIjWOeu+kQg==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mF9k15sZdlABSQWl9RPHbWJbd6NTCz0ESJAtGl3pX0O8M3A+tb9KlSyj19G3ayJVuz0dGSdNw6EbN2P1s/jk9xZNKule8ZNUoDbDqHeWSM94/MJfOG928scOfO+bfx7Dw4uU99Cu6a0aw1tc0r18Oc0F8/n4e7psGIZLzN5/480V2WbtHXUD7K33bXORqUUt/PLDnCBD1574FXeL2uIXkL6NWetStMDJsET1ecRvw4dBn5obmdx/akdLIAPt32BMT[0m[90m…[108 characters elided]…[0mHlPUUnWdtm6LT9bjAqNOaqjT/ieEaxq51CtE2fH7liueyluyK8jLpmlteUF1rmZrAo2NdtAE6QQxep/GnbFrv4iOcUjBg+cc3DFx3qLy/7GRiP1hA06VXPdUjXQ0AFfoSAA2iuGmbEIMfq/TcGhdkMD1OemuJ0tAXWznZ2PdHGJNr7OjZcckxZsSTVwYMY74WYfqyAA6DrYpuX0Cn5KESxVo7vHztTZaX1LOf1gNmvTqt46pBX0xFTyLiSb0ONo=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+        [90m<[0m[34mbody[0m[90m>[0mThis message is encrypted with OMEMO 2 but could not be decrypted[90m</[0m[34mbody[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:33:14.647461Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468394677046"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468394677046"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468394677046"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1577899967"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m[90m>[0mChAtE55muvtW8lPcpyzFMMEgEmgIABAAGiCg8qlsavtSypIZtYdpjL3BXp0Efku50KkKDGIfRLTqUCJAem6Vep4Pegq2MbzWqtcxfaUmL1aMXtm+Jch3qV+Gg5GB5a7NZBrrtXdNgCjn7fHqlnRNkrABhXeoC/8JCxw+yw==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mNKvLcTWuYq5qwiKwCCWuHcEiVD5vlgz/KTreAfFgCuHbWLHDnQtmvifLempcQdXnUVUBvOF/oFrt6qr4DC915CJ+rcGRQU451eLgupKv5AByguNq+PBECcBuzqVgL5HJqID5hYBexMk+igSIiq1KVg884F9nJy/tE0AVV5DBfhgSzZES1z35bgiPBOKoY+LhjZ1AMiMW6ogCP/qD3I9ctWjPsgRaPisVwyNGVhWNL9u7CJKyUtXHs84MoO1mvoTS[0m[90m…[192 characters elided]…[0m4aTSNaTyhNV1rnmPzNCDWsaa8YmG3lM46HGYX/6OW0J2aPN/SA2VSlqSmmIusuUkGLyLD2+iyCCwPEZIH+yzOBUK5/Ay/MhyvyO4Uaqf6JMJ2fEWMuISoSXfasQoZLfMdcAo33L3Ya7633edjV7PmLq1lcdUSqeraQ8+UipE1X1KfvUh4XI09A5kMkQvNV8+e7SLLAwhC2qY0dH7OmzqmOiga5XTom2C9b87Q8iUbZqLl6/MrR8pjhXGgG4OgvMd[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:33:14.677046Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468416207637"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m [36mid[0m[90m=[0m[32m"a169eaa6-2101-4cd8-944e-7092b0543c71"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468416207637"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468416207637"[0m[90m/>[0m
+        [90m<[0m[34morigin-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mid[0m[90m=[0m[32m"a169eaa6-2101-4cd8-944e-7092b0543c71"[0m[90m/>[0m
+        [90m<[0m[34mencryption[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:eme:0"[0m [36mnamespace[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m/>[0m
+        [90m<[0m[34mfallback[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:fallback:0"[0m [36mfor[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mbody[0m[90m/>[0m
+        [90m</[0m[34mfallback[0m[90m>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChDMg0rL+hggxA5qQSwsD7FEEmgIABAHGiB5LmTrGvaKw6JBuMHrUgMGdhQeKqY84vBtO6XJbNNYbyJAXNsKlt1T52onrzSwT/82zlE7xBewuz/0z4Xn82ugxHh6XS4yiNkdVXYz5ccTcGw6OcGqonqqF0AcMZ4TjDiDdA==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mZul8vKHxoG3YW8qULrZsXHdDQXUZr9ztQkRw2RO7G6z602W8qtwN3vz+NemR/xIlI+BecoP56Zb2ODPgnLtyqpVMkz4RDAdDByfmgQF3iNjUukt/jzOIf4ph9hJYWkep4P/hjzcsXe1fgWYmodYGn5OevUOyaKvcVuXbwxdjDcUtyYRMIBdjhvB49mgfESXf+Q/S4TyqqSeKWD8oWlZDPAmOZLDaPG2CH0PVX5sDgRsM/ZPxChraS5TcCUKjw9Ts[0m[90m…[4736 characters elided]…[0maNmEm+W2Gd/yFvdx48dEnrJbyLiAknQUG8U1oiTjwGBkBr+HRFoOoqdW1gB78T1xnjah7EFqoIzcKbYY9lhxVEFif5Qk9D8wvDHDf9RQjK1OCpNsMAcTqEL4Pet1D5jesfllhWGx/eBRNvEyqfH0vjCEM8hw3u6ItmUAM0aLm4+2BV0pSEJa5jD9kAmqianzhVYZGovh2eyxu7w9uUKotRfwtME4fFIH4EwxoUSEejbwc4IWXbPRWw1CbD1+ZObI[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+        [90m<[0m[34mbody[0m[90m>[0mThis message is encrypted with OMEMO 2 but could not be decrypted[90m</[0m[34mbody[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:33:36.207637Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468416263551"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468416263551"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468416263551"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1577899967"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m[90m>[0mChC9AYy953VzibTKc2hVRJWMEmgIABAAGiAWQQgSP4W2aiKSfMpBbfS+YsuY6wP2TqO8x/IVmi+bLCJAVVyjdTR21y7WpAT/61JsIkf00cZem1aKuDueXYPtUNOgitmdN1PmxdMTNMlsmmUFZVFA+ZakfF+NhZfR0bKMUQ==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0m5Ze3LbWXYMJEQBrXYmWZEEw1ZWbVXB+3MFhF0gp2n2BwbWUobiJKIb+DOLGzfsXCvJJduoYF73i9AhPgjGlX7P2+cEfqB6nWAo6UmlxWk2Us+KmuwfSE0dg3Sa4OSEtypT667EDanCkF9HyrNmm0v9C31isbpF4C0ADEO1P/XsOlJmE+d+pWSyO6PIpX6bdukSaSnw/iELNuGMWw+f/Itw2FSMs0l+HOdALndvBL5CkRdTTQK5JwztYFfxnjvhNxCoOFrj1oOEvKoCUT00IjWgbFNhO0Xbvi9Oq1VXe1/W/hxVUUt389qKQbULkQvMsBlBbbIBagML0sJT9BU7GgAoFkTt2UewrfZf8W4nzD0gwCezcf4Ou7bd5JzvuW4v0Lz/Ew4wuvpkBbz7RcwsTeExLdPPrXDLq/3TwFSPrUE98=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:33:36.263551Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468436221330"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468436221330"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468436221330"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1577899967"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m[90m>[0mChAj3QD9S+CNqd2TiqrshkuEEmgIARAAGiAWQQgSP4W2aiKSfMpBbfS+YsuY6wP2TqO8x/IVmi+bLCJAiDT9kExdY+IKlqUgE2jA0yRcAQSheEd530Ada8rltKioAT9w382J2V4XajzBuem2teUs6xjEOrIkv1nKZpJvpA==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mMJ4D3/iK4Q/dGVPG6JXRdUv30656VZSJt/hBhGMindqnWPFcWCPie/AOIc6y1JIl7GUX14kyPxTySopqHBHfujLGQ5NuaH0+IuYYgSSabUXLqWQVZ+Z+eKitKUtIbKCm9dhiNpuH+LJRlxm8NMAQPScy4eEwEUU/7mrdNPmWAphBOKcon/HlXUEdQFuDEXdIs7sX5l677B/ZW+e86qyocL1UdztC1V5NDY7725vnzmUCHzTcmH6/NGs/Dkm/Kxva3HvOgOpYk3UrNSQ20V0Mc7UPVhHcTpprdghg6bczmitYDYI20iv2sOYxQJDKFRC0bf9GavI4cEoH1VRMV5SfICI42fUKsuvjmNznK6TlEhpNV+uKlZENsVEpc1KyKaW79IHbU+THUopEibz3mIQHcM+8iSNdKAERWW+mgHPQXO1cUaBICTqkQA2MtkQdFp3NS5w4ztR7S08l+n0QU0rqjQ==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:33:56.221330Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468978804462"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mtype[0m[90m=[0m[32m"chat"[0m [36mid[0m[90m=[0m[32m"0aa30ecb-53b7-48e5-9386-67c50a53f0b0"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468978804462"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468978804462"[0m[90m/>[0m
+        [90m<[0m[34morigin-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mid[0m[90m=[0m[32m"0aa30ecb-53b7-48e5-9386-67c50a53f0b0"[0m[90m/>[0m
+        [90m<[0m[34mencryption[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:eme:0"[0m [36mnamespace[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m/>[0m
+        [90m<[0m[34mfallback[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:fallback:0"[0m [36mfor[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mbody[0m[90m/>[0m
+        [90m</[0m[34mfallback[0m[90m>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1577899967"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m[90m>[0mChDazavnoCi85jFXX1jyIUDzEmgIAhAAGiAWQQgSP4W2aiKSfMpBbfS+YsuY6wP2TqO8x/IVmi+bLCJATYY3Sd99cpcpfaHkrVmdCMkjk5Op3efGONWibzCAOhJSQc4spQXqs4WAsx3wuUJmizJHAvbtwVF4OMrVnLinbQ==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mvjw4BJmbSiqtaT3HJGhAJp+gKqoEIH0VxN86VIPOqpUOaYTJzQ2MifJ7AB+6iQyWPleAKQ9hXFSzX5rCZvDpSEtOG4U8LEW8x4EYyDJfNAwsdQ7iyJ7vD/vdiNGlcP/PfIKJvs7Uq2D2Yd8p5EGnORy5GCe2ft4zQ1Ffc03Kz3zUmdhDjwTJIbinpKhpWX23bKEa2eNZE9PtKfhiG0dAgNGfFaLi4j1LyxNEKJUmi7HwDA+too8qoeXb+sgQlMzW[0m[90m…[512 characters elided]…[0mp3jt6WFWiEGAFmQz24vxC9wbuWv73gWuMsdz0X0XVrrW0DJynkQRXl2nHJjFwJfmIEoV1MExcsut1ZE8jYF1VS64xgf+9yR/S3Ntr50MHwZjEm9OHYc1ZoRaeHUykjEvTm7lKDFVRQxSKl3yXIUjZ1vpQMx5JKmmIGDF9Thb8AodhcqGrQPHoVQzCUOabiMXwn7PBbOmAqNWjdspAibifrpIxcMzG4WCKry54KFqYPBBOSeaY406NScU1ZFXIgBm[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+        [90m<[0m[34mbody[0m[90m>[0mThis message is encrypted with OMEMO 2 but could not be decrypted[90m</[0m[34mbody[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:42:58.804462Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468978838302"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468978838302"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468978838302"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChCM4of02aroVCn5HBGFt2GJEmgIABAAGiDdjD5Y8xnzcFOqsAyoFeDAWNMd5TvKZrXza/SqDVmyKiJAxrBXUgrYwjeiMkecf45UASxB6fTSTiXWgkBc+O3OUSX3JS44kt7EHjbpmc6LEF5eORXmUhiYiZyM+xv9G2jrJQ==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mqWrVX/DDDBX2yA4eV4190QYzTk7EDzbkvpwV0D0s2RtcOmhwOHcEhU33U30iMvQ3xx7cNE+Qpp25z0+ZlxhJn/easwIF6OpXXfryq4ExuzjXPmR+r/A5uNhKTURQs1NG7Ajqr5OrucV/noggh7I/7B6ipMCkXAKc5fqkVdtXVvctpAvSGM4ObULWgviJ5SN29a252Qw/rDK/97bS9kiVKSFqV1KNg7vckgWPWnF5JEAbt+UeTVnlv6yoJpPjNywJ[0m[90m…[108 characters elided]…[0msl0njGxW7skjF/GTae3wUfJ3YarmvnKiLRpsBQCWDPTIpxw2TprZuF308808xJA/FBmwfsQz8RJj0z5DLwcO+B1IKxEL788IYTBlkJFERmK4XgfnNkrI1S4RfUdz3vEr9xXnGlKGAVI8cL1qrQj6TfB/d40c/ixyL9ULqFI/+FlbMB0jzv+GDOv9hjvw2zT2KZSDPc12SOmpZrm3ZC7IgOFxFYGY8du+WIfUPJmtb2UzSDvns2MLLVrF1iDu8Lk=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:42:58.838302Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798468984032501"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468984032501"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798468984032501"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChB+5fedIpZeMNcQu/H4aNe0EmgIARAAGiDdjD5Y8xnzcFOqsAyoFeDAWNMd5TvKZrXza/SqDVmyKiJAfHqZ3MA8u8GVbTjOflPREyPRlbSTpA2p4T0EPpYB8gVVYbKFWQ07edo5JDpX0f2g/P+gzRRfwLNFkwa3PEFZfw==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0m6iD8uSr5sWmrJk1QKqom74sbHfUSFj592+UMfdd6yCLJwcoWBTasqoxuhKy5tE04oxicb67UoT8x7EedG6lR5PvKtPsblyuuAF6esmYtexYEyn1AXH9xEDIVAkqlNjShLYbw92iyBJDY9Id30rbzeYMJYjQgIjdYVLPUd09zyx/2FO3dcxAXlL5mkxWtyj5GH/64LvYDg6236KCLF4rIbP45Fj84PhqAi3KDPBXLmWrKIBKhCauyJBE3KYR0pTul[0m[90m…[108 characters elided]…[0mN4Pps82iSVjoVk1hfhYfwi5vOqASbnW7WZoAKxH5WlBVVWRA3qeB4dc+xX710MFWJVHdMPav+Z6o1QGncMgf8n3GKx8/W5J4fH5mHz5jnVLkYccxVOqMmgke02yWAIuGdVeeKEZzDR864DSkAEW9LKDZ33pAynhXBSZQd6Io2B1enAOB+O4+nTuwxSkSILyi0/5hpvotb4/kOuJnVzWmXGuDDvt08EhrM0NqyLCb9MyVTexfZnwkPm+Spklg+YU=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:43:04.032501Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469234274326"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mtype[0m[90m=[0m[32m"chat"[0m [36mid[0m[90m=[0m[32m"1de626d5-a390-4bda-9ccf-a537eff780d6"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469234274326"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469234274326"[0m[90m/>[0m
+        [90m<[0m[34morigin-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mid[0m[90m=[0m[32m"1de626d5-a390-4bda-9ccf-a537eff780d6"[0m[90m/>[0m
+        [90m<[0m[34mencryption[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:eme:0"[0m [36mnamespace[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m/>[0m
+        [90m<[0m[34mfallback[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:fallback:0"[0m [36mfor[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mbody[0m[90m/>[0m
+        [90m</[0m[34mfallback[0m[90m>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1577899967"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m[90m>[0mChCufHQo1Ki1UDXXhR4mZIFNEmgIABACGiBoid0EeV2knRHcBwisTQeBeVWFf3VBe2Ot/DGE7s4iViJAbXxiJG3bYhTnafexzdLqvJOTaCEmriod5b5AiL0Kbp1T9wF84wjh/VDca2YSy1QCzmZWwKuda6jjmMRfGgESzg==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mr7wQ9yTlQlReFPMDDdTg9RsKmaJtkWYErRyB1utj/DyLNLzpZjUPAx1GPkGgGNqY533tKbEi2WgE7XfrnjcCBBLAMwbV3p+vz9P/HcZhnN/F4dtMwA+wydktJFtPFl917G1rAgVzRhr8d0G58IoirNAfRx+0ybwUgyQnvJOqri0OyQ/bFRVd0r0fxhfYgmzpu291edP+ofePjTIf+R+FY6PP2xzFdb7kOFSMb69SZYMRNhdTjMVS8jvxr134iqpS[0m[90m…[2220 characters elided]…[0mUXg4eT3BBUP8gm9dCNx3C/QouaMNpo3MyZNNR5MBYsLISVpSVQ33+/Av5TYy+EtkUP7rHvYsAujwyX/DYL3b6IyZMiq82edYgo2XUEFkkcMA4oarO/xPIn6icPmyMgq6+wcS8SXjP5eKv0sfkbbh8Ll6R6tMmspn0enGeIWEGBkkZ2Hrd32KTJA6nuaAxYdP3vcQmoEvGnYaukpstrpNXUpuYaML0WmQD2qbhnSwNWRyBNqU5nbJyDEPCk5S1t4=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+        [90m<[0m[34mbody[0m[90m>[0mThis message is encrypted with OMEMO 2 but could not be decrypted[90m</[0m[34mbody[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:47:14.274326Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469234373706"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469234373706"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469234373706"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChCqP+r1e7awh+EcsTjda7m3EmgIABADGiCmyn84lpPAOPEuBbgolSd8uxMe+lfBJEpO0GRF86XGOCJA7XUhcO/yt2rWKkH8aWqiGK0YLt8tBL2qxwtw0UAI0MgXMOQr2oGuUXZiQ+MUmiYdGvfAcxLCM3q2ynBh1bLmWQ==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mNi/1Sp9BaQOcAcpLiIeLEoFOL5Y9K94OGq4gAhoR0V6J8tAYETrqbcKzPJvopHun3dNOa1YC5BUB8EKiQnH8lMfKiQdFEZsiLXi5TADAeFyG3iEgXQhZVCi9DAfak6cbgGvGprm3Esbg2GRYfzg2pozLx7w+Hwk+632RIazAcxvTa5dwX5Dap6MKfuKKMJgTBbEYWerGhsm2b5HlJLqZX8It27Q9MMENG03wXsTokTMgDnyhfzsYaH8KDi9FWgoCT5xU1F0NXoZbV6+ntXnX5nyFXqUhkLifXPBO/1gdkmB/FNgMNtnkF8Dxhw1qD77ydAZXTN5hcbloj2H4l58EyQ==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:47:14.373706Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469262846749"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469262846749"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469262846749"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChBL8800Icxd4ooAM6eiklO9EmgIARADGiCmyn84lpPAOPEuBbgolSd8uxMe+lfBJEpO0GRF86XGOCJA0X8Iyv6d9fP12Ia8MVO/MPbJbQkQTel1/29fDV2gNC679IgMiJ04dqRR0s8Tf4OuD/pQsyP7yXdFwem0elJSEw==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mYOY66ys0+C/RNx5fRNMd4BvMKgZmYb/JbVYtehusuRg7a5xq4DLVhZrrhTmHAWmyd4LPUsA8KEMhpRQeDNhjm5q9ZUrXAdnP8ETo4NgSrO/ObLo+tD/NNfMfaPXARJyDwMUHOWs4y6jJI9xdYExA6LKX5fahLC0O31AKpk0ToL7pf8Fpcq0pvOrZe+knD25igvtC/IIidfL/vShvNyeV6jYCHi+DFeTrywUhP/eH0u/tVlWX7PK4iVraGZIRWtgt[0m[90m…[172 characters elided]…[0mfpVE/twXFrGXIMgjZH0h/6P0NPp8K/yNNojfS/EW89+kO5MrC090iupI0u3+0GcmzDArdanXlV9B7LDZ61gzgXoYRIMwNt1+GoxREXvoIdBFv7v5o0kwaVvPX8FmF+TaLTC4ExBoAou8gIYFEciIzq5XOY6O1mNncrKRnZjQjO/WQQFmYj/2oMzUu0BJHOnsXq0Jvi+J7NzXucC35P2FuQxrX0zWIAniWPFkICIW01hA2eQRuWqr4N1R76XBMjk=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:47:42.846749Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469298407383"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469298407383"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469298407383"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChAeri11i3QVSfnTaUFoT7beEmgIAhADGiCmyn84lpPAOPEuBbgolSd8uxMe+lfBJEpO0GRF86XGOCJA9cFkxjeSsXf8CBxmHe7Ml0XQx5QpjcN/cyLTp3aufJzPAE/z07rPena/hSbRM40L4d9ov6TCcycXk+n+50HDDg==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0m5k9ivHW02Sb4BRYswaQUPhfj/ME4h36DyxGrcv3Au7Cu/YJ6Qx3lMjcx6Rv5fc78pUg7hH635m7nxYw7kqaZgT2b8iBxyt4l/K+W7uHLzx2gRHEjL5+N85sGaQYNcTSdbyy/bI1Cc8G+HioFMyhrIHgKog7SBO/30+OIVWNfHgZt5t6PCN2LHafze3Dmxq/k/88WFhU9Lr5VrTcN9BBqFuAotSM9a+VVdl+jDghIkc9DVaOf7Fr9t+93zm/OJ2PIafGs3RzNWyt7n7JBgIAdpNP3PuB3X4NcSISJHBlZP3JqDRdKxTNrD5LDkweSXhbsK4TF6JAuz+rwuBUOAj3tlwr438p23n9ZQWIGKM5LmhXy+94cRWA/wnUfFnmo0OMHC3VnGmAm747pxS4uuKLM9xFTe/v6aS1uMTx2bPWQgfLw02zQmXTR9MHtApyEZxMx18UWJ78eZJg/kbDAV8/4Cu0C3RSFExY9tsTXbhIlzQYGY/hjVrxfjkf9DKz/FwsQl8bEXYkAUav474Hf+OyJAQ==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:48:18.407383Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469372365120"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469372365120"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469372365120"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChAXUHzOmzj2cM/8lz6BJLLEEmgIAxADGiCmyn84lpPAOPEuBbgolSd8uxMe+lfBJEpO0GRF86XGOCJAZ22ZcFdCTex+8fZUq5edqwSoHDzLClAVRPk+qKBeVTtOAd/S1LJkbAHS46M+lqtwFNpkY10O696o4P9B/YTbYA==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mxyME1fPFgiLwqUTe02wdL6+KhLJysKpokgksL+6D35sYdUm45LFyRlvD23ehlfVz7jNhgBFBd9tzzuLQclnli1UHjYc1nPAaQr9QSMqxwtYHKWAJkc0ACt71R//QUy94UvY22BMwFN+TQtNUqkiAHaBEjXVJWUKj3X9rHUpH/OPh4qk/RZO+zs1yqx7+6xkYkRCF3exJkmv5eb6XSurNmyWHqgNfa5DmJxfWD4wmQ4pVHItGmdF4Uc1/OA6fNF/V[0m[90m…[216 characters elided]…[0m+hDzunhx70B2lrsnocMtK1vGx5i11u0Y+bxCFQlz17de09p6U92A7NH0r6EN5NImmc1nYKIcrkkRPhH/AL+lO7OcLAamVUCGzkp9SVzubUKUh/en9lmy5cEh/crVpmXZ1hjsIyUMOnZ6mWHVUM3afjQFG/dumgkiqgK1Gfb7EhPTr8EHWcYWIZJ6GYjyeaM3fA3mDmejKmdEawdy3B+MBiJbHyTYOY85vLjSH7WAwftgmv79HTYsuogc8EK+ew==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:49:32.365120Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469401001266"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469401001266"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469401001266"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChAQCnnN4TIEkYEzpZHp7qkIEmgIBBADGiCmyn84lpPAOPEuBbgolSd8uxMe+lfBJEpO0GRF86XGOCJAg+qD9FqnTtW2VM/3pEHyKMSZw/mSNFV00GieUIb2J42U28D/xobszuFsPofXudnR1sFW4o2I83pabPsQkvra2g==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0m6xpq5Jou4IPrkxV6CNAQvJzF6EyrIPZ27jKb378dcX0d2+OuWnWbJQLvsdKGwpDyL8P76UGJkAfzclgsWJhZVnochSnCp+zvTluldPqyQF3bg29y2BSmT/ClI67X9psJ7rxFWL8uo9d16mipotEJnAyFEJGx8Bgs5PAaet09iEtY3gG0o3+0cgfZLC7rVHKu1lMhLUpomfJUF0pDFXzbZbL1O7c/Z9gKfm/nCG5VYm0bDhNQZalouORlEbHK+vp6[0m[90m…[236 characters elided]…[0m+iGCoWAfe3OyNch3n/VM+RhGP0DLhuxhJIqf16zJMnbkyXL0apdf01cCAv7Oa1/AcownpGeoQdl1mPiB3fumnQFcuLNi46xsr0CyWhQMZZXsp9xXm9QyHdt7c4cKHlsuPmSxjX3XKHE13tDNdrWtdfhMwsKjle1I5+n7GJlZckSQUyu8JsASlvsVW8Zy6fc/jNMcYZDbrLGLQYLVDnJJLVLA28V9M5dZ6P7vm3ugWuhdFf0bwjoE9p5sdTHI7QI=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:50:01.001266Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469428951167"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.Mz0-Vzwodv"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469428951167"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469428951167"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1694898639"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChADCwNTTP3WwA1jLtFZ+pjREmgIBRADGiCmyn84lpPAOPEuBbgolSd8uxMe+lfBJEpO0GRF86XGOCJAmZbkX+gmbooQJfFBPBhFvOPb+Ef3uwfOEy7lkYAXaU84XHrnOPKGeXX7+Byvh9ISTYWfnBV1fRPqqaqI7UVKig==[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mCC5SPue+tJyo96FfjHU2I0PwZdakZMDWrTR55bCDhEwOlqQDbHxJ758Wm/2FNQEd33Q4RBbtr7Zs6JHhrjzHepNHrGyXJXc6pjcj7B3b1z4gEH8osdEPFPivqn3lQNa/XW+OreNb4HhjlCpL78dF8ZH1Z79W0bN0uqzxuYNEZgmmc7QwHNuDWVtHNPKqvBZN6SU79+eBjwt+4cYqHa4BKZFhUm3qpeBERiw7gus55Zzi7Qth4eR/O+D6T2/9fyNz[0m[90m…[44 characters elided]…[0mvnoDai+bTWJ7e1jSPKtdajLasygSSUmugL0ff9GOspswqVxyMmFeLQXse814DAgb6du1wFPDuzyEcM304Qzf/LtJqNuLTlctzfRh789YM3IQ7gUjpeNiIIYmCTvBFJVYLwr94O2YmkXAtEPxIflgPSz5ApoWCMKpbv/ij6aZHJncgX44mTl0NqhxMAy43nd7Bx7N9UEcObO3a2FzaE8+smZc9tkc5gAEsRVw/sAwW7LPCYfjAStUa92UlboxEOk=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:50:28.951167Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469600145478"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469600145478"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469600145478"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEKhOUiKMYPLqmE6SA3S0QCsSaAgCEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkAxA/NzZscdMb2yzZdl0KL/wPxc/SSz4vsW0eDTUANhMgKS6ob8saIzNs60C4nJUGcSBuCUvUCGIP25LlV94mkR[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEA9VBWoucuhr/dJpvzeV/AgSaAgCEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkCVhWTdqcrekLsWVs4PWvdb81XteXNAUXpC4OZXu+lhtgqOLO2TqIM/Nbhh+MZOYq1PxdnGE6vR2y+yC9XTWBzf[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mOICTcQ2Lh41bQFvzaEzkkw9+dniRP3C8w6LaztM3kwjwJGta7rHCixKD1CI0yuEr9dkBUC4nxEssRQKGL65SK/8WH6m/Ephu/zDumcDDuaJ0V0vrPVx+ylTifucdqAs6n3muC5jsFKueZCX91sbGs9+a+poY0DEBXjJyf/LzzYjI+T86Ts1LK7KZvRyj58yJwdCfHjcT7lNIKpiioXCwlzb5h6Fma0k5sBla5jknLS1Uo8ZRX6NpDHGzJCQ7qW0+[0m[90m…[152 characters elided]…[0mAmrJzx3F8Nf12lCscPQBH7f51u9eubFkNAKXLtrcnh/lcSV2vGlEOcNDhznPsVJsrqgF4Ev4w2Y9SJUaDTPmvKZ0g7+18bYw4xC2Zw9gLXHqzO53fqHiO/mBso1v9XoUN+ifjCZF/nGa0Tzkp1xAaebhBtYqK9y5UVndKPujGaDuC+ybRoLT2wRTletJ5Bgk+BgscrU+NCD3IEEYm1iCJvMOcXmt6MrBqK67Rb0ySsv/EPTiiyAuVQQsiYRUDA==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:53:20.145478Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469600155593"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469600155593"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469600155593"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEAB3jzWYInZGaFuz8CvGOtQSaAgDEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkCCnlELTo7HlgRjzUfslSozxVixw9b+DjF6aZunrnha7oAWGqcE5LRdUMOZd4I6RG5L96ugS88yrX7zDWSTAuof[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEOw3XGYZkBehbI/Zsf3ncv0SaAgDEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkCXb3GC2AxM2jKwoMcCM/4qRaYd7hfq1iXKTKUywp+DLqFDK1wL2zo4aPTAmlNJlNVtVyV6ZA6QPZtTfQEgBk9c[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mRyooBO9pI3kUMhf+Nmh5ba4T4OMjRDzfS98yKNW3L9Flt0XYRqrafhUMPV34y7tezUVabB6m3QqSYBpj00kkij81HKltWxTkc1v4DN5vppwuharZWYSka//T5tnJj1s2pj44RXQquqrh1KePDfYOWFgp4iH0ZeS4/QBCgP20xfuLyasf4cKq6/mboKc0ASfxvfwc6EfAz31T7PGMR/MDNlv2JL5MqRRGrIe+h900YFmeVa/4sEoXTymsmkS3iOmP[0m[90m…[64 characters elided]…[0mPc0ibJnk1H956/Meu6G0n/FZih1Tw9IwhoqrCspQ12tVumo3bpdKQBCXwP6FkrtNYP1ut7b9cQs4yCoLqtM9CfyS2CWSs/VxtDf8/fa7gIykHhhzJhWpdh1BNNAmc65vO4RmxTc5HAv0QJv8tIkQOG47CndVlBwhmSFBId6Vsp+WAg6ag1duyUMfOi53qQHQ8rSgHXcYeueMipmBoG6+CvldwG6q0HfjEZ/qJeLd/3QePzWkN/4L73s21InWS51j[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:53:20.155593Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469603245895"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469603245895"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469603245895"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEAyUnXXZPDULZPjv2B4Fq90SaAgEEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkAlGQSRNIf3by73Bez4W50flRXf/cfyVpgY+HNjQFrDV/75U2NKuYEeXPHVmo01MpNACVYeMUzsHf5RRZJVMb9Y[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEPcXzyy1lSl0raN3hFNlVNASaAgEEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkA5XO8Sq+dnD2aby33NfIwP6bUvbjRLVT+/GkNq4iGKYMBdWyGWBBHSxws+Ai6PjgVD5YSjIopozWGm1xq+4PUQ[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mlbmRJrfGkINywrzLsi8MKeXXJOrSnBNDiNbk6DM/YnkBaNkwp6zSgi80yTXl3WR6OgHzrxJw3uDtFQddrZbCcS/lQi5mcoynpNdb11/6Er2xryZIogGUJTOzC9mO91L4UYZE6mSJ+lOmVoFCBlmRqYs/9zpgupi6LkjQwLbzCil48IKF4g3Hdut/pM6hscCDbXf9m2SFSnMEmwXmZXimh3w+Z8Emw5mvmkKhCBw2A/lxx/0TjoQmmDBH1sxZ94J1[0m[90m…[108 characters elided]…[0m2WTftzsHW917BShC6eHXlZ0TrqQw2aIM8uy2XnznwbWjlYKD5e/p/oy2JeY/tuqGgyjXjmcGCFFOYitXRGAftCNQvvu+3YuFm9hw6rlRmedhGpjC73ALCyqt2xcN/1IjkgTULyH49w0Z7NUikjZ0GKs2HCBAH9bufw/HTjraO3+jccAz6UxEegmDz2M3n73qe0/a5Mg6Ec8dK6RkliDIKMzSh5ePSjqmkPXnoXCnm84LcWTqHiIhGtWT8Aaw6gI=[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:53:23.245895Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469752035451"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469752035451"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469752035451"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEIeYokBoBlfzCaOR9ml4NdUSaAgFEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkCVRLtxlYkWC94l465p57nV0Fbl6GeudWYsmGVF1qQWdbdawgvnfzuqNhIo08CmxuFdGQXxzo9ZgfgcJqjN15e1[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEMPmoDUGf/FdsynO4Dp7dpgSaAgFEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkDXeMlYRvrVc7evthP0bUTXHNXDxZ89gG+Qc7j2iPG15P+QLStbNXTWAeVDAfSqe9JFOT/ozj2R0OgK8uPp0QsJ[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mte/lsiF+1j5hQNUzuJwUwqRLihPYoY9KhQLu/dLQnaahpDuPCTdqwe3aHT+bjTeJtnLnnLWBwcoQtDn4PY0mOMDQ2XcyorqFiDZ0Kfkxzi+nj1I3v3NgBzVbhN7RgqKq6UlntZCFxkH3vbBpJjj8OFebjQ5AjrCjK0oP3w+hSu4wwN1fYW8bf6/mc0sjAXTskdHNqN3NhdxFVwWbcGiG6mKKC+B9AMIefrRhf4g3CHPvwXBKL0AUZu1S3QyYbuhK[0m[90m…[152 characters elided]…[0mqfBZcxPdx81ZSw7qvpQ7U7GqxX6Bg6zD73nSvDLbhCw5mSAGw8Mq28vwAzS1UDcCrTtt8H+xMQlZXQ3O+ZNY1iyu0NonnEfNPE2BJPVv3hV9h483c9fc21iEAzi5fPUWSdgyuI+He2xd5i+JenjBLuUloP+N/sdLE4efMuo13+v1qk3foqmafne3wpX3kLrs1bFHXYxWYy7Jcuzp+63v0thBdytoVZBO7YwUPYhsFV4gE/GCk8gl/4Ll3O4sBA==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:55:52.035451Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469769129943"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469769129943"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469769129943"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKED1aFC8TlnbS4iEMxEdoiYISaAgGEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkAyFm9soWDPTqsdoeR53XPra/Ol0nXG9F4FrLIzuS97e57kbMs20WK3s8SIXfglGOKjToxQ37XJbNEITkTqUETm[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEHC2EqxJuh1PEh8tjWCdON0SaAgGEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkDWM4JyESrm4cYRvDL+NVp0/UlXebWy+Z5qXtHUPrjLa9qn5Vt90389c3Ap0QtIX00BvvA3ARDHTtxDpx8Mx2VI[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mbN0biuhS788UkczS/SvQWa8QpWOkbpWyF0e/FwH1V7xd+Cp+opXf1pTadS0ElK3mUOUkMtuEwxbdkOCSyZNdQx27amDHbSSYRatC7NxzBRJM9buCp6QnVw9a76KuyU5DVOJ49Gm3WdnRzwIuvcN4dU54xueB0GOK4737z5gZQ3Nby4vC/HPvWq8OKzAw+IUGsrmdN44DQgeKkhRDy2bEreKJjd7d3bY+TJVU0KoeuJ5PzTlabAc6Spxn5+98YYFAMk1ta7frRo7r0n0KZaHcTIHS50dCfoEwJ96PlTMdNG2FSI7Xnsk3GNFxUeAvZgphuobpqnkKXYF+rLqwY55Uo6Fg9inpFu6w7n869lnoTZ00/C0Sq4BOS4kMdmpj++bDBOEaKZdUYkYNi8zFbD+w08bT8OAoNSexe1YhUVD8GmjtXTjjbXtPxGF4dbZ/58xK75v9K2+G0Hqng2EuWEo6idO3tmqg/nT/tPfDFdgYE3c8osgG0C/AhZhKFn85ihu/BGMGPklpKC+0csQOMCS7dQ==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:56:09.129943Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+  [90m<[0m[34mresult[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mid[0m[90m=[0m[32m"1798469828803972"[0m [36mqueryid[0m[90m=[0m[32m"440f865a-fe46-4f55-9652-337e5195e5b7"[0m[90m>[0m
+    [90m<[0m[34mforwarded[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:forward:0"[0m[90m>[0m
+      [90m<[0m[34mmessage[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+        [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469828803972"[0m[90m/>[0m
+        [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469828803972"[0m[90m/>[0m
+        [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+        [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEB3mi3K+g0Ycb22ZrsedxY8SaAgHEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkC2/bAtGPHXq+A772xEE+usJ600hfoBNY39xgwDSlAOtsvE3ZAXvKlqUGQ542xcjx/6ScRtuvoahMVxG7lUV8L2[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+            [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+              [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEFXLpa9mVjlVbfSi4qPGpLYSaAgHEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkCddc6gw5LAmfrVmZSR9EpKLiGrCdYJrJmS2V7FugA47HaqYJ1Rqyp1XjCTAS+BUkqj55LWjX51jE0f6uX+pGSN[90m</[0m[34mkey[0m[90m>[0m
+            [90m</[0m[34mkeys[0m[90m>[0m
+          [90m</[0m[34mheader[0m[90m>[0m
+          [90m<[0m[34mpayload[0m[90m>[0mUnynzwExOu5+IebYLrcwdtJpsia8x77V66/uk6mO7dk7or4mvg9D4U0h6pwZX+DrtSJ4f/E4kgnwgnKIGiZqEPZt5YONKX3rj65bj5BlJ1N/yfayYdNjpu5ZMzoCb/yTueuBspDt3Iw/LD/vAy2O4waRlzqDvbkdr7pGsOhaQnrYHhW0Rl9TwLsbEztaOx6dTKbMTGXsPqSF0xD8qLE2vTDQs33fQ+WqHLmq+0euBa+9+r4vWCtkwuqP5ryS7f6F[0m[90m…[88 characters elided]…[0m34mOliQ0mAXw4dDRF/RLKyCNWCPm7ZbjVRy9IjR/TYFMur4HPyM9vyQA8y7AmR7ZCx23rPQU3cTLqMCzlaMz/bf/mk2e7Of/FWzLgcVvzj4y7cRgoTreNoes+2IeSbzDUPKva1QgjPbUGqyrsXn4GssO/Z963BHz8nInNk77EBbI+jW3h8Ef9rSXvMT5YLdvPHnxCCa7F+baZVsxB1sMxjy7pWE/qgKyd+qbOOs27fLR7dAgbmaIPdrEkfpmjg==[90m</[0m[34mpayload[0m[90m>[0m
+        [90m</[0m[34mencrypted[0m[90m>[0m
+      [90m</[0m[34mmessage[0m[90m>[0m
+      [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:57:08.803972Z"[0m[90m/>[0m
+    [90m</[0m[34mforwarded[0m[90m>[0m
+  [90m</[0m[34mresult[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx30"[0m[90m>[0m
+  [90m<[0m[34mfin[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mcomplete[0m[90m=[0m[32m"true"[0m[90m>[0m
+    [90m<[0m[34mset[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/rsm"[0m[90m>[0m
+      [90m<[0m[34mcount[0m[90m>[0m25[90m</[0m[34mcount[0m[90m>[0m
+      [90m<[0m[34mfirst[0m[90m>[0m1798468357189474[90m</[0m[34mfirst[0m[90m>[0m
+      [90m<[0m[34mlast[0m[90m>[0m1798469828803972[90m</[0m[34mlast[0m[90m>[0m
+    [90m</[0m[34mset[0m[90m>[0m
+  [90m</[0m[34mfin[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx35"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:bundles"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+        [90m<[0m[34mbundle[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mik[0m[90m>[0mYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEc=[90m</[0m[34mik[0m[90m>[0m
+          [90m<[0m[34mspk[0m [36mid[0m[90m=[0m[32m"1"[0m[90m>[0mHbGd+7PGY2OfIY1L0tVD22ndyEeTXNCoV04DH3Oc9wI=[90m</[0m[34mspk[0m[90m>[0m
+          [90m<[0m[34mspks[0m[90m>[0mdi/ZyT4A5SV7hlxwoaOnoVwY6SxROLh4yUx09JX20nU8NXibKhtdj0Mnq8vSlHR5ztJEYFj4A0KnO10IP6XTDA==[90m</[0m[34mspks[0m[90m>[0m
+          [90m<[0m[34mprekeys[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"86"[0m[90m>[0mGT1phEoBfP5zH+n3yAjEw7KVYYv749yn/Xj+P/zFAiU=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"41"[0m[90m>[0mGt2KqDPzttHlPhYa4JvTdeuXg8WiI4tFGymwyKkoKFE=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"57"[0m[90m>[0m5VUWKYY12Ks1u3bbf+o6WPOWNVlrpEIBlqB5vMVFFFU=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"47"[0m[90m>[0mSlU40cVZafA5ltloOmrcpL2luqOwC8AT1JC1psprCjY=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"48"[0m[90m>[0ms6ZYazFXZt3MbJRz/A3CvHdkU4E3cE85kY/FWormczM=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"60"[0m[90m>[0mD6SqLNm9Q9jIpCv83guadNEcQmDIW+EHF8ZoU/2uDls=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"80"[0m[90m>[0mALypjRFVQ6gYWSM+J38qaiPBM2r/nqJc4x/yF9KH0go=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"58"[0m[90m>[0mujes6kHPoS7W29tNmxlbGgASFj3bJ1izy8WTaarp8hw=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"34"[0m[90m>[0mcRuhoxUr+3F6JumzCNhoop4/V6yxydJufZ0qUzv43mg=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"45"[0m[90m>[0m80At/OyhzOsq0boG5rd9URFRXLRy8Q7JYnYqaRmwn28=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"64"[0m[90m>[0ml2gI3AssHdyhjOKlpmuToI0KqIML+3dgUI8bj1U3eHo=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"18"[0m[90m>[0m4hm8HOBoRm1UEHV14MAlP/4TyH+Jwu5SLdhxuZSzQQ0=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"24"[0m[90m>[0mI65PmVQ54G5S9mctOh5p3YCJLR5drl+rxOtTVzSjODo=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"36"[0m[90m>[0mgGP5bulzCMSt/xndxPgFqVv0aTd3zCIRC7gH4n9tglM=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"53"[0m[90m>[0mKxlUd9FEafJCkFjtQWEtpf9NxtiggiIMMctUvPyNpQw=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"65"[0m[90m>[0mcCsjW+O+z/6gtDmPFcqyn0eFLGZpjSkSmAbFF6Hnngc=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"96"[0m[90m>[0mRNk7JmmAuiUQW1TEpPGGdTPWHlfEv3loONGVBeUUtxA=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"30"[0m[90m>[0mhb1E5rOdIysiCiRQOXbsJAAFRu+owXo7Lmhgb0xTXxo=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"38"[0m[90m>[0mbkc5wr0JhTth0gY/iRXj78JhcIZ1H8q8Tf1p5/D+P2M=[90m</[0m[34mpk[0m[90m>
+[0m[90m…[8701 characters elided]…[0m
+[34mpk[0m [36mid[0m[90m=[0m[32m"33"[0m[90m>[0m/eAgKE1tPS1MxA74HjOkWtwTAMCZkxdLR0ogU/fcwXY=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"100"[0m[90m>[0m2QCWehvmG19z/fh8b6jqtyOrpT+MuxkO1r8c/Kxw6EY=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"91"[0m[90m>[0mmkOifIb7r6H8kfmnzaUzTmHqkxnN+kgDmeX0oRQtuFw=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"37"[0m[90m>[0mKR20U3xatouoiIg/59nJQNi+tCnoAU0pSa785HGcHFA=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"5"[0m[90m>[0mKLvrKZb39P9KFCu4jd2bmYLbUHQQPqczN8m02A3/Blg=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"99"[0m[90m>[0mXjuIavCFu5nZHDFwus7i02pKf3lS8Xc9LPLH86fvv08=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"46"[0m[90m>[0mF5ixUUhO6wRkZW6ZcB18Q0QVKbUnc/EmDyVOUGqGOXw=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"63"[0m[90m>[0mryUjbav4y1G7xJUs2Z9dePjUZqTSsAlsY9MMlxMYzz8=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"20"[0m[90m>[0maTbiGrrWY/9QvXeuLRKUmoeNmCsRFexc1YcZvJGVeQs=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"94"[0m[90m>[0mBXIMOtZfvioLtdqP32S0zoIfelqBQYvO5knETegNFGI=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"25"[0m[90m>[0m5Ok09A3Y6Bl+BJEDppynP0kp8m8q50wQLL3WBNxmE2c=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"59"[0m[90m>[0mMR8QjGWASjJx301vS7w4Z8j7i610fK/ASxHB8LqMP0A=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"61"[0m[90m>[0m8lbBmh/1b4fSqw7cISIAnEms8H4V6JOMHmc/VVS+ZXU=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"27"[0m[90m>[0m51lDKe2xl1aQ2Ys7LYAFZRHtMxzLqeR9YzA1hwug6gU=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"68"[0m[90m>[0mKx4/3UhZ9+hccu288suj7xSb824kw4V9f13qCliscAw=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"14"[0m[90m>[0mYYFNsHycCuZHwsmFROP5kCYlcJlLRVmd8oVsuLNFSCs=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"3"[0m[90m>[0mpTvOfZ90Y6nwlWP9Oblc+iIANACJYKocnUvzose+rGI=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"39"[0m[90m>[0mZdf2ZSL6wpcRike6o9g1nkvIy0ClMMrernQRa0a/bVs=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"31"[0m[90m>[0mEflrD651urzJNYE8VTVBjfDGAkXYCjE/b904lyIgaSo=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"1"[0m[90m>[0moifvBl9GynkeVtBF2e25Uahpm3ddloICwMWU1l+8lEM=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"92"[0m[90m>[0mkrHfivfziUKbHA7OMzhY7clW391g71ecDAqbman5aEs=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"44"[0m[90m>[0mtY8xaF6LKTsCshtrr+bqztsj3veiVebWskgHE4L7iXg=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"21"[0m[90m>[0moYsZ0NRLOY6vQ1r+YrjO4DUUmsetdpyQCjZQFCZrTm4=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"70"[0m[90m>[0mhc6ojYbuQ/7TSfenG1PQclXsRvX9HXLSxHMM/14ckEk=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"40"[0m[90m>[0mW74cbMf3p5dGvP9O1pp2oGKLR8gBjbE8kUI6uHaa7jI=[90m</[0m[34mpk[0m[90m>[0m
+          [90m</[0m[34mprekeys[0m[90m>[0m
+        [90m</[0m[34mbundle[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx37"[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.bundles:1926011133"[0m[90m/>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx37"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.bundles:1926011133"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mbundle[0m [36mxmlns[0m[90m=[0m[32m"eu.siacs.conversations.axolotl"[0m[90m>[0m
+          [90m<[0m[34msignedPreKeyPublic[0m [36msignedPreKeyId[0m[90m=[0m[32m"1"[0m[90m>[0mBR2xnfuzxmNjnyGNS9LVQ9tp3chHk1zQqFdOAx9znPcC[90m</[0m[34msignedPreKeyPublic[0m[90m>[0m
+          [90m<[0m[34msignedPreKeySignature[0m[90m>[0mAz/takppz68niQK31wzdPQhd6s4OMQU1s6s8QVMKgv/fS+e86RAdvVzVX07V6OjA2rHJf6e0hHeuJFKdNntABg==[90m</[0m[34msignedPreKeySignature[0m[90m>[0m
+          [90m<[0m[34midentityKey[0m[90m>[0mBaCrY+luxC5YJ/kKDehf6A6H8AFvXfBLIxgEVbL1iXAx[90m</[0m[34midentityKey[0m[90m>[0m
+          [90m<[0m[34mprekeys[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"86"[0m[90m>[0mBUbTfL4fCzZnIIS/cG14SB4wddI/0NfBtqkEG7Qa9opV[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"41"[0m[90m>[0mBe2DLJ41mnN5Ir3F45evkK40KZyoS7pGaToMuk2fas80[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"57"[0m[90m>[0mBXqW/UUrp+CZ/B6nqC0f9Wl2yAeqUBcscBf4mjQM5iZL[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"47"[0m[90m>[0mBc3WYsOiPFnQWp9m7bE026ManguvZR5AjGZHUZAu1Og7[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"48"[0m[90m>[0mBZbE5jOt9CJX5G9+5aNjE2m+hflsVb29u4HUuI1ky0dg[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"60"[0m[90m>[0mBcUuyReeso7fTetP24pIjIQgK1EDohrashGcEJVKt79G[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"80"[0m[90m>[0mBasqOsqReG+pRl7eQvsQNJY9gphm5V487FsK5CyZ4uZA[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"58"[0m[90m>[0mBdFcR7Gp05gw+oUI5HTiGA+B5UKm/TZcRmEmS0zyYaNd[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"34"[0m[90m>[0mBZq/8WJgO79rhasomZpyaLuXOyQVvngQgNEMqsRdFpRp[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"45"[0m[90m>[0mBQrW0ne2iPPqbJZznBoOd8WztDpJb7fBFNJENE1a1z1J[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"64"[0m[90m>[0mBcjXsp+zRAf+uR4cnKMAb1cppu3pH4DdmZndw8+Xe2R0[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"18"[0m[90m>[0mBcj1oGN8cByYtYsjE4uoFicDAPGnjD/sIQ/6YMDMtlB6[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"24"[0m[90m>[0mBcnSeI3iYuBpy96umq1f9dHWtN95nZrqeUIAfkxRKlBm[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"36"[0m[90m>[0mBfDZYfVJB96u/BGe1AMxgt2gEBW8UPXtjTlvKp9FPeJD[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"53"[0m[90m>[0mBSe58Fh3aCHEkXPQJrApL5VD9lAiDutDqpwvjw6aw85W[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"65"[0m[90m>[0mB
+[0m[90m…[11431 characters elided]…[0m
+TlhNE3MJkG[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"5"[0m[90m>[0mBWdPOgXeYubXZDC0k6Id1o1pMqpWqp3u/pyG3RcPuQtE[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"99"[0m[90m>[0mBflH/h/qdKNUeUUY0pSD3nWv7MP5zGul7AinE9rZtTBh[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"46"[0m[90m>[0mBYThBqCc3N6rk98u4aYqrOtl+bKQZF6l5KO2SlTmNqV8[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"63"[0m[90m>[0mBa2xJcFdSOw+lZh5sdhcj0P2PgLOMMVAAZHduCyN3L5v[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"20"[0m[90m>[0mBbe9AnPJ6QC0Y4rQF8pEd86pkf4AjIroXyHrM8+g1Vlm[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"94"[0m[90m>[0mBfs2JJl59eblsEeBtZ2irvkwVcnR/1i1HIi1mdPqSN4x[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"25"[0m[90m>[0mBTeehQy1v42WX+4R8q0gy2E0w5UluX5hfMIGWv+TNI0b[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"59"[0m[90m>[0mBSvuXELe9DRo7h+Px2M0imcZ8Usp3eJ64leYVC39Q/5E[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"61"[0m[90m>[0mBXjYzPpnT8tcSdxZf4S1D3AJe2OXVKrJelJzKx9slCsO[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"27"[0m[90m>[0mBb6RFWA/uh/zSyZZXMB15+Nf09Ac6Xb8aJ92PzgkJ7Y0[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"68"[0m[90m>[0mBQ3zEXu6LUYIECcj3S88qm2/gA5ihezKZ4ZJ8xqv5Pp7[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"14"[0m[90m>[0mBXoZVbYOH3vDWoRJyTm0XFIe57Lp16rF396lTp9ryJEF[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"3"[0m[90m>[0mBQKJa91qreq7dgJ7uYga9ylMLIOMtftp476ixBDOcnof[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"39"[0m[90m>[0mBUEu+rpX9MHDVHjuQuYZB0f/dwoL+w2APQqML6tcY54W[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"31"[0m[90m>[0mBY/zY/ZWbnfgWgZPIuZOsA1GiEvZW1Rw5T8J9JNzYedY[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"1"[0m[90m>[0mBbzV7dwBx1IJ6dtLH2gZSXIBLDzCdyeNFboTpoB3Lhhw[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"92"[0m[90m>[0mBbL/AkOby7OX6n5HVW+SK0CfR5IgK7atG0ZDzor4YxFK[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"44"[0m[90m>[0mBa2bg+WNCarQKItOakvYZFLJdblCssoBgJtt3lipgDtp[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"21"[0m[90m>[0mBdWFsap1akiPo03OD9e3HaU7RR2zASYjeOu1Stzc5YAx[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"70"[0m[90m>[0mBRY+wt8EkbjvblbwvS+1UYWE4XkaUDKJqwRV6XUB3Wcy[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"40"[0m[90m>[0mBQWobTdbuplhjzty5Coxsy5wPIrweWv2Qm9X1vuGR7d3[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+          [90m</[0m[34mprekeys[0m[90m>[0m
+        [90m</[0m[34mbundle[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34minactive[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:csi:0"[0m[90m/>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEFVM6P+5kJ8BopvpCQG+tKESaAgIEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkADCIOrhVLvYJleWw3CQfd7Hmhf+WCtI7KhR0LexqCXuDb01KlyAGLrKKz4zVQ8/Uaf4YckXoIqbP850GdpU9sA[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKECNKBIKbAp1xYYNj6YnhQY0SaAgIEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkCMzNFpG3BXPMLsLxzbLruydozH6Dext4umjZ3zm/QNlBp3f09sXXQD6wIY4TW5JNXuOG0+UV4aFzZI6k/DfBP7[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+    [90m<[0m[34mpayload[0m[90m>[0mtnRz0rT0dXL1DYD9ISVju80RG9N64fx+tr1j2qYxPgAdfGTGjv5Ckx80F7l4clLSgYPf9BHU/PeDfQrXeRsMD6NWfLYDcTxS4D3eQZ2rSO7BghMD/xiLpbJO+a5BaYI4I4UC4FsoM/h5+LwzBc5J5y/LoRjWZ13GoK0RmUhbHMsWMp1irUF3PR0uvhK5k0pUGfNhlf8Z6ryp/AwCJPJZmy4eEFCIh8KCo8gWZ6yERu7N+kUm0dJF2X9GlJVfmwD3[0m[90m…[108 characters elided]…[0m2OjcGA1uNc+txkAZ1FrY5xfBL40sKKdged4o2f6ybzvCXUvAoJs0MQlg/5YD9ndV9R0T3bRc/zfe3J4a4+19nDDKPRT8W7NOrIjqQp05ady3f6rfBPuD3Q9Gibw2YpAGOd51/4hfcTGPo+aNWQJACeMcZXAvEAJrCDPYLoQdE2UNGHYrZlesRuMvXL2OK7GbB+BmYDfVc2SVYd7AvLFsmVDG3DJCuT+m2cBUnhA9C236gquC3EExBrVBBIBe6rg=[90m</[0m[34mpayload[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEM6b/HiGTvUk4SPmzn318M0SaAgJEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkAvSwl9yaK7e/xw0rSj0W1m5QScWbV1r3dT6OUHeH/ODB+3ykuMClSH4E7UkYKPRbAFdektKVx6U+C1BMCUfDXm[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEPi/Br8dqtHx+0mC3cSMpVwSaAgJEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkD+ZiTFt/+vhB+b9wBQmiHnnjzk/GiX942rExTnMSk6V/tQqiji2spEAwBhfHiO6ecdSVs1dWZsgMAd6B5pr0Q/[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+    [90m<[0m[34mpayload[0m[90m>[0mKJIdCcwD4vTnKa2NBR5oQ9ZdcqUdG2+2nNA8RkNLIyYzCZl6VVmH6jFb0naScvxStqlx1pCY/nBGaCNTkRTiKa2zulsdMnAozLCOl6XepHr+bqzIiDdW82i6pjtBPNXo1boTTDfWzsjo2v3BTF77c7rNAwjSXEQHJtR6NjkZmXP32QLMLUZQE5NSDy3ffGaBwnl6vg9IW+TTh4MdCjqXLTB2+qgECjgWXvr3pw0QhmXkarunZa4VmgPb8omjyV4oVEjjuVWjI4xBVYr3EBZMm2Ran4Xj1Etq/K1sRRkIS4xt3GW9ie3ci67XcKP6IAIc9gKsnF8mqgBTIKCT3WkW3AThCJgSMuNEMVdTCVglbFbqovYvM4PHGtHQEVVKl5Q8eNTQlJr29tYppAIb0IM0IBRlAUq4n8tcHOUIhCF8Yt4=[90m</[0m[34mpayload[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEF8OhaFa/JBy+z7hx7pEfegSaAgKEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkDvno9LGkh/ccyVBpABDNCMl8s3Plv0ZJtYCPTrGQhOaElP0La8qE7QMuOv3G38ncLmeUVSXtXUtTqnsmjFP716[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEFq4AULITxEa5GdhIJLWau4SaAgKEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkD6rK38KSrzOKa8QqE15PjkrrvWlBENaSrezALKx03IbWJGf3km27BJcEcmbp2l8A17DFKRb8cNK6V0CTJfrVyU[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+    [90m<[0m[34mpayload[0m[90m>[0mv5ehUkAUWqZwJ8dox+FaRIROmy5wfsIhZiVk8i63pWsvO+0+6ufb0eukqKw2vIltmLZzmo2G787VdwQHjc3NyOKdxkpA3RDZUoKNnLGVRFqYMLi/2Uol8qqHdKy0i5jPEOCAmDCEWosf98XEpPTLAVt2ccNyRUJ4msjmKjdYmLAO4Gb9kzLOjRJe0rTGTe3OeafPh5ksXz2A/beiIjyfRT67V9G2sqZrwXydEyms/Spw5fZ8aKXJkqsais9+u+5xjExNDtjRJtuXMT+SyVNs9Gq3xL/9QxPhXs9LPM58eWUmfWz+Dq4myNvbbZ+UIsqtmEtUMOUDIMZ7MCR9e8ceP2WVqJErnRZDg1+OriFKGL9ZttKufKYp62qNtkSbRhQni4C4k/LEfDm3pwrZq1kI4dAm/n23hREXgJh7gZmJwGibEqQEF3fUiFsy4aCKihWX[90m</[0m[34mpayload[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m [36mid[0m[90m=[0m[32m"6be50663-fa2c-43d0-88f3-9808929e7825"[0m[90m>[0m
+  [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469912610059"[0m[90m/>[0m
+  [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469912610059"[0m[90m/>[0m
+  [90m<[0m[34morigin-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mid[0m[90m=[0m[32m"6be50663-fa2c-43d0-88f3-9808929e7825"[0m[90m/>[0m
+  [90m<[0m[34mencryption[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:eme:0"[0m [36mnamespace[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m/>[0m
+  [90m<[0m[34mfallback[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:fallback:0"[0m [36mfor[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mbody[0m[90m/>[0m
+  [90m</[0m[34mfallback[0m[90m>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEKOCi9NgkmvCiLgSzfTh6D8SaAgLEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkAKsL46cR+5scXZ0eis1E13Q+H9wlDsndAPgdNHWd48s03KLFVsjPo/co4ojV28t4HvdKkRTihVyYGPgWcJyKTi[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEMosRU5sspFLWesHPom/dJ8SaAgLEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkB3L2bxhW7+VJwxAMkqCo6++neiqEkLpKa39JUJ3MgoL60tUVwm67RQVobK9ItPjGxPJCx0SN3Dt3x8QBZhQ3Y3[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+    [90m<[0m[34mpayload[0m[90m>[0muleRnBXDM8HMDNdQ4lfUfu/z9h0eSl0wGANHktQUX0Ui002AGMIhrjX2ZBZHVhFmyk57R8h3ZJv1vt4/+OcDN6AQx7zTRrfTdZ1zwE3NzrDzHwIMhU/DaOG8IyRSTsDf9M1ewNRGd14XjMjLCrHMo7WQDIkAyGuu8/paUgmgSIPsu70ptU9h9aly4uNhp0UvFTzC8xBFuyZYBDTdqsvKN+UnqawBayrQ1DD5xJ8KdsoJnB/dm9Zra2SUt6XxOgll[0m[90m…[88 characters elided]…[0mxohB8K+IhuW6ucSDHPNbvz9XadgOI9LPR3AwupdgaUITx0zqtVYZQHr5QCylVsO7Fca1jlfkL8AefLYSMMKNHQxn0zNCO2WyWtBWujyH9wY54R/ZRivCqKa4ji9V0vjPLI9k0dw0eTbm+kA6vE7enSN1wi/cfb5E3fh/y55/GHzTJYO3ZOXakOPi8Le23km9SiSScUGZk5zfNIL4zvV89OPN2nolwecIdahFjz059bk/5i2cXU4NCffbNSHgbA==[90m</[0m[34mpayload[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+  [90m<[0m[34mbody[0m[90m>[0mThis message is encrypted with OMEMO 2 but could not be decrypted[90m</[0m[34mbody[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEMKd8W7PMT2+mDIptJ2nI6oSaAgMEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkBEj6ufUDKNKpRO2FsYMElyjHeqBDOtWNg2T5JqMNbDWTfXIBgYBcFbdHwvHkcMKsZPqsnUUvn7t2P/5OY1uHcg[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEC+fhwFvwFAgACuyKwlXxOUSaAgMEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkBysJSWtvaoV7wjdyiL4216ljE2SJIdAxY8PsVCmGNAxhhGBMQfOmYhuyFmtk+aNuV0L8k0cwCbDsk7ScUDkMdC[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+    [90m<[0m[34mpayload[0m[90m>[0mhJDAqAvyBuZMAK3tF8F212kSo09I0GMhWz+t6NyNnJYJRzNzLORTyLfpGdm1LoHo6U0VmWbDCzvP1VEL9MJqXCTJLd0itFDPR+UQoF/qzZWLo6Xd2jcuX9Be+q9pKYg6u8sv+dcjLbo1u0WUJeYJagRGFI6xl0f8Kj1AnVfyKIsCWMcNvdbkjaVLIpIRhuDd5tB8PBEVWJaGcpqi6hUgXGN31CzqheEgnL/pME2/CXqgpuqH57Xwe0TbLr1kR38KI6XIbv4YMN3wehqijmvQhkPdx6olxtHnx7NO59PXmGC9UUgRLS3S8N77NmctkpgI3s3Xi5opgBw3GfRmrNi6NNAXT6gwK4ZmrU1zGKfLEdU15C8q7fV/97gxdWT6zw+b3Mi+Ypm2W/O6PLBeQixypVSQCTzwxGFOcjQuEjcUeROS/n5dsRWZBblICnqoHZDPhDsiDJ8+8m403TRKNHl845+Beeo/q2bn2RRJZ/Fe7rr7fRCoaJ/UfAxIPtA9X+U1[90m</[0m[34mpayload[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.core: Could not get data from message model. QModelIndex(-1,-1,0x0,QObject(0x0)) 285
+kf.notifications: Send notification  1
+kf.notifications: Closing notification 1
+kf.notifications: Remove notification  1
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34mactive[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:csi:0"[0m[90m/>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+  [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1577899967"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1926011133"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCDAQARogZJ8A9y/gYhGdZEopR3DUdm9VhDwYlF5CB0LDFhPGUxkiII2XLmoYLjU1Gp1j1r7ZS8evZIpfI3vugMZHw7v6GpMYKnwKEBZN1KJ9T+GgMK7YZ8DqjtISaAgAEAAaICRfRVyvWKFEBtiXzyOTQraUp7w6Yjq/G722gE39N/gDIkDDz3tq95UcI9hhLevZ8/1lnwRXB/WsUBclJhwtonGZ3+kUG7iw2IvEUdeP2yDx1vdhLYlzK5f1FNudFkEYOeCT[90m</[0m[34mkey[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m[90m>[0mChCYeCe0eX/oLhcRSYq135YDEmgIABAAGiAk43Q6/jQuwdfsIrGnXKc22MOBYFuRq2b+glWDWtFUfyJAoo1QUCopU2t+jYQEmc0Z9hc/Udu3Ey1MFs3XDUV1Q0y4/4Xoa/072j0MDVBKO6Oyq9Bl8TG0PZcS5gbxks7njg==[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+    [90m<[0m[34mpayload[0m[90m>[0mocWWkSJOcTnvqmQY3lBlphsjWt8jUMoIs4lLfOniaKFi4oC/z0GnWT+Li60Pwoodz9dIyecAsl7MRgX+yP1spFAep2qD4jg/N/yqdu6mRkEtXRQYN2TjgKNpkpnqVMz+nidvHdo4IosMMx1ZBFWqq+uThZiCnktH+qjsijR8wr6r/8Vy0nSlwRT0uhoY1CWrKfZvwv4RUpUBxXTuJemZ0F9YpMug00j0b4Q1Kw14Ds4wfUNLqnY8aPnrXWJWzHtgU7BrwWN21wRlzKR22gLCV4YywhKLpOb7prMEFTTuISgtVRyckKA6w29nyE2/+zmajauS9JK+CkqLcUmO/L6aCztHhPWGx1f4LNqrRSvi3/hlr7s6rksYSrCEatWH8OtLQ4HijX0/rEjMoY8GGnJAxBvPNNQt0M1KI8H7G08QpBvpJt9SIrcwovgxiB8MrYzRr2YB9kRT+5FwtOapTj8XSg==[90m</[0m[34mpayload[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+  [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469930496658"[0m[90m/>[0m
+  [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469930496658"[0m[90m/>[0m
+  [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m[90m>[0mChAwZ8f7swhmAqfAzfQt9ye6ElgIABAAGiBj31uLBgMSYB+kw/DSNz2EJi1ur3+wQmEc0h5f7zMSZiIwcZlqxTG4UPomDTw0du8VAMVgPOKMyZDgpUZrLLK5PSTGvQa5LwzSQstkOyKwuASa[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
