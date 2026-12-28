@@ -48,20 +48,33 @@ jobs:
             sudo softwareupdate --install-rosetta --agree-to-license || true
           fi
           uname -a; sw_vers; sysctl -n machdep.cpu.brand_string; python3 --version
-      # Sources and binary packages of dependencies that are not in KDE's binary cache and were built
-      # here (Craft's --create-cache stores them in the download directory). The key contains the
-      # blueprint patch, so that changed blueprints are not restored from an old build.
-      - uses: actions/cache@v4
+      # Packages that are not in KDE's binary cache and were built here (--create-cache stores them in
+      # Packager/CacheDir). The key contains the blueprint patch, so that changed blueprints are not
+      # restored from an old build. cache.py drops QXmpp if its master has changed.
+      - name: Binary cache key
+        run: echo "BINARY_KEY=craft-binary-qxmpp-${{ inputs.platform }}-${{ inputs.runner }}-${{ inputs.blueprint_patch != '' && hashFiles(format('patches/{0}', inputs.blueprint_patch)) || 'none' }}" >> $GITHUB_ENV
+      - uses: actions/cache/restore@v4
         with:
-          path: work/craft-downloads
-          key: craft-downloads-qxmpp-${{ inputs.platform }}-${{ inputs.runner }}-${{ hashFiles(format('patches/{0}', inputs.blueprint_patch)) }}-${{ github.run_id }}
-          restore-keys: craft-downloads-qxmpp-${{ inputs.platform }}-${{ inputs.runner }}-${{ hashFiles(format('patches/{0}', inputs.blueprint_patch)) }}-
+          path: craft-binary
+          key: ${{ env.BINARY_KEY }}-${{ github.run_id }}
+          restore-keys: ${{ env.BINARY_KEY }}-
+      - name: Prune binary cache
+        run: python3 windows/cache.py craft-binary prune
       - name: Set up Craft
         env:
           BLUEPRINT_PATCH: ${{ inputs.blueprint_patch }}
         run: scripts/craft.sh setup qxmpp https://invent.kde.org/libraries/qxmpp.git "${{ inputs.ref }}" "${{ inputs.platform }}"
       - name: Install dependencies
         run: scripts/craft.sh --create-cache --install-deps qxmpp
+      - name: Check binary cache
+        id: check
+        if: always()
+        run: python3 windows/cache.py craft-binary check
+      - uses: actions/cache/save@v4
+        if: always() && steps.check.outputs.changed == 'true'
+        with:
+          path: craft-binary
+          key: ${{ env.BINARY_KEY }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Build
         run: scripts/craft.sh --no-cache --options "qxmpp.srcDir=$GITHUB_WORKSPACE/work/src/" qxmpp
       - name: SSH before tests

@@ -23,12 +23,15 @@ if [ "$1" = setup ]; then
     touch src/.craft.ini
     # take KDE's CI config, but without code signing and with local download dir
     python3 - "$platform" <<'PY'
-import re, sys
+import os, re, sys
 s = open("craft-ci/qt6/CraftConfig.ini").read()
 s = re.sub(r"(?m)^CodeSigning/Enabled\s*=.*$", "CodeSigning/Enabled = False", s)
 s = re.sub(r"(?m)^CodeSigning/MacCustomSignCommand\s*=.*$", "", s)
 s = re.sub(r"(?m)^ContinuousIntegration/UpdateRepository\s*=.*$", "ContinuousIntegration/UpdateRepository = False", s)
 s = re.sub(r"(?m)^Paths/DownloadDir\s*=\s*/Users/gitlab/.*$", "Paths/DownloadDir = ${Variables:Root}/../craft-downloads/", s)
+# packages built here with --create-cache, cached by the workflow
+s, n = re.subn(r"(?m)^Packager/CacheDir\s*=.*$", "Packager/CacheDir = " + os.environ["GITHUB_WORKSPACE"] + "/craft-binary", s)
+assert n == 1, "Packager/CacheDir not found"
 open("CraftConfig.ini", "w").write(s)
 PY
     cm --setup
