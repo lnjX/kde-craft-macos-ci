@@ -9,6 +9,8 @@ set -ex
 G=$HOME/gui; mkdir -p $G/data $G/log $G/ca
 cd $G
 brew install -q ejabberd cliclick > /dev/null
+# virtual audio device, since runners have no microphone (voice messages, calls)
+brew install -q --cask blackhole-2ch > /dev/null && sudo killall coreaudiod || echo "BlackHole not installed"
 python3 -m venv $G/venv && $G/venv/bin/pip install -q slixmpp aiohttp
 
 # test CA + server certificate
@@ -72,6 +74,11 @@ modules:
     custom_headers:
       "Access-Control-Allow-Origin": "*"
   mod_last: {}
+  mod_mix:
+    host: mix.xmpp.test
+  mod_mix_pam: {}
+  mod_register:
+    ip_access: all
   mod_mam:
     db_type: mnesia
     assume_mam_usage: true
@@ -114,7 +121,7 @@ CFG
 mkdir -p $G/upload
 ejabberdctl start
 ejabberdctl started
-for u in alice bob; do ejabberdctl register $u xmpp.test test1234; done
+for u in alice bob carol; do ejabberdctl register $u xmpp.test test1234; done
 
 # test files
 mkdir -p ~/Documents/test-files
