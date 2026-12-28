@@ -1,5 +1,38 @@
+diff --git a/kde/frameworks/tier3/knotifications/knotifications-6.33.0-windows-default-action.patch b/kde/frameworks/tier3/knotifications/knotifications-6.33.0-windows-default-action.patch
+new file mode 100644
+index 0000000000000000000000000000000000000000..f8740c92669a32dc9ab0ac3150c75a227b21dc5a
+--- /dev/null
++++ b/kde/frameworks/tier3/knotifications/knotifications-6.33.0-windows-default-action.patch
+@@ -0,0 +1,12 @@
++diff --git a/src/notifybysnore.cpp b/src/notifybysnore.cpp
++index 9152868..8845d83 100644
++--- a/src/notifybysnore.cpp
+++++ b/src/notifybysnore.cpp
++@@ -95,6 +95,7 @@ NotifyBySnore::NotifyBySnore(QObject *parent)
++             switch (SnoreToastActions::getAction(w_action)) {
++             case SnoreToastActions::Actions::Clicked:
++                 qCDebug(LOG_KNOTIFICATIONS) << "User clicked on the toast.";
+++                Q_EMIT actionInvoked(responseNotificationId, QStringLiteral("default"));
++                 break;
++ 
++             case SnoreToastActions::Actions::Hidden:
+diff --git a/kde/frameworks/tier3/knotifications/knotifications.py b/kde/frameworks/tier3/knotifications/knotifications.py
+index 7f4124ffcdca3854329d70c48cf2213f2243c52c..4b534481350ea8ae8a4bb06175158a71b56973de 100644
+--- a/kde/frameworks/tier3/knotifications/knotifications.py
++++ b/kde/frameworks/tier3/knotifications/knotifications.py
+@@ -7,6 +7,10 @@ class subinfo(info.infoclass):
+     def setTargets(self):
+         self.versionInfo.setDefaultValues()
+ 
++        # Trigger the default action when a notification is clicked on Windows.
++        self.patchToApply["6.33.0"] = [("knotifications-6.33.0-windows-default-action.patch", 1)]
++        self.patchLevel["6.33.0"] = 1
++
+     def setDependencies(self):
+         self.buildDependencies["virtual/base"] = None
+         self.buildDependencies["kde/frameworks/extra-cmake-modules"] = None
 diff --git a/kde/unreleased/kaidan/kaidan.py b/kde/unreleased/kaidan/kaidan.py
-index 6500fc120..48a7672f3 100644
+index 6500fc120d7af12e8833c88efa2ba9a9e29dd8f5..0821cd5cac4bc41e77acffe1cb3e99514c83f6a0 100644
 --- a/kde/unreleased/kaidan/kaidan.py
 +++ b/kde/unreleased/kaidan/kaidan.py
 @@ -58,6 +58,12 @@ class Package(CMakePackageBase):
@@ -11,7 +44,7 @@ index 6500fc120..48a7672f3 100644
 +            icon = self.buildDir() / "src/app/kaidan.ico"
 +            if icon.exists():
 +                self.defines["icon"] = icon
-+            # Windows only shows notifications of apps having a start menu entry with an app ID.
++            # Windows takes the name and icon shown in notifications from the start menu entry with their app ID.
 +            # KNotifications uses the application name as the app ID.
 +            self.defines["shortcuts"] = [{"name": "Kaidan", "target": "bin/kaidan.exe", "appId": "kaidan"}]
  
