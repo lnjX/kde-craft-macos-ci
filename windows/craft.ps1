@@ -12,7 +12,8 @@ $W = 'C:\Craft'
 function Invoke-CraftMaster {
     python "$W\craftmaster\CraftMaster.py" --config "$W\CraftConfig.ini" `
         --config-override "$W\src\.craft.ini" --target (Get-Content "$W\platform") @args
-    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+    # throw instead of exit to stop steps calling this script several times
+    if ($LASTEXITCODE -ne 0) { throw "Craft failed with exit code $LASTEXITCODE" }
 }
 
 if ($args[0] -eq 'setup') {
@@ -56,5 +57,5 @@ if ($args[0] -eq 'setup') {
     exit 0
 }
 
-Set-Location $W
-Invoke-CraftMaster -c @args
+Push-Location $W
+try { Invoke-CraftMaster -c @args } finally { Pop-Location }

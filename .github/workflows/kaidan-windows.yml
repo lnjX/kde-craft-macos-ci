@@ -89,7 +89,8 @@ jobs:
         run: windows/craft.ps1 --no-cache --options "kaidan.srcDir=C:/Craft/src/" kaidan
       - name: Package
         run: |
-          windows/craft.ps1 -i --update nsis
+          # without --update, which would also reset the patched blueprints
+          windows/craft.ps1 dev-utils/nsis
           windows/craft.ps1 --package --options "kaidan.srcDir=C:/Craft/src/" kaidan
           $dir = windows/craft.ps1 -q --get "packageDestinationDir()" virtual/base | Select-Object -Last 1
           New-Item -ItemType Directory -Force out | Out-Null
