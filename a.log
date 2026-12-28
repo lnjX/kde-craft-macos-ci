@@ -1,0 +1,777 @@
+im.kaidan.kaidan: QT_QUICK_CONTROLS_STYLE not set, using "org.kde.desktop"
+im.kaidan.kaidan: Passwords will be stored in an unencrypted file
+im.kaidan.xmpp: alice@xmpp.test [client] [debug] Looking up service records for domain xmpp.test
+qrc:/qt/qml/im/kaidan/kaidan/Main.qml:102:3: QML RosterPage: Created graphical object was not placed in the graphics scene.
+qrc:/qt/qml/im/kaidan/kaidan/Main.qml:108:3: QML EmptyChatPage: Created graphical object was not placed in the graphics scene.
+QObject::installEventFilter(): Cannot filter events for objects in a different thread.
+im.kaidan.xmpp: alice@xmpp.test [client] [warn] Lookup for domain xmpp.test failed: Non existent domain
+im.kaidan.xmpp: alice@xmpp.test [client] [various] Connecting to xmpp.test:5223 (TLS)
+im.kaidan.xmpp: alice@xmpp.test [client] [warn] Socket error: Connection refused
+im.kaidan.xmpp: alice@xmpp.test [client] [various] Connecting to xmpp.test:5222 (TCP)
+im.kaidan.xmpp: alice@xmpp.test [client] [various] Socket connected to 127.0.0.1 5222
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<?xml version="1.0" encoding="UTF-8"?>[0m
+[90m<[0m[35mstream[0m[90m:[0m[34mstream[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [36mxmlns:stream[0m[90m=[0m[32m"http://etherx.jabber.org/streams"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mto[0m[90m=[0m[32m"xmpp.test"[0m [36mversion[0m[90m=[0m[32m"1.0"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[35mstream[0m[90m:[0m[34mstream[0m [36mxmlns:stream[0m[90m=[0m[32m"http://etherx.jabber.org/streams"[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [36mid[0m[90m=[0m[32m"6604225598303445470"[0m [36mversion[0m[90m=[0m[32m"1.0"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[35mstream[0m[90m:[0m[34mfeatures[0m[90m>[0m
+  [90m<[0m[34mstarttls[0m [36mxmlns[0m[90m=[0m[32m"urn:ietf:params:xml:ns:xmpp-tls"[0m[90m>[0m
+    [90m<[0m[34mrequired[0m[90m/>[0m
+  [90m</[0m[34mstarttls[0m[90m>[0m
+[90m</[0m[35mstream[0m[90m:[0m[34mfeatures[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34mstarttls[0m [36mxmlns[0m[90m=[0m[32m"urn:ietf:params:xml:ns:xmpp-tls"[0m[90m/>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mproceed[0m [36mxmlns[0m[90m=[0m[32m"urn:ietf:params:xml:ns:xmpp-tls"[0m[90m/>[0m
+im.kaidan.xmpp: alice@xmpp.test [client] [debug] Socket encrypted
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<?xml version="1.0" encoding="UTF-8"?>[0m
+[90m<[0m[35mstream[0m[90m:[0m[34mstream[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [36mxmlns:stream[0m[90m=[0m[32m"http://etherx.jabber.org/streams"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mto[0m[90m=[0m[32m"xmpp.test"[0m [36mversion[0m[90m=[0m[32m"1.0"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[35mstream[0m[90m:[0m[34mstream[0m [36mxmlns:stream[0m[90m=[0m[32m"http://etherx.jabber.org/streams"[0m [36mxmlns[0m[90m=[0m[32m"jabber:client"[0m [36mid[0m[90m=[0m[32m"3194265667086677884"[0m [36mversion[0m[90m=[0m[32m"1.0"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[35mstream[0m[90m:[0m[34mfeatures[0m[90m>[0m
+  [90m<[0m[34mmechanisms[0m [36mxmlns[0m[90m=[0m[32m"urn:ietf:params:xml:ns:xmpp-sasl"[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mDIGEST-MD5[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mPLAIN[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-512-PLUS[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-512[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-256-PLUS[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-256[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-1-PLUS[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-1[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mX-OAUTH2[90m</[0m[34mmechanism[0m[90m>[0m
+  [90m</[0m[34mmechanisms[0m[90m>[0m
+  [90m<[0m[34msasl-channel-binding[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sasl-cb:0"[0m[90m>[0m
+    [90m<[0m[34mchannel-binding[0m [36mtype[0m[90m=[0m[32m"tls-exporter"[0m[90m/>[0m
+    [90m<[0m[34mchannel-binding[0m [36mtype[0m[90m=[0m[32m"tls-server-end-point"[0m[90m/>[0m
+  [90m</[0m[34msasl-channel-binding[0m[90m>[0m
+  [90m<[0m[34mauthentication[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sasl:2"[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mDIGEST-MD5[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mPLAIN[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-512-PLUS[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-512[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-256-PLUS[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-256[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-1-PLUS[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mSCRAM-SHA-1[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34mmechanism[0m[90m>[0mX-OAUTH2[90m</[0m[34mmechanism[0m[90m>[0m
+    [90m<[0m[34minline[0m[90m>[0m
+      [90m<[0m[34mbind[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:bind:0"[0m[90m>[0m
+        [90m<[0m[34minline[0m[90m>[0m
+          [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:sm:3"[0m[90m/>[0m
+          [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:carbons:2"[0m[90m/>[0m
+        [90m</[0m[34minline[0m[90m>[0m
+      [90m</[0m[34mbind[0m[90m>[0m
+      [90m<[0m[34msm[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sm:3"[0m[90m/>[0m
+    [90m</[0m[34minline[0m[90m>[0m
+  [90m</[0m[34mauthentication[0m[90m>[0m
+  [90m<[0m[34mregister[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/features/iq-register"[0m[90m/>[0m
+[90m</[0m[35mstream[0m[90m:[0m[34mfeatures[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [client] [various] SASL mechanism 'SCRAM-SHA-512' selected
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34mauthenticate[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sasl:2"[0m [36mmechanism[0m[90m=[0m[32m"SCRAM-SHA-512"[0m[90m>[0m
+  [90m<[0m[34minitial-response[0m[90m>[0mbiwsbj1hbGljZSxyPWVZSGJHZ2h5UWoybUJjTkVmSEd3NGZDVXhRRTB1QUJBY0hZaXR4NWlKMEU9[90m</[0m[34minitial-response[0m[90m>[0m
+  [90m<[0m[34muser-agent[0m [36mid[0m[90m=[0m[32m"d56f4c79-5fc8-442a-b127-07e69087254e"[0m[90m>[0m
+    [90m<[0m[34msoftware[0m[90m>[0mKaidan[90m</[0m[34msoftware[0m[90m>[0m
+    [90m<[0m[34mdevice[0m[90m>[0mmacOS Sequoia[90m</[0m[34mdevice[0m[90m>[0m
+  [90m</[0m[34muser-agent[0m[90m>[0m
+  [90m<[0m[34mbind[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:bind:0"[0m[90m>[0m
+    [90m<[0m[34mtag[0m[90m>[0mQXmpp[90m</[0m[34mtag[0m[90m>[0m
+    [90m<[0m[34menable[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:carbons:2"[0m[90m/>[0m
+    [90m<[0m[34menable[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sm:3"[0m [36mresume[0m[90m=[0m[32m"true"[0m[90m/>[0m
+  [90m</[0m[34mbind[0m[90m>[0m
+[90m</[0m[34mauthenticate[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mchallenge[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sasl:2"[0m[90m>[0mcj1lWUhiR2doeVFqMm1CY05FZkhHdzRmQ1V4UUUwdUFCQWNIWWl0eDVpSjBFPTI1WWZRNnJudHlTZ0xScE5Pb2Zadnc9PSxzPURLUUxoZFZxTGZiKzBJSmhjQkJvdkE9PSxpPTQwOTYsaD0rVTU0M0ZWc3gzVm4zWHh2S2d0YnZHeXgxMzlMTVFsb2YwQTRiSDVkaUFiVS9FSnR0WVhWSnVTZEl3c0dTV1AwWU5yaFFlbmRUUHA3TkJVanJMU2E5Zz09[90m</[0m[34mchallenge[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34mresponse[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sasl:2"[0m[90m>[0mYz1iaXdzLHI9ZVlIYkdnaHlRajJtQmNORWZIR3c0ZkNVeFFFMHVBQkFjSFlpdHg1aUowRT0yNVlmUTZybnR5U2dMUnBOT29mWnZ3PT0scD0vbFBhRWNmOFcvUFFHU2dzRlFTcktyZlBpRGFPcUJaWkcwWGUrUktraE1QeU93OGE0YW44a1pITGdPUGd0NncxY2oyNmtuWVZhcEh4Tk43WmM5NTNQdz09[90m</[0m[34mresponse[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34msuccess[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sasl:2"[0m[90m>[0m
+  [90m<[0m[34mbound[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:bind:0"[0m[90m>[0m
+    [90m<[0m[34menabled[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sm:3"[0m [36mresume[0m[90m=[0m[32m"true"[0m [36mmax[0m[90m=[0m[32m"300"[0m [36mid[0m[90m=[0m[32m"g2gCbQAAABBRWG1wcC4yN0hwZlVPNjY2bQAAAAicmJWBBbvf9w=="[0m[90m/>[0m
+  [90m</[0m[34mbound[0m[90m>[0m
+  [90m<[0m[34madditional-data[0m[90m>[0mdj1aeHd4MEI0blhYR1JEUTYxZHdZVFV1YmErVWRFNVB3c1g1VDRuT2JXQVlWVW80RFdiY2dpT0VLb21aSXVCU3hGRE9lekdrYk9WOG9YNVR1MlVyVG1vZz09[90m</[0m[34madditional-data[0m[90m>[0m
+  [90m<[0m[34mauthorization-identifier[0m[90m>[0malice@xmpp.test/QXmpp.27HpfUO666[90m</[0m[34mauthorization-identifier[0m[90m>[0m
+[90m</[0m[34msuccess[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [client] [debug] Authenticated
+im.kaidan.xmpp: alice@xmpp.test [client] [debug] Stream management enabled
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[35mstream[0m[90m:[0m[34mfeatures[0m[90m>[0m
+  [90m<[0m[34mc[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/caps"[0m [36mver[0m[90m=[0m[32m"1ZAGLUkM8B2wI5s327yC+AjpjCc="[0m [36mnode[0m[90m=[0m[32m"https://www.process-one.net/ejabberd/"[0m [36mhash[0m[90m=[0m[32m"sha-1"[0m[90m/>[0m
+  [90m<[0m[34msm[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sm:2"[0m[90m/>[0m
+  [90m<[0m[34msm[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sm:3"[0m[90m/>[0m
+  [90m<[0m[34msub[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:features:pre-approval"[0m[90m/>[0m
+  [90m<[0m[34mver[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:features:rosterver"[0m[90m/>[0m
+  [90m<[0m[34mcsi[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:csi:0"[0m[90m/>[0m
+[90m</[0m[35mstream[0m[90m:[0m[34mfeatures[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [client] [various] Session established
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx3"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:bookmarks:1"[0m[90m/>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx4"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"set"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mpublish[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.bundles:1577899967"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mbundle[0m [36mxmlns[0m[90m=[0m[32m"eu.siacs.conversations.axolotl"[0m[90m>[0m
+          [90m<[0m[34msignedPreKeyPublic[0m [36msignedPreKeyId[0m[90m=[0m[32m"1"[0m[90m>[0mBe4S+oTEyW1i/40l35vBCrxCaa3UqzRsfeNo3B6atqM4[90m</[0m[34msignedPreKeyPublic[0m[90m>[0m
+          [90m<[0m[34msignedPreKeySignature[0m[90m>[0mrfUHYsTTXnlNwu98Ld9jCSs/yqFXdANGIxyXMB7GAWbFioYeAYAtrK+DIEwthIlaHBI+o+zX0uQywLuuWmLaAA==[90m</[0m[34msignedPreKeySignature[0m[90m>[0m
+          [90m<[0m[34midentityKey[0m[90m>[0mBYD2Tr++2LeS65dd4Xu3YeJN5O7YQWN5tI1M+SMU7yEH[90m</[0m[34midentityKey[0m[90m>[0m
+          [90m<[0m[34mprekeys[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"11"[0m[90m>[0mBfvJwUThGo/0s2dvX3AVAfPNdXtdOY0U+rK8HdJjhpo7[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"8"[0m[90m>[0mBe9Sfdgqjy5bhe14eKZHXehnIrP/fDnjZEBStU1llkZx[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"3"[0m[90m>[0mBSmYgXIncs/fj4Lu3nKf5FPNuZXBRx8ljUt8HV608+xC[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"89"[0m[90m>[0mBQl0gyxYUWHzRMkEBQweJMv0PUMvCW9EXvDMUY/EWaUF[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"94"[0m[90m>[0mBQHdf1h1BAqTHF+amTDjnsQkI2uCLVr8PP4SF4hVg3Ye[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"40"[0m[90m>[0mBZN2A8p13rHRFCdeXM1PKTCx/L/4VWuQYLTVBgVWtE0w[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"72"[0m[90m>[0mBYRDlvTwilNOq+J6utxQ2DgXKamNCktmzkfHIRfyxmZV[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"57"[0m[90m>[0mBRJANFvK0zrwx7EIUuI4BkhB8B8jy75bnk3ZFHe+FCw/[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"77"[0m[90m>[0mBXS5yfOotfx6wBBP4z+9dszZWtrM/dM/pe1zx1y1a1pE[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"73"[0m[90m>[0mBVhNrY86XxRTxjHESl3bygc6V+ppf4hJN0kacZjKGbhi[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"78"[0m[90m>[0mBQY/oDP74mMaa5vJ/EVGW2N3Bplh50YzakeCiucslahN[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"56"[0m[90m>[0mBRCjvEgJZF9ggyOZ+99BL0XY8HgiIIVWGDYIAmrAcbw0[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"79"[0m[90m>[0mBTcaPGnKSt3XMLf8vfEVIPZV8dbdLMvXXr9ybUbffGFD[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"22"[0m[90m>[0mBTSqe7/V/sezVzHQUQaUal8mHejmkd8ptzMr49TMbeE5[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"41"[0m[90m>[0mBf8CZ4HfqTcAC6p+zHCTUC270ck1+bd0wVCWVSdICM5y[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"75"[0m[90m>[0mBQrjVuC9+SKzgoKOoAHvBtSAp6aAJ87VL1l3YHc+h88o[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m 
+[0m[90m…[12139 characters elided]…[0m
+[90m=[0m[32m"60"[0m[90m>[0mBdi7flZJy1aIRmRbjTb1SkuJFyUHkh5xMsCYMKpMz6Br[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"1"[0m[90m>[0mBS2oA2jGISPu2OJedZJ8HSNgb7oESH7Ny/6IvnDpI71L[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"70"[0m[90m>[0mBYBQ0MUBh8veiAH6D42pXGSoprrjLIZ2qy3XzcOTe3k8[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"14"[0m[90m>[0mBXiXGa7ULs8F8zqgqUYWXz/bNYuzzIh4PnyiPfz/oh5i[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"98"[0m[90m>[0mBVsUP42Uu0yrUTLSi+0Icjg3+jpqs4Fyc5Rwayrxvi89[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"82"[0m[90m>[0mBYISN3K6jxq9vmLS5+fIUapkH8ADWYhs8rAOBiSvDSwW[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"96"[0m[90m>[0mBXQUVB1AqzLH7efdcdtxlWmTSxcWjgOr49KKuFSY/jpZ[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"95"[0m[90m>[0mBZ/IHe7wvlVi03yFrSQ+x03tTqVnh1G3MjVPWg1xlukJ[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"25"[0m[90m>[0mBcZjUNyn/w89PdPK7AwLR85KobhNF1t4J46hByTbxpod[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"47"[0m[90m>[0mBVbBqUJ02K91QEveH0QgRuwc15T5vCuUOpwDThzaV20k[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"42"[0m[90m>[0mBZ0udixw/OpPKn49Icvi7A3OLHz6SlGp+LajK1EVhjtM[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"93"[0m[90m>[0mBbVFoh2bDHp5iYQsmO2ch+khcyGGz8SrFNnmB/9UcdFJ[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"80"[0m[90m>[0mBSGg0sze3fbXpP4dDRa3Ou4V4Ao9hIPL/bL1f02vAHYJ[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"54"[0m[90m>[0mBUqwJmmIqSYHYSFIb8rE+ZK0k3PNkeFsDK5ZEym/VgAd[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"84"[0m[90m>[0mBYCemwlkcpKXzpd1aE28OESzF3q9nksOPa0IzYjFm94u[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"45"[0m[90m>[0mBXl9Mg0seMatvN0wIUI5wKHa3LoP4KKQCKivgNjqHb4J[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+            [90m<[0m[34mpreKeyPublic[0m [36mpreKeyId[0m[90m=[0m[32m"49"[0m[90m>[0mBXkJpz3sghTB0EFhl2Rg4eAMOErLXCclRFcdA+5JyPJV[90m</[0m[34mpreKeyPublic[0m[90m>[0m
+          [90m</[0m[34mprekeys[0m[90m>[0m
+        [90m</[0m[34mbundle[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mpublish[0m[90m>[0m
+    [90m<[0m[34mpublish-options[0m[90m>[0m
+      [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"submit"[0m[90m>[0m
+        [90m<[0m[34mfield[0m [36mtype[0m[90m=[0m[32m"hidden"[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m[90m>[0m
+          [90m<[0m[34mvalue[0m[90m>[0mhttp://jabber.org/protocol/pubsub#publish-options[90m</[0m[34mvalue[0m[90m>[0m
+        [90m</[0m[34mfield[0m[90m>[0m
+        [90m<[0m[34mfield[0m [36mtype[0m[90m=[0m[32m"list-single"[0m [36mvar[0m[90m=[0m[32m"pubsub#access_model"[0m[90m>[0m
+          [90m<[0m[34mvalue[0m[90m>[0mopen[90m</[0m[34mvalue[0m[90m>[0m
+        [90m</[0m[34mfield[0m[90m>[0m
+      [90m</[0m[34mx[0m[90m>[0m
+    [90m</[0m[34mpublish-options[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx5"[0m [36mto[0m[90m=[0m[32m"xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#items"[0m[90m/>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx6"[0m [36mto[0m[90m=[0m[32m"xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx7"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.core: Connected to server
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34mpresence[0m[90m>[0m
+  [90m<[0m[34mc[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/caps"[0m [36mhash[0m[90m=[0m[32m"sha-1"[0m [36mnode[0m[90m=[0m[32m"org.qxmpp.caps"[0m [36mver[0m[90m=[0m[32m"ti5/NVGsISgsUi5slux04SAZlbs="[0m[90m/>[0m
+[90m</[0m[34mpresence[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx8"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mvCard[0m [36mxmlns[0m[90m=[0m[32m"vcard-temp"[0m[90m>[0m
+    [90m<[0m[34mTITLE[0m[90m/>[0m
+    [90m<[0m[34mROLE[0m[90m/>[0m
+  [90m</[0m[34mvCard[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx9"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"jabber:iq:roster"[0m [36mver[0m[90m=[0m[32m"c5d7d169a0fc9032fdda13dad9e0b47e4c0aa0df"[0m[90m>[0m
+    [90m<[0m[34mannotate[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mix:roster:0"[0m[90m/>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"error"[0m [36mid[0m[90m=[0m[32m"qx3"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:bookmarks:1"[0m[90m/>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+  [90m<[0m[34merror[0m [36mtype[0m[90m=[0m[32m"cancel"[0m[90m>[0m
+    [90m<[0m[34mtext[0m [36mxmlns[0m[90m=[0m[32m"urn:ietf:params:xml:ns:xmpp-stanzas"[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m[90m>[0mNode not found[90m</[0m[34mtext[0m[90m>[0m
+    [90m<[0m[34mitem-not-found[0m [36mxmlns[0m[90m=[0m[32m"urn:ietf:params:xml:ns:xmpp-stanzas"[0m[90m/>[0m
+  [90m</[0m[34merror[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [client] [warn] Could not fetch bookmarks: Node not found
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx4"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mpublish[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.bundles:1577899967"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m/>[0m
+    [90m</[0m[34mpublish[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx12"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.devicelist"[0m[90m/>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx5"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#items"[0m[90m>[0m
+    [90m<[0m[34mitem[0m [36mjid[0m[90m=[0m[32m"conference.xmpp.test"[0m[90m/>[0m
+    [90m<[0m[34mitem[0m [36mjid[0m[90m=[0m[32m"mix.xmpp.test"[0m[90m/>[0m
+    [90m<[0m[34mitem[0m [36mjid[0m[90m=[0m[32m"pubsub.xmpp.test"[0m[90m/>[0m
+    [90m<[0m[34mitem[0m [36mjid[0m[90m=[0m[32m"upload.xmpp.test"[0m[90m/>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx13"[0m [36mto[0m[90m=[0m[32m"conference.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx14"[0m [36mto[0m[90m=[0m[32m"mix.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx15"[0m [36mto[0m[90m=[0m[32m"pubsub.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx16"[0m [36mto[0m[90m=[0m[32m"upload.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx6"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m>[0m
+    [90m<[0m[34midentity[0m [36mtype[0m[90m=[0m[32m"pep"[0m [36mcategory[0m[90m=[0m[32m"pubsub"[0m[90m/>[0m
+    [90m<[0m[34midentity[0m [36mname[0m[90m=[0m[32m"ejabberd"[0m [36mtype[0m[90m=[0m[32m"im"[0m [36mcategory[0m[90m=[0m[32m"server"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/commands"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/offline"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#access-authorize"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#access-open"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#access-presence"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#access-whitelist"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#auto-create"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#auto-subscribe"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#collections"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#config-node"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#config-node-max"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#create-and-configure"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#create-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#delete-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#delete-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#filtered-notifications"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#get-pending"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#instant-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#item-ids"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#last-published"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#manage-subscriptions"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#member-affiliation"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#modify-affiliations"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#multi-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#outcast-affiliation"[0m[90m/>
+[0m[90m…[162 characters elided]…[0m
+[36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#presence-notifications"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#presence-subscribe"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publish"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publish-only-affiliation"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publish-options"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publisher-affiliation"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#purge-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retract-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-affiliations"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-default"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-subscriptions"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#shim"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#subscribe"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#subscription-notifications"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"iq"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"jabber:iq:last"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"jabber:iq:privacy"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"jabber:iq:register"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"jabber:iq:version"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"msgoffline"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"presence"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:blocking"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:carbons:2"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:carbons:rules:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:1"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:message-retract:1"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:ping"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:sic:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:sic:1"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"vcard-temp"[0m[90m/>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"result"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m [36mtype[0m[90m=[0m[32m"hidden"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0mhttp://jabber.org/network/serverinfo[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx7"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m>[0m
+    [90m<[0m[34midentity[0m [36mtype[0m[90m=[0m[32m"pep"[0m [36mcategory[0m[90m=[0m[32m"pubsub"[0m[90m/>[0m
+    [90m<[0m[34midentity[0m [36mtype[0m[90m=[0m[32m"registered"[0m [36mcategory[0m[90m=[0m[32m"account"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"vcard-temp"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:push:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:bookmarks-conversion:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:bookmarks:1#compat"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:bookmarks:1#compat-pep"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mix:pam:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mix:pam:2"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:1"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:message-retract:1"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:pep-vcard-conversion:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"msgoffline"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/offline"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#create-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#auto-create"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#auto-subscribe"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#config-node"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#config-node-max"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#delete-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#delete-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#filtered-notifications"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#item-ids"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#modify-affiliations"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#multi-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#outcast-affiliation"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#persistent-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publish"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publish-options"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#purge-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retract-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-affiliations"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-subscriptions"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#subscribe"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/commands"[0m[90m/>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mpresence[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m[90m>[0m
+  [90m<[0m[34mc[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/caps"[0m [36mhash[0m[90m=[0m[32m"sha-1"[0m [36mnode[0m[90m=[0m[32m"org.qxmpp.caps"[0m [36mver[0m[90m=[0m[32m"ti5/NVGsISgsUi5slux04SAZlbs="[0m[90m/>[0m
+  [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"vcard-temp:x:update"[0m[90m/>[0m
+[90m</[0m[34mpresence[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx8"[0m[90m>[0m
+  [90m<[0m[34mvCard[0m [36mxmlns[0m[90m=[0m[32m"vcard-temp"[0m[90m/>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx9"[0m[90m/>[0m
+im.kaidan.core: Populating roster
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx19"[0m [36mto[0m[90m=[0m[32m"10151984022176214871@mix.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"set"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mqueryid[0m[90m=[0m[32m"a0f79e57-1d4e-40ac-b569-da8ac0b37095"[0m[90m>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"submit"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mtype[0m[90m=[0m[32m"hidden"[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0murn:xmpp:mam:2[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+    [90m<[0m[34mset[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/rsm"[0m[90m>[0m
+      [90m<[0m[34mafter[0m[90m>[0m1798469504279552[90m</[0m[34mafter[0m[90m>[0m
+    [90m</[0m[34mset[0m[90m>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"headline"[0m[90m>[0m
+  [90m<[0m[34mevent[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#event"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:devices"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mdevices[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1577899967"[0m [36mlabel[0m[90m=[0m[32m"Kaidan (macOS Sequoia)"[0m [36mlabelsig[0m[90m=[0m[32m"lQjFkHwF6GWkGLJrcVkBrmi3L7p2PDsid7mAeeNzvEF0ociLJQS0QzbFjDOdRkgS6tQRJcof/xfCfVBSmAxaAw=="[0m[90m/>[0m
+        [90m</[0m[34mdevices[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mevent[0m[90m>[0m
+  [90m<[0m[34maddresses[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/address"[0m[90m>[0m
+    [90m<[0m[34maddress[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mtype[0m[90m=[0m[32m"replyto"[0m[90m/>[0m
+  [90m</[0m[34maddresses[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"headline"[0m[90m>[0m
+  [90m<[0m[34mevent[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#event"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.devicelist"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mlist[0m [36mxmlns[0m[90m=[0m[32m"eu.siacs.conversations.axolotl"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1577899967"[0m[90m/>[0m
+        [90m</[0m[34mlist[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mevent[0m[90m>[0m
+  [90m<[0m[34maddresses[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/address"[0m[90m>[0m
+    [90m<[0m[34maddress[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mtype[0m[90m=[0m[32m"replyto"[0m[90m/>[0m
+  [90m</[0m[34maddresses[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx20"[0m [36mtype[0m[90m=[0m[32m"set"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mqueryid[0m[90m=[0m[32m"48ee8a02-8794-48a5-90f8-4f103d21820e"[0m[90m>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"submit"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mtype[0m[90m=[0m[32m"hidden"[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0murn:xmpp:mam:2[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+    [90m<[0m[34mset[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/rsm"[0m[90m>[0m
+      [90m<[0m[34mafter[0m[90m>[0m1798469603245895[90m</[0m[34mafter[0m[90m>[0m
+    [90m</[0m[34mset[0m[90m>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mpresence[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m[90m>[0m
+  [90m<[0m[34mc[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/caps"[0m [36mhash[0m[90m=[0m[32m"sha-1"[0m [36mnode[0m[90m=[0m[32m"org.qxmpp.caps"[0m [36mver[0m[90m=[0m[32m"ti5/NVGsISgsUi5slux04SAZlbs="[0m[90m/>[0m
+  [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"vcard-temp:x:update"[0m[90m>[0m
+    [90m<[0m[34mphoto[0m[90m/>[0m
+  [90m</[0m[34mx[0m[90m>[0m
+  [90m<[0m[34mdelay[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:delay"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mstamp[0m[90m=[0m[32m"2026-12-28T14:51:31.676384Z"[0m[90m/>[0m
+[90m</[0m[34mpresence[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"headline"[0m[90m>[0m
+  [90m<[0m[34mevent[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#event"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.devicelist"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mlist[0m [36mxmlns[0m[90m=[0m[32m"eu.siacs.conversations.axolotl"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1926011133"[0m[90m/>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1694898639"[0m[90m/>[0m
+        [90m</[0m[34mlist[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mevent[0m[90m>[0m
+  [90m<[0m[34maddresses[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/address"[0m[90m>[0m
+    [90m<[0m[34maddress[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"replyto"[0m[90m/>[0m
+  [90m</[0m[34maddresses[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"headline"[0m[90m>[0m
+  [90m<[0m[34mevent[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#event"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:devices"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mdevices[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1926011133"[0m [36mlabel[0m[90m=[0m[32m"Kaidan (macOS Sequoia)"[0m [36mlabelsig[0m[90m=[0m[32m"rIj4hnDyezclwQrdLcTlbRPzxQexG745pmYbkV+u1uq1HMARIHNTVmea96un/6yVKVPdx1Q8DHLe3fFXIWRHDQ=="[0m[90m/>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1694898639"[0m [36mlabel[0m[90m=[0m[32m"Kaidan (macOS Sequoia)"[0m [36mlabelsig[0m[90m=[0m[32m"rks6Nf3L7DehovaPs9kD4SQ7naMj8p2+4IT0aa68zmfk9NdbkQiWWP/dIhkwfkxr9F4p2/y7J2NE7Do6lrtzCg=="[0m[90m/>[0m
+        [90m</[0m[34mdevices[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mevent[0m[90m>[0m
+  [90m<[0m[34maddresses[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/address"[0m[90m>[0m
+    [90m<[0m[34maddress[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"replyto"[0m[90m/>[0m
+  [90m</[0m[34maddresses[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx12"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"eu.siacs.conversations.axolotl.devicelist"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mlist[0m [36mxmlns[0m[90m=[0m[32m"eu.siacs.conversations.axolotl"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1577899967"[0m[90m/>[0m
+        [90m</[0m[34mlist[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx22"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"set"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mpublish[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:bundles"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"1577899967"[0m[90m>[0m
+        [90m<[0m[34mbundle[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mik[0m[90m>[0mZJ8A9y/gYhGdZEopR3DUdm9VhDwYlF5CB0LDFhPGUxk=[90m</[0m[34mik[0m[90m>[0m
+          [90m<[0m[34mspk[0m [36mid[0m[90m=[0m[32m"1"[0m[90m>[0m7hL6hMTJbWL/jSXfm8EKvEJprdSrNGx942jcHpq2ozg=[90m</[0m[34mspk[0m[90m>[0m
+          [90m<[0m[34mspks[0m[90m>[0m038cGxbTzc/G+8BTZLptglYonSeQbBiUceahte7BQIpAdnlRmLmRcPrbEErXRvY7PDsFIxtrIe5/eJLjOkWKAA==[90m</[0m[34mspks[0m[90m>[0m
+          [90m<[0m[34mprekeys[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"11"[0m[90m>[0msoLgVXBxK29GLjEv3dNIdQXQVzwPmxxtuNtASB8BMmc=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"8"[0m[90m>[0myBVXZxYsAbioZv+++DKbWyfCnt/RsH5AoB2AXjPYt1s=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"3"[0m[90m>[0mE55lFhsqcHqXEJiDc+26kNyMclwoMkym7tAT9WqS/gQ=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"89"[0m[90m>[0mbHs1KYWbTlrtTw8hwTjwQ8bs/VKKVKwhSIUX8n9pizA=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"94"[0m[90m>[0maVfWEyc76I0UPPiVpfeSZlP/uI509+59QYsp09cVIhw=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"40"[0m[90m>[0mCBevK9ryW7llGlx0wUAE4O94AxTSBeO8fi8QzCSSK1o=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"72"[0m[90m>[0mjPoK6NYJkQp2k20HrJL7GyMV+iS6MIfGnT8kntU5gRE=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"57"[0m[90m>[0mCGpxjxQbH9NwPOTFQNS6CztuZvmO2pGkK3xZfdF+92E=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"77"[0m[90m>[0mdsVjQ7d2qIah84u8jVwjpUZn7cnLf8b2lhFysamcTwE=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"73"[0m[90m>[0m3YWL96DFAar5NwzUEjNLXiU1lt9F7U/ze8Fv+xQBklg=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"78"[0m[90m>[0mstwqwJRWtfb6W98Iq7iFtVoi8PLVgzoz9qAAt+JiOB0=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"56"[0m[90m>[0mw/Z4OE8AoccUWjDD0uWfXn8/3oSDFFTCLFX4/NuHaSQ=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"79"[0m[90m>[0m9jQxbgzY1VfE2q9npVYS2IU96FhJJFKqNl+ngz8FOlk=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"22"[0m[90m>[0mZgE2dp3CcoBtadaTVeUxdqkJcuF4xK+wMyEJ6+CXYwQ=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"41"[0m[90m>[0mSLwIvzOIPSCi9llL0qh6JM8iBe065WHp6gJ2ongeG24=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"75"[0m[90m>[0m0uK2e2lWp1GgWuBgtkaaeIINpwn9iu5ler1Ftky23Vs=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"2"[0m[90m>[0mww0zo6sQkux4y4MUn+mjz9vMqgjO0r5htv3tvizWnwg=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"74"[0m[90m>[0moRBxshX5nY0XcmjLFeldT8jjWoWJEvASKbmQejvYxjc=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"32"[0m[90m>[0mUn6DH5nmcGCkheuTTZRZt+GnwYDQJXTvy+tggLm4PGY=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"68"[0m[90m>[0mJrz0+FVNKEZGdtZAzD9sEWjUSwXVLap6BYe7du+T5x0=[90m<
+[0m[90m…[9674 characters elided]…[0m
+id[0m[90m=[0m[32m"13"[0m[90m>[0mUOsXM7Nzs48bEHNSMkHtn8GfG2dorJ9ydUX5odjOYxk=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"9"[0m[90m>[0mKkDb+h/nyEjBl08hMIYfZONbQpEeHZSD8ITEw8dGggY=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"60"[0m[90m>[0mH/YKbbyJVlx+Drmsmfm0IsKd95xmh5ptccSlG6C1jFI=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"1"[0m[90m>[0mFBrCoc9HoAhPdgqniJu+a9a9V0TZFp5nlGseBEDaMEI=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"70"[0m[90m>[0mVxWI0qyDHfu/Xd/azSsA9JpyOdBXj69y64hiX8fI+Sk=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"14"[0m[90m>[0msLogixCzgjZLYZiHUwqYcd49LHl/0YV+PmSUqUPMHTk=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"98"[0m[90m>[0ml324kCitcSYPDuGRnS3Mn/zPsqZxNoqxIuwY54LQCho=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"82"[0m[90m>[0mJg5TLs8g93KJLwkqKNV1oQzLxIS/9Y8DUCFSiWlFgGk=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"95"[0m[90m>[0mtCiHaFBfWt+9gBC9VPnz+Qaoo2gaq3Ajz/KGsW8HKlc=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"25"[0m[90m>[0mbIiPEgHXp0wBlOnn8nL0evtZhugtLa3CtI+w4xQGPDA=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"47"[0m[90m>[0mSicm4Hx2LM//vqkuRhCK+tc94YNghhUgq6a+nNdqgS4=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"42"[0m[90m>[0mqFpAY4/ILCFPlwFlQ/ygSgqgY7F2m9ChGc2cudWnaF8=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"93"[0m[90m>[0mQowEIEWop7NIlNXmQmL+thc9e2NG5cTFiGa2ipdkhwo=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"80"[0m[90m>[0mxwTivt89ILL3mvLRbrcchJvgZTTfRuU0RRGdh5X9TzU=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"54"[0m[90m>[0mbcHlRtXUfXEVcoK5OMuG5UlxXHtTIffJ8R7A6GIZgF4=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"84"[0m[90m>[0mM/hXGsaysx4GhjqlYtmRw1llH3lRXX8IKZvI9xdswC8=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"45"[0m[90m>[0m5tNBoCVHV53H2alG8qInfATFpG4Vca9+X5W3SB7TuBs=[90m</[0m[34mpk[0m[90m>[0m
+            [90m<[0m[34mpk[0m [36mid[0m[90m=[0m[32m"49"[0m[90m>[0mQbQLA1388pYxqpAoltXm6m5TSTu+K4d8Y9STl+OqwGI=[90m</[0m[34mpk[0m[90m>[0m
+          [90m</[0m[34mprekeys[0m[90m>[0m
+        [90m</[0m[34mbundle[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mpublish[0m[90m>[0m
+    [90m<[0m[34mpublish-options[0m[90m>[0m
+      [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"submit"[0m[90m>[0m
+        [90m<[0m[34mfield[0m [36mtype[0m[90m=[0m[32m"hidden"[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m[90m>[0m
+          [90m<[0m[34mvalue[0m[90m>[0mhttp://jabber.org/protocol/pubsub#publish-options[90m</[0m[34mvalue[0m[90m>[0m
+        [90m</[0m[34mfield[0m[90m>[0m
+        [90m<[0m[34mfield[0m [36mtype[0m[90m=[0m[32m"list-single"[0m [36mvar[0m[90m=[0m[32m"pubsub#access_model"[0m[90m>[0m
+          [90m<[0m[34mvalue[0m[90m>[0mopen[90m</[0m[34mvalue[0m[90m>[0m
+        [90m</[0m[34mfield[0m[90m>[0m
+        [90m<[0m[34mfield[0m [36mtype[0m[90m=[0m[32m"text-single"[0m [36mvar[0m[90m=[0m[32m"pubsub#max_items"[0m[90m>[0m
+          [90m<[0m[34mvalue[0m[90m>[0mmax[90m</[0m[34mvalue[0m[90m>[0m
+        [90m</[0m[34mfield[0m[90m>[0m
+      [90m</[0m[34mx[0m[90m>[0m
+    [90m</[0m[34mpublish-options[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"conference.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx13"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m>[0m
+    [90m<[0m[34midentity[0m [36mname[0m[90m=[0m[32m"Chatrooms"[0m [36mtype[0m[90m=[0m[32m"text"[0m [36mcategory[0m[90m=[0m[32m"conference"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/muc"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"vcard-temp"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mucsub:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/muc#unique"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/muc#stable_id"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:occupant-id:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"jabber:iq:register"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/rsm"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:1"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m[90m/>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"result"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m [36mtype[0m[90m=[0m[32m"hidden"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0mhttp://jabber.org/network/serverinfo[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"mix.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx14"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m>[0m
+    [90m<[0m[34midentity[0m [36mname[0m[90m=[0m[32m"Channels"[0m [36mtype[0m[90m=[0m[32m"mix"[0m [36mcategory[0m[90m=[0m[32m"conference"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mix:core:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mix:core:0#searchable"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mix:core:0#create-channel"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mix:core:1"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mix:core:1#searchable"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:mix:core:1#create-channel"[0m[90m/>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"result"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m [36mtype[0m[90m=[0m[32m"hidden"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0mhttp://jabber.org/network/serverinfo[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"pubsub.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx15"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m>[0m
+    [90m<[0m[34midentity[0m [36mname[0m[90m=[0m[32m"Publish-Subscribe"[0m [36mtype[0m[90m=[0m[32m"service"[0m [36mcategory[0m[90m=[0m[32m"pubsub"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/commands"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"vcard-temp"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#access-authorize"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#access-open"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#access-presence"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#access-whitelist"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#auto-create"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#auto-subscribe"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#collections"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#config-node"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#config-node-max"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#create-and-configure"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#create-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#delete-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#delete-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#filtered-notifications"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#get-pending"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#instant-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#item-ids"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#last-published"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#manage-subscriptions"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#member-affiliation"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#modify-affiliations"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#multi-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#outcast-affiliation"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#persistent-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#presence-notifications"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#presence-subscribe"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publish"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publish-only-affiliation"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publish-options"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#publisher-affiliation"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#purge-nodes"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retract-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-affiliations"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-default"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-items"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#retrieve-subscriptions"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#shim"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#subscribe"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub#subscription-notifications"[0m[90m/>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"result"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m [36mtype[0m[90m=[0m[32m"hidden"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0mhttp://jabber.org/network/serverinfo[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"upload.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx16"[0m[90m>[0m
+  [90m<[0m[34mquery[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m>[0m
+    [90m<[0m[34midentity[0m [36mname[0m[90m=[0m[32m"HTTP File Upload"[0m [36mtype[0m[90m=[0m[32m"file"[0m [36mcategory[0m[90m=[0m[32m"store"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:http:upload"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"urn:xmpp:http:upload:0"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"eu:siacs:conversations:http:upload"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"vcard-temp"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#info"[0m[90m/>[0m
+    [90m<[0m[34mfeature[0m [36mvar[0m[90m=[0m[32m"http://jabber.org/protocol/disco#items"[0m[90m/>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"result"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m [36mtype[0m[90m=[0m[32m"hidden"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0murn:xmpp:http:upload[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mvar[0m[90m=[0m[32m"max-file-size"[0m [36mtype[0m[90m=[0m[32m"text-single"[0m [36mlabel[0m[90m=[0m[32m"Maximum file size"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0m52428800[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"result"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m [36mtype[0m[90m=[0m[32m"hidden"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0murn:xmpp:http:upload:0[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mvar[0m[90m=[0m[32m"max-file-size"[0m [36mtype[0m[90m=[0m[32m"text-single"[0m [36mlabel[0m[90m=[0m[32m"Maximum file size"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0m52428800[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+    [90m<[0m[34mx[0m [36mxmlns[0m[90m=[0m[32m"jabber:x:data"[0m [36mtype[0m[90m=[0m[32m"result"[0m[90m>[0m
+      [90m<[0m[34mfield[0m [36mvar[0m[90m=[0m[32m"FORM_TYPE"[0m [36mtype[0m[90m=[0m[32m"hidden"[0m[90m>[0m
+        [90m<[0m[34mvalue[0m[90m>[0mhttp://jabber.org/network/serverinfo[90m</[0m[34mvalue[0m[90m>[0m
+      [90m</[0m[34mfield[0m[90m>[0m
+    [90m</[0m[34mx[0m[90m>[0m
+  [90m</[0m[34mquery[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"10151984022176214871@mix.xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx19"[0m[90m>[0m
+  [90m<[0m[34mfin[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mcomplete[0m[90m=[0m[32m"true"[0m[90m>[0m
+    [90m<[0m[34mset[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/rsm"[0m[90m>[0m
+      [90m<[0m[34mcount[0m[90m>[0m7[90m</[0m[34mcount[0m[90m>[0m
+    [90m</[0m[34mset[0m[90m>[0m
+  [90m</[0m[34mfin[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx20"[0m[90m>[0m
+  [90m<[0m[34mfin[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:2"[0m [36mcomplete[0m[90m=[0m[32m"true"[0m[90m>[0m
+    [90m<[0m[34mset[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/rsm"[0m[90m>[0m
+      [90m<[0m[34mcount[0m[90m>[0m24[90m</[0m[34mcount[0m[90m>[0m
+    [90m</[0m[34mset[0m[90m>[0m
+  [90m</[0m[34mfin[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx22"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mpublish[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:bundles"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"1577899967"[0m[90m/>[0m
+    [90m</[0m[34mpublish[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34miq[0m [36mid[0m[90m=[0m[32m"qx24"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"get"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:devices"[0m[90m/>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34miq[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test/QXmpp.27HpfUO666"[0m [36mfrom[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mtype[0m[90m=[0m[32m"result"[0m [36mid[0m[90m=[0m[32m"qx24"[0m[90m>[0m
+  [90m<[0m[34mpubsub[0m [36mxmlns[0m[90m=[0m[32m"http://jabber.org/protocol/pubsub"[0m[90m>[0m
+    [90m<[0m[34mitems[0m [36mnode[0m[90m=[0m[32m"urn:xmpp:omemo:2:devices"[0m[90m>[0m
+      [90m<[0m[34mitem[0m [36mid[0m[90m=[0m[32m"current"[0m[90m>[0m
+        [90m<[0m[34mdevices[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+          [90m<[0m[34mdevice[0m [36mid[0m[90m=[0m[32m"1577899967"[0m [36mlabel[0m[90m=[0m[32m"Kaidan (macOS Sequoia)"[0m [36mlabelsig[0m[90m=[0m[32m"lQjFkHwF6GWkGLJrcVkBrmi3L7p2PDsid7mAeeNzvEF0ociLJQS0QzbFjDOdRkgS6tQRJcof/xfCfVBSmAxaAw=="[0m[90m/>[0m
+        [90m</[0m[34mdevices[0m[90m>[0m
+      [90m</[0m[34mitem[0m[90m>[0m
+    [90m</[0m[34mitems[0m[90m>[0m
+  [90m</[0m[34mpubsub[0m[90m>[0m
+[90m</[0m[34miq[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [outgoing] >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> 
+[90m<[0m[34minactive[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:csi:0"[0m[90m/>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+  [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469752035451"[0m[90m/>[0m
+  [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469752035451"[0m[90m/>[0m
+  [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKEIeYokBoBlfzCaOR9ml4NdUSaAgFEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkCVRLtxlYkWC94l465p57nV0Fbl6GeudWYsmGVF1qQWdbdawgvnfzuqNhIo08CmxuFdGQXxzo9ZgfgcJqjN15e1[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEMPmoDUGf/FdsynO4Dp7dpgSaAgFEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkDXeMlYRvrVc7evthP0bUTXHNXDxZ89gG+Qc7j2iPG15P+QLStbNXTWAeVDAfSqe9JFOT/ozj2R0OgK8uPp0QsJ[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+    [90m<[0m[34mpayload[0m[90m>[0mte/lsiF+1j5hQNUzuJwUwqRLihPYoY9KhQLu/dLQnaahpDuPCTdqwe3aHT+bjTeJtnLnnLWBwcoQtDn4PY0mOMDQ2XcyorqFiDZ0Kfkxzi+nj1I3v3NgBzVbhN7RgqKq6UlntZCFxkH3vbBpJjj8OFebjQ5AjrCjK0oP3w+hSu4wwN1fYW8bf6/mc0sjAXTskdHNqN3NhdxFVwWbcGiG6mKKC+B9AMIefrRhf4g3CHPvwXBKL0AUZu1S3QyYbuhK[0m[90m…[152 characters elided]…[0mqfBZcxPdx81ZSw7qvpQ7U7GqxX6Bg6zD73nSvDLbhCw5mSAGw8Mq28vwAzS1UDcCrTtt8H+xMQlZXQ3O+ZNY1iyu0NonnEfNPE2BJPVv3hV9h483c9fc21iEAzi5fPUWSdgyuI+He2xd5i+JenjBLuUloP+N/sdLE4efMuo13+v1qk3foqmafne3wpX3kLrs1bFHXYxWYy7Jcuzp+63v0thBdytoVZBO7YwUPYhsFV4gE/GCk8gl/4Ll3O4sBA==[90m</[0m[34mpayload[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
+im.kaidan.xmpp: alice@xmpp.test [incoming] <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 
+[90m<[0m[34mmessage[0m [35mxml[0m[90m:[0m[36mlang[0m[90m=[0m[32m"en"[0m [36mto[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mfrom[0m[90m=[0m[32m"davedave@xmpp.test/QXmpp.HhRGdIuVNF"[0m [36mtype[0m[90m=[0m[32m"chat"[0m[90m>[0m
+  [90m<[0m[34marchived[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:mam:tmp"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469769129943"[0m[90m/>[0m
+  [90m<[0m[34mstanza-id[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:sid:0"[0m [36mby[0m[90m=[0m[32m"alice@xmpp.test"[0m [36mid[0m[90m=[0m[32m"1798469769129943"[0m[90m/>[0m
+  [90m<[0m[34mstore[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:hints"[0m[90m/>[0m
+  [90m<[0m[34mencrypted[0m [36mxmlns[0m[90m=[0m[32m"urn:xmpp:omemo:2"[0m[90m>[0m
+    [90m<[0m[34mheader[0m [36msid[0m[90m=[0m[32m"1926011133"[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"alice@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1577899967"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCGAQARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIBTrIyxA1gHaNfl9SwyhfLw90aq5rnXgjNCu6bvNI/4nKnwKED1aFC8TlnbS4iEMxEdoiYISaAgGEAAaIDR8Vgq27jWT4foPSqRjIKrTbV2qkathMXgh+Dw6jPtSIkAyFm9soWDPTqsdoeR53XPra/Ol0nXG9F4FrLIzuS97e57kbMs20WK3s8SIXfglGOKjToxQ37XJbNEITkTqUETm[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+      [90m<[0m[34mkeys[0m [36mjid[0m[90m=[0m[32m"davedave@xmpp.test"[0m[90m>[0m
+        [90m<[0m[34mkey[0m [36mrid[0m[90m=[0m[32m"1694898639"[0m [36mkex[0m[90m=[0m[32m"true"[0m[90m>[0mCD8QARogYW/bb/rXCisAFJnCm1xwP9iRdYy0VGys00wKMQZwGEciIJAv+JgQZ4w6MBxyDtROJ0VNB/Rir/6KTofPbgAt3yMpKnwKEHC2EqxJuh1PEh8tjWCdON0SaAgGEAAaIF37jz9JcucBXnNots2k2HbwZzBmYqO2qs/j1EjkmgohIkDWM4JyESrm4cYRvDL+NVp0/UlXebWy+Z5qXtHUPrjLa9qn5Vt90389c3Ap0QtIX00BvvA3ARDHTtxDpx8Mx2VI[90m</[0m[34mkey[0m[90m>[0m
+      [90m</[0m[34mkeys[0m[90m>[0m
+    [90m</[0m[34mheader[0m[90m>[0m
+    [90m<[0m[34mpayload[0m[90m>[0mbN0biuhS788UkczS/SvQWa8QpWOkbpWyF0e/FwH1V7xd+Cp+opXf1pTadS0ElK3mUOUkMtuEwxbdkOCSyZNdQx27amDHbSSYRatC7NxzBRJM9buCp6QnVw9a76KuyU5DVOJ49Gm3WdnRzwIuvcN4dU54xueB0GOK4737z5gZQ3Nby4vC/HPvWq8OKzAw+IUGsrmdN44DQgeKkhRDy2bEreKJjd7d3bY+TJVU0KoeuJ5PzTlabAc6Spxn5+98YYFAMk1ta7frRo7r0n0KZaHcTIHS50dCfoEwJ96PlTMdNG2FSI7Xnsk3GNFxUeAvZgphuobpqnkKXYF+rLqwY55Uo6Fg9inpFu6w7n869lnoTZ00/C0Sq4BOS4kMdmpj++bDBOEaKZdUYkYNi8zFbD+w08bT8OAoNSexe1YhUVD8GmjtXTjjbXtPxGF4dbZ/58xK75v9K2+G0Hqng2EuWEo6idO3tmqg/nT/tPfDFdgYE3c8osgG0C/AhZhKFn85ihu/BGMGPklpKC+0csQOMCS7dQ==[90m</[0m[34mpayload[0m[90m>[0m
+  [90m</[0m[34mencrypted[0m[90m>[0m
+[90m</[0m[34mmessage[0m[90m>[0m
