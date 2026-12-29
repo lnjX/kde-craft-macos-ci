@@ -11,6 +11,9 @@ cd $G
 brew install -q ejabberd cliclick > /dev/null
 # virtual audio device, since runners have no microphone (voice messages, calls)
 brew install -q --cask blackhole-2ch > /dev/null && sudo killall coreaudiod || echo "BlackHole not installed"
+# the runner image disables the Notification Center UI, so no banners are shown
+launchctl enable gui/$UID/com.apple.notificationcenterui.agent
+launchctl bootstrap gui/$UID /System/Library/LaunchAgents/com.apple.notificationcenterui.plist || true
 python3 -m venv $G/venv && $G/venv/bin/pip install -q slixmpp aiohttp
 
 # test CA + server certificate
