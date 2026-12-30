@@ -147,10 +147,10 @@ index 000000000..d58a1b4e7
 +        return True
 diff --git a/libs/gst-plugins-base/gst-plugins-base.py b/libs/gst-plugins-base/gst-plugins-base.py
 new file mode 100644
-index 000000000..e4c2fa37b
+index 000000000..9657ee949
 --- /dev/null
 +++ b/libs/gst-plugins-base/gst-plugins-base.py
-@@ -0,0 +1,65 @@
+@@ -0,0 +1,67 @@
 +# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
 +#
 +# SPDX-License-Identifier: CC0-1.0
@@ -200,6 +200,8 @@ index 000000000..e4c2fa37b
 +            "-Dvideotestsrc=enabled",
 +            "-Dvolume=enabled",
 +        ]
++        if CraftCore.compiler.platform.isLinux:
++            self.subinfo.options.configure.args += ["-Dx11=enabled"]
 +        self.subinfo.options.configure.ldflags += " -lintl"
 +
 +    def postInstall(self):
@@ -218,10 +220,10 @@ index 000000000..e4c2fa37b
 +        return True
 diff --git a/libs/gst-plugins-good/gst-plugins-good.py b/libs/gst-plugins-good/gst-plugins-good.py
 new file mode 100644
-index 000000000..0a243acc6
+index 000000000..17162a706
 --- /dev/null
 +++ b/libs/gst-plugins-good/gst-plugins-good.py
-@@ -0,0 +1,66 @@
+@@ -0,0 +1,77 @@
 +# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
 +#
 +# SPDX-License-Identifier: CC0-1.0
@@ -251,6 +253,9 @@ index 000000000..0a243acc6
 +        self.runtimeDependencies["libs/libvpx"] = None
 +        self.runtimeDependencies["libs/qt/qtbase"] = None
 +        self.runtimeDependencies["libs/qt/qtdeclarative"] = None
++        if CraftCore.compiler.platform.isLinux:
++            self.runtimeDependencies["libs/pulseaudio"] = None
++            self.runtimeDependencies["libs/qt/qtwayland"] = None
 +
 +
 +class Package(MesonPackageBase):
@@ -272,6 +277,14 @@ index 000000000..0a243acc6
 +        ]
 +        if CraftCore.compiler.platform.isMacOS:
 +            self.subinfo.options.configure.args += ["-Dosxaudio=enabled"]
++        elif CraftCore.compiler.platform.isLinux:
++            self.subinfo.options.configure.args += [
++                "-Dpulse=enabled",
++                "-Dqt-egl=enabled",
++                "-Dqt-wayland=enabled",
++                "-Dqt-x11=enabled",
++                "-Dv4l2=enabled",
++            ]
 +        self.subinfo.options.configure.ldflags += " -lintl"
 +
 +    def postInstall(self):
