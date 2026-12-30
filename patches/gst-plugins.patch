@@ -15,10 +15,10 @@ index 7bbf5652d..6500fc120 100644
          self.runtimeDependencies["libs/qt/qtdeclarative"] = None
 diff --git a/libs/gst-plugins-bad/gst-plugins-bad.py b/libs/gst-plugins-bad/gst-plugins-bad.py
 new file mode 100644
-index 000000000..0ae6a57a0
+index 000000000..d58a1b4e7
 --- /dev/null
 +++ b/libs/gst-plugins-bad/gst-plugins-bad.py
-@@ -0,0 +1,60 @@
+@@ -0,0 +1,59 @@
 +# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
 +#
 +# SPDX-License-Identifier: CC0-1.0
@@ -78,13 +78,12 @@ index 000000000..0ae6a57a0
 +                    if not utils.moveFile(plugin, self.imageDir() / "plugins/gstreamer" / plugin.name):
 +                        return False
 +        return True
-+
 diff --git a/libs/gst-plugins-base/gst-plugins-base.py b/libs/gst-plugins-base/gst-plugins-base.py
 new file mode 100644
-index 000000000..4fc7db337
+index 000000000..e4c2fa37b
 --- /dev/null
 +++ b/libs/gst-plugins-base/gst-plugins-base.py
-@@ -0,0 +1,66 @@
+@@ -0,0 +1,65 @@
 +# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
 +#
 +# SPDX-License-Identifier: CC0-1.0
@@ -150,13 +149,12 @@ index 000000000..4fc7db337
 +                    if not utils.moveFile(plugin, self.imageDir() / "plugins/gstreamer" / plugin.name):
 +                        return False
 +        return True
-+
 diff --git a/libs/gst-plugins-good/gst-plugins-good.py b/libs/gst-plugins-good/gst-plugins-good.py
 new file mode 100644
-index 000000000..57575660c
+index 000000000..0a243acc6
 --- /dev/null
 +++ b/libs/gst-plugins-good/gst-plugins-good.py
-@@ -0,0 +1,67 @@
+@@ -0,0 +1,66 @@
 +# SPDX-FileCopyrightText: 2026 Linus Jahn <lnj@kaidan.im>
 +#
 +# SPDX-License-Identifier: CC0-1.0
@@ -223,7 +221,6 @@ index 000000000..57575660c
 +                    if not utils.moveFile(plugin, self.imageDir() / "plugins/gstreamer" / plugin.name):
 +                        return False
 +        return True
-+
 diff --git a/libs/gstreamer/gstreamer.py b/libs/gstreamer/gstreamer.py
 index 6554bc2fb..341b7aff0 100644
 --- a/libs/gstreamer/gstreamer.py
