@@ -8,12 +8,17 @@ on:
       ref:
         description: QXmpp git ref
         default: work/lnj/hw-video-codecs
+      os:
+        type: choice
+        options: [both, macos, windows]
+        default: both
 
 permissions:
   contents: read
 
 jobs:
   macos:
+    if: inputs.os != 'windows'
     runs-on: macos-15
     timeout-minutes: 60
     env:
@@ -40,6 +45,7 @@ jobs:
           done
 
   windows:
+    if: inputs.os != 'macos'
     runs-on: windows-2025
     timeout-minutes: 60
     defaults:
@@ -54,10 +60,14 @@ jobs:
       - uses: ilammy/msvc-dev-cmd@v1
       - name: GStreamer
         run: |
-          choco install -y --no-progress gstreamer gstreamer-devel pkgconfiglite ninja || true
-          find /c/gstreamer /c/Program\ Files/gstreamer -maxdepth 4 -name bin 2>/dev/null
-          root=$(find /c/gstreamer /c/Program\ Files/gstreamer -maxdepth 5 -name gst-launch-1.0.exe 2>/dev/null | head -1 | xargs -I{} dirname "{}")
+          choco install -y --no-progress pkgconfiglite ninja
+          curl -sSfLO https://gstreamer.freedesktop.org/data/pkg/windows/1.28.10/msvc/gstreamer-1.0-msvc-x86_64-1.28.10.exe
+          curl -sSfLO https://gstreamer.freedesktop.org/data/pkg/windows/1.28.10/msvc/gstreamer-1.0-msvc-x86_64-1.28.10.exe.sha256sum
+          sha256sum -c *.sha256sum
+          MSYS_NO_PATHCONV=1 ./gstreamer-1.0-msvc-x86_64-1.28.10.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /ALLUSERS /TYPE=full '/DIR=C:\gstreamer' /LOG=gst-install.log || tail -20 gst-install.log
+          root=$(dirname "$(find /c/gstreamer /c/Program\ Files/gstreamer -name gst-launch-1.0.exe 2>/dev/null | head -1)")
           echo "root: $root"
+          ls "$root/../lib/pkgconfig" | grep -c pc
           cygpath -w "$root" >> $GITHUB_PATH
           echo "PKG_CONFIG_PATH=$(cygpath -m "$root/../lib/pkgconfig")" >> $GITHUB_ENV
       - run: |
