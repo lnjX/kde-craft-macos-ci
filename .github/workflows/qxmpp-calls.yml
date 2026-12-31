@@ -38,7 +38,7 @@ jobs:
           cmake -S qxmpp -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DBUILD_DOCUMENTATION=OFF -DBUILD_EXAMPLES=OFF -DWITH_GSTREAMER=ON -DCMAKE_PREFIX_PATH="$(brew --prefix)"
           ninja -C build tst_Calls
       - run: |
-          for t in testCall videoCall; do
+          for t in testCall testVideoFrames; do
             QT_FORCE_STDERR_LOGGING=1 build/tests/tst_Calls $t > $t.log 2>&1 || true
             grep -v "Function not found" $t.log | tail -40
             grep "^PASS.*$t" $t.log
@@ -80,7 +80,7 @@ jobs:
           ninja -C build tst_Calls
       - run: |
           export PATH="$PWD/build/src:$PWD/build/bin:$PATH"
-          for t in testCall videoCall; do
+          for t in testCall testVideoFrames; do
             QT_FORCE_STDERR_LOGGING=1 $(find build -name tst_Calls.exe | head -1) $t > $t.log 2>&1 || true
             grep -v "Function not found" $t.log | tail -40
             grep "^PASS.*$t" $t.log
