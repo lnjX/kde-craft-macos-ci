@@ -81,6 +81,15 @@ jobs:
           key: ${{ env.BINARY_KEY }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Build
         run: scripts/craft.sh --no-cache --options "kaidan.srcDir=$GITHUB_WORKSPACE/work/src/" kaidan
+      - name: Check hardware video codecs
+        continue-on-error: true
+        run: |
+          root="work/$(cat work/platform)"
+          export GST_PLUGIN_SYSTEM_PATH="$PWD/$root/plugins/gstreamer" GST_REGISTRY=/tmp/gst-registry
+          for e in vtenc_h264 h264parse vtdec vp9parse; do "$root/bin/gst-inspect-1.0" $e | grep -E "Long-name|Klass"; done
+          "$root/bin/gst-launch-1.0" -q videotestsrc num-buffers=60 ! video/x-raw,format=NV12,width=640,height=480,framerate=30/1 ! \
+            vtenc_h264 realtime=true allow-frame-reordering=false bitrate=512 ! h264parse ! vtdec ! fakesink
+          echo "hardware codecs OK"
       - name: Package
         run: |
           scripts/craft.sh --package --options "kaidan.srcDir=$GITHUB_WORKSPACE/work/src/" kaidan
