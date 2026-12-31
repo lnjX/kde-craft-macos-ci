@@ -1,0 +1,77 @@
+# Builds only QXmpp with prebuilt Qt and GStreamer and runs the call tests: a fast check of the video
+# codecs (VideoToolbox, Media Foundation, Direct3D 11) on real macOS and Windows.
+name: QXmpp calls (quick)
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: QXmpp git ref
+        default: work/lnj/hw-video-codecs
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    runs-on: macos-15
+    timeout-minutes: 60
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: 1
+      HOMEBREW_NO_INSTALL_CLEANUP: 1
+    steps:
+      - run: git clone --depth 1 -b "${{ inputs.ref }}" https://invent.kde.org/libraries/qxmpp.git
+      - run: brew install qtbase gstreamer ninja pkgconf
+      - run: |
+          gst-inspect-1.0 applemedia || true
+          system_profiler SPDisplaysDataType | head -20
+          for e in vtenc_h264 vtenc_h264_hw; do
+            echo "== $e"
+            gst-launch-1.0 -q videotestsrc num-buffers=60 ! video/x-raw,format=NV12,width=640,height=480,framerate=30/1 ! $e realtime=true allow-frame-reordering=false bitrate=512 max-keyframe-interval=60 ! h264parse ! vtdec ! fakesink || echo failed
+          done
+      - run: |
+          cmake -S qxmpp -B build -G Ninja -DCMAKE_BUILD_TYPE=Debug -DBUILD_DOCUMENTATION=OFF -DBUILD_EXAMPLES=OFF -DWITH_GSTREAMER=ON -DCMAKE_PREFIX_PATH="$(brew --prefix)"
+          ninja -C build tst_Calls
+      - run: |
+          for t in testCall videoCall; do
+            QT_FORCE_STDERR_LOGGING=1 build/tests/tst_Calls $t > $t.log 2>&1 || true
+            grep -v "Function not found" $t.log | tail -40
+            grep "^PASS.*$t" $t.log
+          done
+
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - run: git clone --depth 1 -b "${{ inputs.ref }}" https://invent.kde.org/libraries/qxmpp.git
+      - uses: jurplel/install-qt-action@v4
+        with:
+          version: 6.10.*
+          arch: win64_msvc2022_64
+      - uses: ilammy/msvc-dev-cmd@v1
+      - name: GStreamer
+        run: |
+          choco install -y --no-progress gstreamer gstreamer-devel pkgconfiglite ninja || true
+          find /c/gstreamer /c/Program\ Files/gstreamer -maxdepth 4 -name bin 2>/dev/null
+          root=$(find /c/gstreamer /c/Program\ Files/gstreamer -maxdepth 5 -name gst-launch-1.0.exe 2>/dev/null | head -1 | xargs -I{} dirname "{}")
+          echo "root: $root"
+          cygpath -w "$root" >> $GITHUB_PATH
+          echo "PKG_CONFIG_PATH=$(cygpath -m "$root/../lib/pkgconfig")" >> $GITHUB_ENV
+      - run: |
+          gst-inspect-1.0 --version
+          for p in mediafoundation d3d11 nvcodec qsv amfcodec; do echo "== $p"; gst-inspect-1.0 $p | grep -E "^  [a-z0-9]+(enc|dec)[^ ]*:" || true; done
+          gst-inspect-1.0 mfh264enc | grep -E "Klass|low-latency|rc-mode|gop-size|bitrate" || true
+          gst-launch-1.0 -q videotestsrc num-buffers=60 ! video/x-raw,format=NV12,width=640,height=480,framerate=30/1 ! mfh264enc low-latency=true rc-mode=cbr bitrate=512 gop-size=60 ! h264parse ! avdec_h264 ! fakesink && echo "mfh264enc OK" || echo "mfh264enc failed"
+      - run: |
+          cmake -S qxmpp -B build -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo -DBUILD_DOCUMENTATION=OFF -DBUILD_EXAMPLES=OFF -DWITH_GSTREAMER=ON
+          ninja -C build tst_Calls
+      - run: |
+          export PATH="$PWD/build/src:$PWD/build/bin:$PATH"
+          for t in testCall videoCall; do
+            QT_FORCE_STDERR_LOGGING=1 $(find build -name tst_Calls.exe | head -1) $t > $t.log 2>&1 || true
+            grep -v "Function not found" $t.log | tail -40
+            grep "^PASS.*$t" $t.log
+          done
